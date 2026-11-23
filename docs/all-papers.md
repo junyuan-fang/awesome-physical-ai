@@ -224,13 +224,13 @@
 - [RoboTok: A Scalable Data Engine for Internet Demonstration Video Retrieval and Dexterous Manipulation Learning](papers/2609.03199.md) · 2026-09-02 · 80/100
 - [Pre-training Visual Dexterity in Simulation](papers/2608.15917.md) · 2026-08-16 · 78/100
 - [Lift, See, Act: Hierarchical Robot Policy Pretraining with 3D Foundation Models](papers/2611.20481.md) · 2026-11-16 · 77/100
+- [FORGE: Force-Aware Multi-Granularity Control for Efficient Humanoid Loco-Manipulation](papers/2611.17142.md) · 2026-11-12 · 77/100
 - [CausGround: Causal Interaction Grounding for Adaptive Embodied Planning](papers/2610.29702.md) · 2026-10-21 · 77/100
 - [Learning Heterogeneous Tactile Representation for General Dexterous Manipulation](papers/2611.12806.md) · 2026-11-09 · 76/100
 - [Learning from Fleet Experience: Collective Experience Learning Across 96 Robots](papers/2610.25736.md) · 2026-10-19 · 74/100
 - [VISTA: Active Exploration for Self-Improvement in Embodied Agents](papers/2610.35051.md) · 2026-10-26 · 72/100
 - [SoftVTBench: A Deformation-Aware Visuo-Tactile Dataset and Benchmark for Deformable-Object Manipulation](papers/2608.18701.md) · 2026-08-19 · 72/100
 - [EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming](papers/2611.16728.md) · 2026-11-12 · 71/100
-- [FORGE: Force-Aware Multi-Granularity Control for Efficient Humanoid Loco-Manipulation](papers/2611.17142.md) · 2026-11-12 · 71/100
 - [World In-Context Learning for Agentic Robot Manipulation](papers/2611.12885.md) · 2026-11-09 · 71/100
 - [RoboTryOn: Synthesizing Dexterous Robot Demonstrations from Human Videos via Virtual Try-On](papers/2611.05163.md) · 2026-11-03 · 71/100
 - [LOGIV: Graph-Verified Execution with Causal Local Repair for Long-Horizon Robot Tasks](papers/2610.40016.md) · 2026-10-29 · 71/100
@@ -285,11 +285,11 @@
 - [GRAIL: Generating Humanoid Loco-Manipulation from 3D Assets and Video Priors](papers/2606.05160.md) · 2026-06-03 · 83/100
 - [Reflex: Visually Grounded Reactive Humanoid Control](papers/2610.12772.md) · 2026-10-08 · 80/100
 - [Humanoid-GPT: Scaling Data and Structure for Zero-Shot Motion Tracking](papers/2606.03985.md) · 2026-06-02 · 80/100
+- [PROOF: Perceptive Robustness via Out-of-Distribution Fallback for Legged Locomotion](papers/2611.18305.md) · 2026-11-13 · 77/100
+- [Autonomous Trail Racing with a Bicycle Robot](papers/2611.15280.md) · 2026-11-11 · 77/100
 - [Kimodo-Policy: Learning Kinematic Action Models for Humanoid Loco-Manipulation](papers/2611.11554.md) · 2026-11-08 · 77/100
 - [GigaBrain-WBC-0.5: A Behavior World Model for Robust Whole-Body Control with Environment Interaction](papers/2608.18234.md) · 2026-08-18 · 77/100
 - [HANDOFF: Humanoid Agentic Task-Space Whole-Body Control via Distilled Complementary Teachers](papers/2606.06493.md) · 2026-06-04 · 74/100
-- [PROOF: Perceptive Robustness via Out-of-Distribution Fallback for Legged Locomotion](papers/2611.18305.md) · 2026-11-13 · 71/100
-- [Autonomous Trail Racing with a Bicycle Robot](papers/2611.15280.md) · 2026-11-11 · 71/100
 - [LadderMan: Learning Humanoid Perceptive Ladder Climbing](papers/2606.05873.md) · 2026-06-04 · 71/100
 - [Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining](papers/2610.00438.md) · 2026-09-30 · 68/100
 - [SONIC-K1: Porting a Universal Humanoid Motion Tracker to a Small Humanoid on a Single GPU](papers/2610.39327.md) · 2026-10-29 · 66/100

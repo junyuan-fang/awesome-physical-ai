@@ -41,30 +41,30 @@
 
     Humanoid-GPT 把约 300 个 PPO 专家蒸馏进因果 Transformer，基于 20 亿帧动作语料做人形零样本全身跟踪；作者报告 AMASS 测试成功率随规模升至 92.6%，G1 真机零样本跟踪舞蹈。
 
-5. **[Kimodo-Policy: Learning Kinematic Action Models for Humanoid Loco-Manipulation](../papers/2611.11554.md)**
+5. **[PROOF: Perceptive Robustness via Out-of-Distribution Fallback for Legged Locomotion](../papers/2611.18305.md)**
+    2026-11-13 · 值得关注 · **77/100** · 实质代码
+
+    PROOF在视觉失效时以不确定性门控退回本体感知策略，并在Go2上验证越障。
+
+6. **[Autonomous Trail Racing with a Bicycle Robot](../papers/2611.15280.md)**
+    2026-11-11 · 值得关注 · **77/100** · 实质代码
+
+    联合学习导航与车体运动控制，真实自行车机器人在公里级山地路线平均3.26米每秒。
+
+7. **[Kimodo-Policy: Learning Kinematic Action Models for Humanoid Loco-Manipulation](../papers/2611.11554.md)**
     2026-11-08 · 值得关注 · **77/100** · 实质代码
 
     Kimodo-Policy将冻结动作生成器变为闭环人形策略；作者报告HumanoidArena多任务72.14%、八项真机平均60%。
 
-6. **[GigaBrain-WBC-0.5: A Behavior World Model for Robust Whole-Body Control with Environment Interaction](../papers/2608.18234.md)**
+8. **[GigaBrain-WBC-0.5: A Behavior World Model for Robust Whole-Body Control with Environment Interaction](../papers/2608.18234.md)**
     2026-08-18 · 值得关注 · **77/100** · 实质代码
 
     行为世界模型式人形全身跟踪控制器，联合预测动作、下一状态与行为分布；作者报告地形交互成功率81.3%（最佳基线4.3倍）、摔倒恢复率99.3%。
 
-7. **[HANDOFF: Humanoid Agentic Task-Space Whole-Body Control via Distilled Complementary Teachers](../papers/2606.06493.md)**
+9. **[HANDOFF: Humanoid Agentic Task-Space Whole-Body Control via Distilled Complementary Teachers](../papers/2606.06493.md)**
     2026-06-04 · 值得关注 · **74/100** · 实质代码
 
     把动作跟踪、行走、摔倒恢复三个教师按动作切片与上下文蒸馏进单个 MoE 学生，以 10 维任务空间指令驱动 29 自由度 G1；作者报告匹配对比中鲁棒工作空间最大并完成 VLM 驱动的真机移动操作。
-
-8. **[PROOF: Perceptive Robustness via Out-of-Distribution Fallback for Legged Locomotion](../papers/2611.18305.md)**
-    2026-11-13 · 值得关注 · **71/100** · 部分开放
-
-    PROOF在视觉失效时以不确定性门控退回本体感知策略，并在Go2上验证越障。
-
-9. **[Autonomous Trail Racing with a Bicycle Robot](../papers/2611.15280.md)**
-    2026-11-11 · 值得关注 · **71/100** · 部分开放
-
-    联合学习导航与车体运动控制，真实自行车机器人在公里级山地路线平均3.26米每秒。
 
 10. **[LadderMan: Learning Humanoid Perceptive Ladder Climbing](../papers/2606.05873.md)**
     2026-06-04 · 值得关注 · **71/100** · 未找到仓库
