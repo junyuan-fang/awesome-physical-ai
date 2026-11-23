@@ -476,3 +476,30 @@ benchmarks:
   subcategory: vla-generalization
   added: '2026-11-19'
   last_check: '2026-11-19'
+- id: mind2act-world
+  name: Mind2Act World
+  desc: 在双臂仿真中分开测试历史推理、受限动作执行及两者闭环组合的 30 项任务。
+  links:
+    project: https://mind2act-world.com/
+    code: https://github.com/Mind2Act/Mind2Act_World
+  subcategory: manipulation
+  added: '2026-11-23'
+  last_check: '2026-11-23'
+- id: qlm-bench
+  name: QLM-Bench
+  desc: 面向无机械臂四足机器人的十项语言条件前腿移动操作任务，配有一千条仿真示范和固定测试配置。
+  links:
+    code: https://github.com/AIGeeksGroup/WAM-Policy/tree/qlm-bench
+    data: https://huggingface.co/datasets/AIGeeksGroup/QLM-Bench
+  subcategory: multi-skill
+  added: '2026-11-23'
+  last_check: '2026-11-23'
+- id: libero-poseshift
+  name: LIBERO-PoseShift
+  desc: 对 LIBERO 场景分别施加相机、机器人基座及复合位姿扰动，用固定划分评估策略对重新布置的鲁棒性。
+  links:
+    data: https://huggingface.co/datasets/Bluexxx/LIBERO-PoseShift
+    code: https://github.com/peacelwh/WACO
+  subcategory: vla-generalization
+  added: '2026-11-23'
+  last_check: '2026-11-23'

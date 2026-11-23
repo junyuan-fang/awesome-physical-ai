@@ -4,18 +4,21 @@
 
 [首页](../README.md) / [分页目录](index.md) / 一页式索引
 
-全部 353 篇的紧凑列表，便于用浏览器查找标题。详细评审在单篇页，按方向浏览请用[分页目录](index.md)。
+全部 363 篇的紧凑列表，便于用浏览器查找标题。详细评审在单篇页，按方向浏览请用[分页目录](index.md)。
 
-## <a id="cat-vla"></a>Vision-Language-Action (VLA) · 101
+## <a id="cat-vla"></a>Vision-Language-Action (VLA) · 106
 
 - [OpenVLA: An Open-Source Vision-Language-Action Model](papers/2406.09246.md) · 2024-06-13 · 100/100
 - [GR00T N1: An Open Foundation Model for Generalist Humanoid Robots](papers/2503.14734.md) · 2025-03-18 · 95/100
+- [Towards Pose-Robust Few-Shot Vision-Language-Action Models](papers/2611.24360.md) · 2026-11-18 · 88/100
 - [Breaking the Vision-Action Shortcut: Latent Interface Training for Generalizable Robotics Foundation Models](papers/2609.12641.md) · 2026-09-11 · 86/100
 - [RDT-1B: A Diffusion Foundation Model for Bimanual Manipulation](papers/2410.07864.md) · 2024-10-10 · 86/100
 - [Has GPT-6-Astra Achieved Embodied Intelligence?](papers/2610.22471.md) · 2026-10-15 · 85/100
 - [Geometric Action Model for Robot Policy Learning](papers/2606.17046.md) · 2026-06-15 · 83/100
 - [World-Language-Action Model for Unified World Modeling, Language Reasoning, and Action Synthesis](papers/2606.05979.md) · 2026-06-04 · 83/100
+- [TacInno: Teaching Vision-Language-Action Models the Contact Dynamics Beyond Vision and Action](papers/2611.26405.md) · 2026-11-19 · 80/100
 - [VSpark: Speculative Decoding for Autoregressive Vision-Language-Action Models](papers/2611.22666.md) · 2026-11-17 · 80/100
+- [BiCAT: Bimanual Coordination Action Tokenization](papers/2611.23499.md) · 2026-11-17 · 80/100
 - [FlashVLA: Streaming Action Decoding for Fast and Asynchronous VLA Inference](papers/2608.27384.md) · 2026-08-27 · 80/100
 - [HAF: Adapting Generalist VLAs to Humanoid Whole-Body Loco-manipulation via Hierarchical Action Flow and Spectral Latent RL](papers/2608.16837.md) · 2026-08-17 · 80/100
 - [$\tau_0$-VLA: a Hierarchical Robot Foundation Model with World-Model-Guided Test-Time Computation](papers/2608.16885.md) · 2026-08-17 · 80/100
@@ -54,6 +57,7 @@
 - [World-to-Wrist: Task-Conditioned Future Wrist Modeling for Fine-Grained Robot Manipulation](papers/2608.05369.md) · 2026-08-05 · 71/100
 - [T-Rex: Tactile-Reactive Dexterous Manipulation](papers/2606.17055.md) · 2026-06-15 · 71/100
 - [IntentVLA: Short-Horizon Intent Modeling for Aliased Robot Manipulation](papers/2605.14712.md) · 2026-05-14 · 71/100
+- [WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation](papers/2611.25251.md) · 2026-11-18 · 68/100
 - [G0.5: One Autoregressive Stream for Robot Reasoning and Action](papers/2608.11739.md) · 2026-08-12 · 68/100
 - [Qwen-VLA: Alibaba's Embodied Foundation Model](papers/2605.30280.md) · 2026-05-28 · 68/100
 - [BridgeVLA++: A Data-Efficient, Generalizable, and Memory-Augmented Vision-Language-Action Framework for 3D Manipulation](papers/2608.05042.md) · 2026-08-05 · 67/100
@@ -62,6 +66,7 @@
 - [EXIMO: VLM Guided Exploration of VLA Policies](papers/2608.19891.md) · 2026-08-20 · 66/100
 - [Embodied.cpp: A Portable Inference Runtime of Embodied AI Models on Heterogeneous Robots](papers/2607.02501.md) · 2026-07-02 · 66/100
 - [LeVERB: Humanoid Whole-Body Control with Latent Vision-Language Instruction](papers/2506.13751.md) · 2025-06-16 · 66/100
+- [Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience](papers/2611.26420.md) · 2026-11-19 · 65/100
 - [EgoSwarm: Learning Decentralized Robot Swarm Intelligence from Human Swarm Demonstrations](papers/2611.20100.md) · 2026-11-15 · 65/100
 - [SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models](papers/2611.17110.md) · 2026-11-12 · 65/100
 - [HITCH: Teaching a Vision-Language Model to Operate a Humanoid through a Whole-Body Harness](papers/2611.08039.md) · 2026-11-05 · 65/100
@@ -110,7 +115,7 @@
 - [HODAgent: Towards On-Demand, Responsive Humanoids for Physical World Human Interaction](papers/2608.17584.md) · 2026-08-18
 - [Action with Visual Primitives](papers/2605.22183.md) · 2026-05-21
 
-## <a id="cat-world-model"></a>World Models · 81
+## <a id="cat-world-model"></a>World Models · 83
 
 - [Ropedia W0: Scaling Loco-Manipulation World Models across Embodiments with Human Experience](papers/2610.26855.md) · 2026-10-19 · 92/100
 - [Cosmos World Foundation Model Platform for Physical AI](papers/2501.03575.md) · 2025-01-07 · 89/100
@@ -126,6 +131,7 @@
 - [$\texttt{WEAVER}$, Better, Faster, Longer: An Effective World Model for Robotic Manipulation](papers/2606.13672.md) · 2026-06-11 · 80/100
 - [$\mu_0$: A Scalable 3D Interaction-Trace World Model](papers/2606.13769.md) · 2026-06-11 · 80/100
 - [DreamFAR: Real-Time and Long-Horizon Interaction with Diverse Objects](papers/2611.22001.md) · 2026-11-16 · 79/100
+- [HINT-WAM: Hindsight-Informed Training for World Action Models](papers/2611.24789.md) · 2026-11-18 · 77/100
 - [OnlyAct: Extracting Action Representations from Foundation Models for World Models](papers/2611.14420.md) · 2026-11-10 · 77/100
 - [Interactive World Simulation with Cosmos for Physical AI](papers/2611.06627.md) · 2026-11-04 · 77/100
 - [Spatial-UMI-Dream: Scaling World Action Models with Metric Geometry for UMI Manipulation](papers/2611.07229.md) · 2026-11-04 · 77/100
@@ -136,6 +142,7 @@
 - [Keep the Future, Drop the Rollout: RIFT for World Action Models](papers/2608.11521.md) · 2026-08-12 · 77/100
 - [$N_0$-TWAM: Scaling Tactile-Native World-Action Model for Contact-Rich Manipulation](papers/2607.23783.md) · 2026-07-26 · 77/100
 - [Masked Visual Actions for Unified World Modeling](papers/2607.19343.md) · 2026-07-21 · 77/100
+- [MoRE: Mixture-of-Experts for Multi-Physics Robotic World Models](papers/2611.25336.md) · 2026-11-19 · 74/100
 - [PAWBench: How Far Are We from Probabilistically Aligned World Modeling?](papers/2608.27345.md) · 2026-08-27 · 74/100
 - [DriftWorld: Fast World Modeling through Drifting](papers/2607.15065.md) · 2026-07-16 · 74/100
 - [RynnWorld-Latent: A Cross-Embodiment World Model Conditioned on Universal Latent Actions](papers/2610.36791.md) · 2026-10-27 · 72/100
@@ -207,12 +214,13 @@
 - [PhysBrain 1.5: From Vision-Language Models to Physical Foundation Models](papers/2609.14973.md) · 2026-09-14 · 60/100
 - [Self-Evolving Embodied Agents via Skill-Harness Evolution](papers/2608.11350.md) · 2026-08-11 · 51/100
 
-## <a id="cat-manipulation"></a>Manipulation · 61
+## <a id="cat-manipulation"></a>Manipulation · 62
 
 - [TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation](papers/2611.23143.md) · 2026-11-17 · 88/100
 - [HumanoidToolBench: Benchmarking Humanoid Tool Use from Selection to Mobile Execution](papers/2610.02089.md) · 2026-10-01 · 86/100
 - [ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models](papers/2611.21099.md) · 2026-11-16 · 85/100
 - [AdaDexTrack: Dynamic Modulation for Adaptive and Generalizable Dexterous Manipulation Tracking](papers/2610.33852.md) · 2026-10-24 · 83/100
+- [Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](papers/2611.26444.md) · 2026-11-19 · 80/100
 - [RoboTok: A Scalable Data Engine for Internet Demonstration Video Retrieval and Dexterous Manipulation Learning](papers/2609.03199.md) · 2026-09-02 · 80/100
 - [Pre-training Visual Dexterity in Simulation](papers/2608.15917.md) · 2026-08-16 · 78/100
 - [Lift, See, Act: Hierarchical Robot Policy Pretraining with 3D Foundation Models](papers/2611.20481.md) · 2026-11-16 · 77/100
@@ -271,8 +279,9 @@
 - [EaDex: A Cross-Embodiment Dexterous Manipulation Framework from Low-Cost Demonstrations](papers/2606.03268.md) · 2026-06-02 · 37/100
 - [Attention from Action, for Action: Emergent Visual Bottlenecks for Policy Learning](papers/2608.13422.md) · 2026-08-13
 
-## <a id="cat-locomotion"></a>Locomotion · 32
+## <a id="cat-locomotion"></a>Locomotion · 33
 
+- [WAM-Policy: World Action Models with On-Policy Distillation for Quadrupedal Loco-Manipulation](papers/2611.24011.md) · 2026-11-18 · 83/100
 - [GRAIL: Generating Humanoid Loco-Manipulation from 3D Assets and Video Priors](papers/2606.05160.md) · 2026-06-03 · 83/100
 - [Reflex: Visually Grounded Reactive Humanoid Control](papers/2610.12772.md) · 2026-10-08 · 80/100
 - [Humanoid-GPT: Scaling Data and Structure for Zero-Shot Motion Tracking](papers/2606.03985.md) · 2026-06-02 · 80/100
@@ -366,12 +375,13 @@
 - [Learning-Based Behavior Planning for Automated Driving: Real-World Integration and Deployment](papers/2608.12198.md) · 2026-08-12 · 52/100
 - [NavWM: A Unified Navigation World Model for Foresight-Driven Planning](papers/2606.24101.md) · 2026-06-23 · 48/100
 
-## <a id="cat-rl-il"></a>RL & Imitation Learning · 14
+## <a id="cat-rl-il"></a>RL & Imitation Learning · 15
 
 - [Diffusion Policy: Visuomotor Policy Learning via Action Diffusion](papers/2303.04137.md) · 2023-03-07 · 100/100
 - [Event2Reward: Learning Robotic Rewards from Progress Relations](papers/2610.39212.md) · 2026-10-29 · 77/100
 - [Revisiting Open-Loop Execution in Robotics: Toward Reactive, Higher-Performing Policies](papers/2608.15938.md) · 2026-08-16 · 77/100
 - [ODE Policy: Robot Learning via Action Dynamics, Not Actions](papers/2611.01729.md) · 2026-11-01 · 76/100
+- [DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play](papers/2611.24836.md) · 2026-11-18 · 74/100
 - [ExRL: Sample-Efficient Online Adaptation of Long-Chunk Policies via Execution Length Control](papers/2611.13482.md) · 2026-11-10 · 71/100
 - [PolicyIK: High-Precision Inverse Kinematics for Robot Arms with Reinforcement Learning](papers/2611.05372.md) · 2026-11-03 · 71/100
 - [DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning](papers/2610.32093.md) · 2026-10-23 · 71/100

@@ -4,7 +4,7 @@
 
 [首页](../../README.md) / [论文目录](../index.md) / World Models
 
-**81 篇** · 第 **1 / 6** 页 · 每页最多 15 篇
+**83 篇** · 第 **1 / 6** 页 · 每页最多 15 篇
 
 **1** · [2](world-model-2.md) · [3](world-model-3.md) · [4](world-model-4.md) · [5](world-model-5.md) · [6](world-model-6.md)
 按阅读优先级 → 总分 → 首次公开日期排序。
@@ -91,10 +91,10 @@
 
     DreamFAR 以接触关键帧维持双臂操作的长时预测，作者报告在三项任务、两个策略检查点上，仿真与实机平均进度的相关系数为 0.71。
 
-15. **[OnlyAct: Extracting Action Representations from Foundation Models for World Models](../papers/2611.14420.md)**
-    2026-11-10 · 值得关注 · **77/100** · 实质代码
+15. **[HINT-WAM: Hindsight-Informed Training for World Action Models](../papers/2611.24789.md)**
+    2026-11-18 · 值得关注 · **77/100** · 实质代码
 
-    OnlyAct从V-JEPA 2提取去场景的动作表征，在机器人、导航、游戏和驾驶视频检查跨域控制条件。
+    HINT-WAM 用示范的未来视频监督动作去噪；作者报告 LIBERO-90 成功率由全模型微调的 81.24% 提高到 85.18%。
 
 ---
 

@@ -4,7 +4,7 @@
 
 [首页](../../README.md) / [目录](../index.md) / Benchmarks
 
-**51 项** · Standardized evaluations for embodied AI
+**54 项** · Standardized evaluations for embodied AI
 
 - [CALVIN](#resource-calvin)
 - [Meta-World](#resource-meta-world)
@@ -57,6 +57,9 @@
 - [TCP4D Benchmark](#resource-tcp4d-benchmark)
 - [RoboCasa365](#resource-robocasa365)
 - [LIBERO-PRO](#resource-libero-pro)
+- [Mind2Act World](#resource-mind2act-world)
+- [QLM-Bench](#resource-qlm-bench)
+- [LIBERO-PoseShift](#resource-libero-poseshift)
 
 ## <a id="resource-calvin"></a>CALVIN
 
@@ -65,7 +68,7 @@ Long-horizon, language-conditioned manipulation benchmark.
 [项目](http://calvin.cs.uni-freiburg.de) [代码](https://github.com/mees/calvin) [论文](https://arxiv.org/abs/2112.03227)
 标签：language-conditioned / long-horizon
 <details>
-<summary>关联论文 1–9 / 9（提出 / 训练 / 评测）</summary>
+<summary>关联论文 1–10 / 11（提出 / 训练 / 评测）</summary>
 
 - eval · [AffordanceVLA: A Vision-Language-Action Model Empowering Action Generation through Affordance-Aware Understanding](../papers/2606.06155.md)
 - finetune · [SLIM-0.5B: Learning Action-Grounded Predictive Latents for Robot Manipulation](../papers/2608.09771.md)
@@ -76,6 +79,14 @@ Long-horizon, language-conditioned manipulation benchmark.
 - eval · [When One Step Is Enough: An Empirical Study of Euler Integration in Flow-Matching Policies](../papers/2610.30735.md)
 - finetune · [Concertina: Embodying Manipulation and Cognition in One Diffusion Vision-Language Model](../papers/2611.07513.md)
 - eval · [Concertina: Embodying Manipulation and Cognition in One Diffusion Vision-Language Model](../papers/2611.07513.md)
+- pretrain · [DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play](../papers/2611.24836.md)
+
+</details>
+
+<details>
+<summary>关联论文 11–11 / 11（提出 / 训练 / 评测）</summary>
+
+- eval · [DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play](../papers/2611.24836.md)
 
 </details>
 
@@ -104,7 +115,7 @@ Lifelong robot learning benchmark — 130 manipulation tasks across 4 suites.
 [项目](https://libero-project.github.io) [论文](https://arxiv.org/abs/2306.03310)
 标签：lifelong
 <details>
-<summary>关联论文 1–10 / 99（提出 / 训练 / 评测）</summary>
+<summary>关联论文 1–10 / 103（提出 / 训练 / 评测）</summary>
 
 - eval · [Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring](../papers/2605.30834.md)
 - eval · [Qwen-VLA: Alibaba's Embodied Foundation Model](../papers/2605.30280.md)
@@ -120,7 +131,7 @@ Lifelong robot learning benchmark — 130 manipulation tasks across 4 suites.
 </details>
 
 <details>
-<summary>关联论文 11–20 / 99（提出 / 训练 / 评测）</summary>
+<summary>关联论文 11–20 / 103（提出 / 训练 / 评测）</summary>
 
 - eval · [3DThinkVLA: Endowing Vision-Language-Action Models with Latent 3D Priors via 3D-Thinking-Guided Co-training](../papers/2606.04436.md)
 - eval · [VISTA: Vision-Grounded and Physics-Validated Adaptation of UMI data for VLA Training](../papers/2606.04708.md)
@@ -136,7 +147,7 @@ Lifelong robot learning benchmark — 130 manipulation tasks across 4 suites.
 </details>
 
 <details>
-<summary>关联论文 21–30 / 99（提出 / 训练 / 评测）</summary>
+<summary>关联论文 21–30 / 103（提出 / 训练 / 评测）</summary>
 
 - eval · [Geometric Action Model for Robot Policy Learning](../papers/2606.17046.md)
 - eval · [WAM-RL: World-Action Model Reinforcement Learning with Reconstruction Rewards and Online Video SFT](../papers/2606.17906.md)
@@ -152,7 +163,7 @@ Lifelong robot learning benchmark — 130 manipulation tasks across 4 suites.
 </details>
 
 <details>
-<summary>关联论文 31–40 / 99（提出 / 训练 / 评测）</summary>
+<summary>关联论文 31–40 / 103（提出 / 训练 / 评测）</summary>
 
 - eval · [World-to-Wrist: Task-Conditioned Future Wrist Modeling for Fine-Grained Robot Manipulation](../papers/2608.05369.md)
 - finetune · [DyPES-VLA: Learning Shared Dynamics Priors and Embodiment-Specific Control for Cross-Embodiment Manipulation](../papers/2608.06374.md)
@@ -168,7 +179,7 @@ Lifelong robot learning benchmark — 130 manipulation tasks across 4 suites.
 </details>
 
 <details>
-<summary>关联论文 41–50 / 99（提出 / 训练 / 评测）</summary>
+<summary>关联论文 41–50 / 103（提出 / 训练 / 评测）</summary>
 
 - eval · [AtlasVLA: Persistent World-Ego State Modeling for Vision-Language-Action Models](../papers/2608.06729.md)
 - eval · [Keep the Future, Drop the Rollout: RIFT for World Action Models](../papers/2608.11521.md)
@@ -184,7 +195,7 @@ Lifelong robot learning benchmark — 130 manipulation tasks across 4 suites.
 </details>
 
 <details>
-<summary>关联论文 51–60 / 99（提出 / 训练 / 评测）</summary>
+<summary>关联论文 51–60 / 103（提出 / 训练 / 评测）</summary>
 
 - eval · [FlashVLA: Streaming Action Decoding for Fast and Asynchronous VLA Inference](../papers/2608.27384.md)
 - eval · [Ropedia W0: Scaling Loco-Manipulation World Models across Embodiments with Human Experience](../papers/2610.26855.md)
@@ -200,7 +211,7 @@ Lifelong robot learning benchmark — 130 manipulation tasks across 4 suites.
 </details>
 
 <details>
-<summary>关联论文 61–70 / 99（提出 / 训练 / 评测）</summary>
+<summary>关联论文 61–70 / 103（提出 / 训练 / 评测）</summary>
 
 - eval · [Long-WAM: Scaling the Context of World-Action Models](../papers/2610.10528.md)
 - finetune · [Self-Distilling Future Video Representations for World Action Models](../papers/2610.30320.md)
@@ -216,7 +227,7 @@ Lifelong robot learning benchmark — 130 manipulation tasks across 4 suites.
 </details>
 
 <details>
-<summary>关联论文 71–80 / 99（提出 / 训练 / 评测）</summary>
+<summary>关联论文 71–80 / 103（提出 / 训练 / 评测）</summary>
 
 - eval · [RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions](../papers/2610.34356.md)
 - eval · [GAWM: A Compact Latent World-Action Model for Multi-Task Robot Manipulation](../papers/2610.37091.md)
@@ -232,7 +243,7 @@ Lifelong robot learning benchmark — 130 manipulation tasks across 4 suites.
 </details>
 
 <details>
-<summary>关联论文 81–90 / 99（提出 / 训练 / 评测）</summary>
+<summary>关联论文 81–90 / 103（提出 / 训练 / 评测）</summary>
 
 - eval · [PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations](../papers/2611.04870.md)
 - finetune · [Asynchronous Robot Policies](../papers/2611.05155.md)
@@ -248,7 +259,7 @@ Lifelong robot learning benchmark — 130 manipulation tasks across 4 suites.
 </details>
 
 <details>
-<summary>关联论文 91–99 / 99（提出 / 训练 / 评测）</summary>
+<summary>关联论文 91–100 / 103（提出 / 训练 / 评测）</summary>
 
 - finetune · [PAIR: Proprioception-Aligned Image-Ray Representations for Viewpoint-Robust Manipulation](../papers/2611.11798.md)
 - eval · [PAIR: Proprioception-Aligned Image-Ray Representations for Viewpoint-Robust Manipulation](../papers/2611.11798.md)
@@ -259,6 +270,16 @@ Lifelong robot learning benchmark — 130 manipulation tasks across 4 suites.
 - eval · [Stochastic Self-Distillation for Flow-Based Vision-Language-Action Models](../papers/2611.20460.md)
 - finetune · [Stochastic Self-Distillation for Flow-Based Vision-Language-Action Models](../papers/2611.20460.md)
 - eval · [VSpark: Speculative Decoding for Autoregressive Vision-Language-Action Models](../papers/2611.22666.md)
+- eval · [WAM-Policy: World Action Models with On-Policy Distillation for Quadrupedal Loco-Manipulation](../papers/2611.24011.md)
+
+</details>
+
+<details>
+<summary>关联论文 101–103 / 103（提出 / 训练 / 评测）</summary>
+
+- finetune · [HINT-WAM: Hindsight-Informed Training for World Action Models](../papers/2611.24789.md)
+- eval · [HINT-WAM: Hindsight-Informed Training for World Action Models](../papers/2611.24789.md)
+- finetune · [Towards Pose-Robust Few-Shot Vision-Language-Action Models](../papers/2611.24360.md)
 
 </details>
 
@@ -426,7 +447,7 @@ Reproducible real-to-sim eval suite — measures VLA gap between real and sim de
 
 [代码](https://github.com/RoboTwin-Platform/RoboTwin) [论文](https://arxiv.org/abs/2506.18088)
 <details>
-<summary>关联论文 1–10 / 34（提出 / 训练 / 评测）</summary>
+<summary>关联论文 1–10 / 39（提出 / 训练 / 评测）</summary>
 
 - eval · [GeoSem-WAM: Geometry- and Semantic-Aware World Action Models](../papers/2606.03188.md)
 - eval · [FlashVLA: Streaming Action Decoding for Fast and Asynchronous VLA Inference](../papers/2608.27384.md)
@@ -442,7 +463,7 @@ Reproducible real-to-sim eval suite — measures VLA gap between real and sim de
 </details>
 
 <details>
-<summary>关联论文 11–20 / 34（提出 / 训练 / 评测）</summary>
+<summary>关联论文 11–20 / 39（提出 / 训练 / 评测）</summary>
 
 - eval · [Coupling Execution Horizon and Sampling Depth in Flow-Matching VLA Policies](../papers/2610.32102.md)
 - finetune · [GeoMem-VLA: Internalizing 3D Scene Understanding into Temporal Memory for Vision-Language-Action Models](../papers/2610.29866.md)
@@ -458,7 +479,7 @@ Reproducible real-to-sim eval suite — measures VLA gap between real and sim de
 </details>
 
 <details>
-<summary>关联论文 21–30 / 34（提出 / 训练 / 评测）</summary>
+<summary>关联论文 21–30 / 39（提出 / 训练 / 评测）</summary>
 
 - eval · [PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations](../papers/2611.04870.md)
 - finetune · [SLA: Scaling Spatial-Language-Action Model via Continual Pre-training](../papers/2611.08373.md)
@@ -474,12 +495,17 @@ Reproducible real-to-sim eval suite — measures VLA gap between real and sim de
 </details>
 
 <details>
-<summary>关联论文 31–34 / 34（提出 / 训练 / 评测）</summary>
+<summary>关联论文 31–39 / 39（提出 / 训练 / 评测）</summary>
 
 - eval · [SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models](../papers/2611.17110.md)
 - pretrain · [TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation](../papers/2611.23143.md)
 - finetune · [TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation](../papers/2611.23143.md)
 - eval · [TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation](../papers/2611.23143.md)
+- finetune · [HINT-WAM: Hindsight-Informed Training for World Action Models](../papers/2611.24789.md)
+- eval · [HINT-WAM: Hindsight-Informed Training for World Action Models](../papers/2611.24789.md)
+- pretrain · [BiCAT: Bimanual Coordination Action Tokenization](../papers/2611.23499.md)
+- finetune · [BiCAT: Bimanual Coordination Action Tokenization](../papers/2611.23499.md)
+- eval · [BiCAT: Bimanual Coordination Action Tokenization](../papers/2611.23499.md)
 
 </details>
 
@@ -617,7 +643,7 @@ IsaacLab三任务九阶段G1移动操作评测，共享SONIC接口；资源发�
 
 [代码](https://github.com/sylvestf/LIBERO-plus) 
 <details>
-<summary>关联论文 1–6 / 6（提出 / 训练 / 评测）</summary>
+<summary>关联论文 1–7 / 7（提出 / 训练 / 评测）</summary>
 
 - eval · [SLA: Scaling Spatial-Language-Action Model via Continual Pre-training](../papers/2611.08373.md)
 - eval · [From Pixels to Actions - Towards Native Vision-Language-Action Policies](../papers/2611.06918.md)
@@ -625,6 +651,7 @@ IsaacLab三任务九阶段G1移动操作评测，共享SONIC接口；资源发�
 - eval · [ActionCodec2: A Streaming Action Tokenizer](../papers/2611.15490.md)
 - eval · [InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation](../papers/2611.22584.md)
 - eval · [VSpark: Speculative Decoding for Autoregressive Vision-Language-Action Models](../papers/2611.22666.md)
+- eval · [Towards Pose-Robust Few-Shot Vision-Language-Action Models](../papers/2611.24360.md)
 
 </details>
 
@@ -821,9 +848,10 @@ IsaacLab三任务九阶段G1移动操作评测，共享SONIC接口；资源发�
 
 [项目](https://univtac.github.io/) [代码](https://github.com/univtac/UniVTAC) 
 <details>
-<summary>关联论文 1–1 / 1（提出 / 训练 / 评测）</summary>
+<summary>关联论文 1–2 / 2（提出 / 训练 / 评测）</summary>
 
 - eval · [TaF-Foundation: Wrench-Grounded Cross-Sensor Tactile Representations](../papers/2611.20718.md)
+- eval · [TacInno: Teaching Vision-Language-Action Models the Contact Dynamics Beyond Vision and Action](../papers/2611.26405.md)
 
 </details>
 
@@ -886,6 +914,46 @@ MuJoCo 上七项隐藏物理量的操作任务，提供配对种子、专家力�
 <summary>关联论文 1–1 / 1（提出 / 训练 / 评测）</summary>
 
 - eval · [VSpark: Speculative Decoding for Autoregressive Vision-Language-Action Models](../papers/2611.22666.md)
+
+</details>
+
+## <a id="resource-mind2act-world"></a>Mind2Act World
+
+在双臂仿真中分开测试历史推理、受限动作执行及两者闭环组合的 30 项任务。
+
+[项目](https://mind2act-world.com/) [代码](https://github.com/Mind2Act/Mind2Act_World) 
+<details>
+<summary>关联论文 1–2 / 2（提出 / 训练 / 评测）</summary>
+
+- proposes · [Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](../papers/2611.26444.md)
+- eval · [Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](../papers/2611.26444.md)
+
+</details>
+
+## <a id="resource-qlm-bench"></a>QLM-Bench
+
+面向无机械臂四足机器人的十项语言条件前腿移动操作任务，配有一千条仿真示范和固定测试配置。
+
+[代码](https://github.com/AIGeeksGroup/WAM-Policy/tree/qlm-bench) 
+<details>
+<summary>关联论文 1–3 / 3（提出 / 训练 / 评测）</summary>
+
+- proposes · [WAM-Policy: World Action Models with On-Policy Distillation for Quadrupedal Loco-Manipulation](../papers/2611.24011.md)
+- finetune · [WAM-Policy: World Action Models with On-Policy Distillation for Quadrupedal Loco-Manipulation](../papers/2611.24011.md)
+- eval · [WAM-Policy: World Action Models with On-Policy Distillation for Quadrupedal Loco-Manipulation](../papers/2611.24011.md)
+
+</details>
+
+## <a id="resource-libero-poseshift"></a>LIBERO-PoseShift
+
+对 LIBERO 场景分别施加相机、机器人基座及复合位姿扰动，用固定划分评估策略对重新布置的鲁棒性。
+
+[代码](https://github.com/peacelwh/WACO) 
+<details>
+<summary>关联论文 1–2 / 2（提出 / 训练 / 评测）</summary>
+
+- proposes · [Towards Pose-Robust Few-Shot Vision-Language-Action Models](../papers/2611.24360.md)
+- eval · [Towards Pose-Robust Few-Shot Vision-Language-Action Models](../papers/2611.24360.md)
 
 </details>
 

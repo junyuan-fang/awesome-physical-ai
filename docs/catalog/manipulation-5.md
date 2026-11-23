@@ -4,7 +4,7 @@
 
 [首页](../../README.md) / [论文目录](../index.md) / Manipulation
 
-**61 篇** · 第 **5 / 5** 页 · 每页最多 15 篇
+**62 篇** · 第 **5 / 5** 页 · 每页最多 15 篇
 
 [1](manipulation.md) · [2](manipulation-2.md) · [3](manipulation-3.md) · [4](manipulation-4.md) · **5**
 按阅读优先级 → 总分 → 首次公开日期排序。
@@ -21,7 +21,12 @@
 🔥 **重点阅读**：≥80 且 E≥3 · 👀 **值得关注**：≥65 且未满足重点阅读条件。<br>
 **观察中**：<65 · **暂不评级**：证据不足，未完成评分。[完整评分细则 →](../METHODOLOGY.md)
 
-61. **[Attention from Action, for Action: Emergent Visual Bottlenecks for Policy Learning](../papers/2608.13422.md)**
+61. **[EaDex: A Cross-Embodiment Dexterous Manipulation Framework from Low-Cost Demonstrations](../papers/2606.03268.md)**
+    2026-06-02 · 观察中 · **37/100** · 未找到仓库
+
+    EaDex 用单个 RGB-D 相机采集人手示范、经 MANO 拟合与重定向生成跨灵巧手示范，并按接触奖励动态退火示范权重；作者报告 3 种灵巧手×3 个铰接物体仿真平均成功率 23.5%→36.5%。
+
+62. **[Attention from Action, for Action: Emergent Visual Bottlenecks for Policy Learning](../papers/2608.13422.md)**
     2026-08-13 · 暂不评级 · 实质代码
 
     Seeker 仅用动作监督从冻结 DINOv3 特征中学出随任务进度变化的关注区域，用于裁剪、背景增强与点云过滤，作者报告真机平均成功率由最佳基线 48.3% 提升到 76.7%。

@@ -4,7 +4,7 @@
 
 [首页](../../README.md) / [论文目录](../index.md) / Locomotion
 
-**32 篇** · 第 **1 / 3** 页 · 每页最多 15 篇
+**33 篇** · 第 **1 / 3** 页 · 每页最多 15 篇
 
 **1** · [2](locomotion-2.md) · [3](locomotion-3.md)
 按阅读优先级 → 总分 → 首次公开日期排序。
@@ -21,80 +21,80 @@
 🔥 **重点阅读**：≥80 且 E≥3 · 👀 **值得关注**：≥65 且未满足重点阅读条件。<br>
 **观察中**：<65 · **暂不评级**：证据不足，未完成评分。[完整评分细则 →](../METHODOLOGY.md)
 
-1. **[GRAIL: Generating Humanoid Loco-Manipulation from 3D Assets and Video Priors](../papers/2606.05160.md)**
+1. **[WAM-Policy: World Action Models with On-Policy Distillation for Quadrupedal Loco-Manipulation](../papers/2611.24011.md)**
+    2026-11-18 · 重点阅读 · **83/100** · 实质代码
+
+    WAM-Policy 把机械臂模型迁移到四足前腿操作；作者报告少步采样提速 14 倍，合并专用教师后 QLM-Bench 成功率为 85.0%。
+
+2. **[GRAIL: Generating Humanoid Loco-Manipulation from 3D Assets and Video Priors](../papers/2606.05160.md)**
     2026-06-03 · 重点阅读 · **83/100** · 实质代码
 
     在已知几何与尺度的 3D 场景中用视频基础模型生成人-物交互、再做度量 4D 重建并重定向到人形的全虚拟数据流水线 GRAIL；生成 2 万+序列，仅用其数据训练的 G1 真机拾取 84%、爬楼 90%。
 
-2. **[Reflex: Visually Grounded Reactive Humanoid Control](../papers/2610.12772.md)**
+3. **[Reflex: Visually Grounded Reactive Humanoid Control](../papers/2610.12772.md)**
     2026-10-08 · 重点阅读 · **80/100** · 实质代码
 
     三阶段训练的人形全身接箱框架：仿真第一视角 RGB-D 抓接成功率 85.7%，Unitree G1 真机 2.5 m/5 m 处达 65%/40%。
 
-3. **[Humanoid-GPT: Scaling Data and Structure for Zero-Shot Motion Tracking](../papers/2606.03985.md)**
+4. **[Humanoid-GPT: Scaling Data and Structure for Zero-Shot Motion Tracking](../papers/2606.03985.md)**
     2026-06-02 · 重点阅读 · **80/100** · 实质代码
 
     Humanoid-GPT 把约 300 个 PPO 专家蒸馏进因果 Transformer，基于 20 亿帧动作语料做人形零样本全身跟踪；作者报告 AMASS 测试成功率随规模升至 92.6%，G1 真机零样本跟踪舞蹈。
 
-4. **[Kimodo-Policy: Learning Kinematic Action Models for Humanoid Loco-Manipulation](../papers/2611.11554.md)**
+5. **[Kimodo-Policy: Learning Kinematic Action Models for Humanoid Loco-Manipulation](../papers/2611.11554.md)**
     2026-11-08 · 值得关注 · **77/100** · 实质代码
 
     Kimodo-Policy将冻结动作生成器变为闭环人形策略；作者报告HumanoidArena多任务72.14%、八项真机平均60%。
 
-5. **[GigaBrain-WBC-0.5: A Behavior World Model for Robust Whole-Body Control with Environment Interaction](../papers/2608.18234.md)**
+6. **[GigaBrain-WBC-0.5: A Behavior World Model for Robust Whole-Body Control with Environment Interaction](../papers/2608.18234.md)**
     2026-08-18 · 值得关注 · **77/100** · 实质代码
 
     行为世界模型式人形全身跟踪控制器，联合预测动作、下一状态与行为分布；作者报告地形交互成功率81.3%（最佳基线4.3倍）、摔倒恢复率99.3%。
 
-6. **[HANDOFF: Humanoid Agentic Task-Space Whole-Body Control via Distilled Complementary Teachers](../papers/2606.06493.md)**
+7. **[HANDOFF: Humanoid Agentic Task-Space Whole-Body Control via Distilled Complementary Teachers](../papers/2606.06493.md)**
     2026-06-04 · 值得关注 · **74/100** · 实质代码
 
     把动作跟踪、行走、摔倒恢复三个教师按动作切片与上下文蒸馏进单个 MoE 学生，以 10 维任务空间指令驱动 29 自由度 G1；作者报告匹配对比中鲁棒工作空间最大并完成 VLM 驱动的真机移动操作。
 
-7. **[PROOF: Perceptive Robustness via Out-of-Distribution Fallback for Legged Locomotion](../papers/2611.18305.md)**
+8. **[PROOF: Perceptive Robustness via Out-of-Distribution Fallback for Legged Locomotion](../papers/2611.18305.md)**
     2026-11-13 · 值得关注 · **71/100** · 部分开放
 
     PROOF在视觉失效时以不确定性门控退回本体感知策略，并在Go2上验证越障。
 
-8. **[Autonomous Trail Racing with a Bicycle Robot](../papers/2611.15280.md)**
+9. **[Autonomous Trail Racing with a Bicycle Robot](../papers/2611.15280.md)**
     2026-11-11 · 值得关注 · **71/100** · 部分开放
 
     联合学习导航与车体运动控制，真实自行车机器人在公里级山地路线平均3.26米每秒。
 
-9. **[LadderMan: Learning Humanoid Perceptive Ladder Climbing](../papers/2606.05873.md)**
+10. **[LadderMan: Learning Humanoid Perceptive Ladder Climbing](../papers/2606.05873.md)**
     2026-06-04 · 值得关注 · **71/100** · 未找到仓库
 
     人形感知爬梯系统 LadderMan：单条动捕参考经混合运动跟踪学多个爬梯专家，再以 DAgger+RL 蒸馏为深度视觉策略，借立体深度基础模型零样本上真机；G1 在三种真实梯子上爬梯并可在梯上遥操作作业。
 
-10. **[Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining](../papers/2610.00438.md)**
+11. **[Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining](../papers/2610.00438.md)**
     2026-09-30 · 值得关注 · **68/100** · 未找到仓库
 
     用 500 小时第一视角人体全身运动数据 HumanVerse-500 做三阶段预训练得到人形全身 VLA λ0；SIMPLE 六任务报告 90.0% 成功率，4 个真机任务平均 62.5%。
 
-11. **[SONIC-K1: Porting a Universal Humanoid Motion Tracker to a Small Humanoid on a Single GPU](../papers/2610.39327.md)**
+12. **[SONIC-K1: Porting a Universal Humanoid Motion Tracker to a Small Humanoid on a Single GPU](../papers/2610.39327.md)**
     2026-10-29 · 值得关注 · **66/100** · 实质代码
 
     SONIC-K1 复现全身动作跟踪并开放代码与权重，在1985段留出动作上报告97.4%的宽松标准通过率。
 
-12. **[Social Humanoid: Socially Responsive Human-Humanoid Interaction](../papers/2611.08407.md)**
+13. **[Social Humanoid: Socially Responsive Human-Humanoid Interaction](../papers/2611.08407.md)**
     2026-11-05 · 值得关注 · **65/100** · 未找到仓库
 
     Social Humanoid 用共享动作码本生成 G1 对人的全身响应，构建 260 小时 HHI 数据，但尚无互动质量用户研究。
 
-13. **[Perceptive Humanoid Motion from Simulation](../papers/2611.06908.md)**
+14. **[Perceptive Humanoid Motion from Simulation](../papers/2611.06908.md)**
     2026-11-04 · 值得关注 · **65/100** · 未找到仓库
 
     HALO 从千个合成家庭学习视觉语言运动，作者报告六个未映射真实环境中 360 次单技能试验平均成功率 91%。
 
-14. **[GRAFT: Geometry-Aware Residual Adaptation for Foundation Trackers](../papers/2610.36507.md)**
+15. **[GRAFT: Geometry-Aware Residual Adaptation for Foundation Trackers](../papers/2610.36507.md)**
     2026-10-27 · 值得关注 · **65/100** · 未找到仓库
 
     GRAFT冻结全身跟踪器，仅学习地形条件下肢残差，在四种基础控制器及真实G1上验证。
-
-15. **[Watch Your Step: Anticipated Perception for Humanoid Locomotion](../papers/2610.29612.md)**
-    2026-10-21 · 值得关注 · **65/100** · 未找到仓库
-
-    预测未来落脚点并只观察局部地形，作者报告约三分之一训练迭代达到相同难度，且零样本部署 G1。
 
 ---
 

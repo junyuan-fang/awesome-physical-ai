@@ -4,9 +4,9 @@
 
 [首页](../../README.md) / [论文目录](../index.md) / Vision-Language-Action (VLA)
 
-**101 篇** · 第 **1 / 7** 页 · 每页最多 15 篇
+**106 篇** · 第 **1 / 8** 页 · 每页最多 15 篇
 
-**1** · [2](vla-2.md) · [3](vla-3.md) · [4](vla-4.md) · [5](vla-5.md) · [6](vla-6.md) · [7](vla-7.md)
+**1** · [2](vla-2.md) · [3](vla-3.md) · [4](vla-4.md) · [5](vla-5.md) · [6](vla-6.md) · [7](vla-7.md) · [8](vla-8.md)
 按阅读优先级 → 总分 → 首次公开日期排序。
 
 **评分速查** · 每项 1–5 分，按权重合计为 100 分制，用于安排阅读顺序。
@@ -31,72 +31,72 @@
 
     NVIDIA 开放的人形通用 VLA：System 2 VLM + System 1 DiT flow-matching 双系统，用真机、仿真、神经生成轨迹与人类视频「数据金字塔」训练；作者报告在三套仿真基准与 GR-1 真机上优于基线。
 
-3. **[Breaking the Vision-Action Shortcut: Latent Interface Training for Generalizable Robotics Foundation Models](../papers/2609.12641.md)**
+3. **[Towards Pose-Robust Few-Shot Vision-Language-Action Models](../papers/2611.24360.md)**
+    2026-11-18 · 重点阅读 · **88/100** · 实质代码
+
+    WACO 用机械臂与静态场景分别估计相机和基座偏移，作者报告四项 UR5e 任务在三种位姿偏移下的平均成功率从 43.3% 提高至 80.0%。
+
+4. **[Breaking the Vision-Action Shortcut: Latent Interface Training for Generalizable Robotics Foundation Models](../papers/2609.12641.md)**
     2026-09-11 · 重点阅读 · **86/100** · 实质代码
 
     提出 Latent Interface Training 两阶段训练：先学无图像的空间目标动作先验，再经位姿监督潜接口注入视觉；4 个 VLA/WAM 架构上 LIBERO-Plus 总体提升 3.87–10.70 点。
 
-4. **[RDT-1B: A Diffusion Foundation Model for Bimanual Manipulation](../papers/2410.07864.md)**
+5. **[RDT-1B: A Diffusion Foundation Model for Bimanual Manipulation](../papers/2410.07864.md)**
     2024-10-10 · 重点阅读 · **86/100** · 实质代码 · 经典工作
 
     1.2B 参数扩散 Transformer 双臂操作基础模型，用物理可解释的统一动作空间在多机器人数据上预训练；作者报告在 ALOHA 真机上零样本泛化与 1–5 次示范学新技能均优于 ACT、OpenVLA、Octo。
 
-5. **[Has GPT-6-Astra Achieved Embodied Intelligence?](../papers/2610.22471.md)**
+6. **[Has GPT-6-Astra Achieved Embodied Intelligence?](../papers/2610.22471.md)**
     2026-10-15 · 重点阅读 · **85/100** · 实质代码
 
     该报告在 12 个基准上用 ICL+扩展步数协议评测 GPT-6-Astra，并在 8 类真机平台验证；作者报告 LIBERO-Ultra-Long 98.8%、RoboDojo 81.9%，但成本与实体验证仍是瓶颈。
 
-6. **[Geometric Action Model for Robot Policy Learning](../papers/2606.17046.md)**
+7. **[Geometric Action Model for Robot Policy Learning](../papers/2606.17046.md)**
     2026-06-15 · 重点阅读 · **83/100** · 实质代码
 
     把几何基础模型 DA3 在中间层切开插入因果预测器，同时解码未来深度与动作；作者报告 1.4B 模型 LIBERO-Plus 85.5%、单步 6.9 ms，真机换视角更稳健。
 
-7. **[World-Language-Action Model for Unified World Modeling, Language Reasoning, and Action Synthesis](../papers/2606.05979.md)**
+8. **[World-Language-Action Model for Unified World Modeling, Language Reasoning, and Action Synthesis](../papers/2606.05979.md)**
     2026-06-04 · 重点阅读 · **83/100** · 实质代码
 
     提出世界-语言-动作模型 WLA：自回归 VLM 骨干同时预测文本子任务与经 World Expert 监督的物理动态，推理可关闭世界分支；WLA-0（2B 激活）作者报告 RoboTwin2.0 Clean 92.94%、RMBench 56.5%、单次推理 40 ms。
 
-8. **[VSpark: Speculative Decoding for Autoregressive Vision-Language-Action Models](../papers/2611.22666.md)**
+9. **[TacInno: Teaching Vision-Language-Action Models the Contact Dynamics Beyond Vision and Action](../papers/2611.26405.md)**
+    2026-11-19 · 重点阅读 · **80/100** · 实质代码
+
+    TacInno 让策略预测视觉与动作难以解释的触觉变化；作者报告四项 Franka 真机任务平均成功率为 70.5%，替换触觉输入后降至 40.0%。
+
+10. **[VSpark: Speculative Decoding for Autoregressive Vision-Language-Action Models](../papers/2611.22666.md)**
     2026-11-17 · 重点阅读 · **80/100** · 实质代码
 
     VSpark 复用被拒绝分支上的动作预测并重新逐词元核验，作者报告四种 VLA 在 LIBERO 上的平均解码加速为 1.28–2.10 倍。
 
-9. **[FlashVLA: Streaming Action Decoding for Fast and Asynchronous VLA Inference](../papers/2608.27384.md)**
+11. **[BiCAT: Bimanual Coordination Action Tokenization](../papers/2611.23499.md)**
+    2026-11-17 · 重点阅读 · **80/100** · 实质代码
+
+    BiCAT 将左右臂动作分别编码并显式交换信息，作者报告在 RoboTwin 2.0 十项任务上成功率为 69.3%，比最强对照高 17.6 个百分点。
+
+12. **[FlashVLA: Streaming Action Decoding for Fast and Asynchronous VLA Inference](../papers/2608.27384.md)**
     2026-08-27 · 重点阅读 · **80/100** · 实质代码
 
     FlashVLA 让多个动作块以错开的噪声水平在流式缓冲区中联合去噪，每步产出一个可执行块，作者报告 LIBERO 上异步执行 2.43 倍提速且成功率升至 97.8%，真机 30 Hz 控制。
 
-10. **[HAF: Adapting Generalist VLAs to Humanoid Whole-Body Loco-manipulation via Hierarchical Action Flow and Spectral Latent RL](../papers/2608.16837.md)**
+13. **[HAF: Adapting Generalist VLAs to Humanoid Whole-Body Loco-manipulation via Hierarchical Action Flow and Spectral Latent RL](../papers/2608.16837.md)**
     2026-08-17 · 重点阅读 · **80/100** · 实质代码
 
     HAF 将通用流匹配 VLA 改为"行走/头部→腰部→双臂"三阶段分层去噪，并在冻结骨干上做 DCT 低维噪声空间离线到在线 SAC；作者报告 7 项真机人形任务平均分 70.5%，高于最强基线 53.3%。
 
-11. **[$\tau_0$-VLA: a Hierarchical Robot Foundation Model with World-Model-Guided Test-Time Computation](../papers/2608.16885.md)**
+14. **[$\tau_0$-VLA: a Hierarchical Robot Foundation Model with World-Model-Guided Test-Time Computation](../papers/2608.16885.md)**
     2026-08-17 · 重点阅读 · **80/100** · 实质代码
 
     τ0-VLA 用 40,115 小时真机数据训练分层机器人基础模型，高层以世界模型预测子任务结果并做束搜索；作者报告真机长程任务平均成功率 45%（π0.5 为 22.5%），测试时计算进一步提升，代码与权重已开源。
 
-12. **[TurboVLA: Real-Time Vision-Language-Action Model at 32 Hz on an RTX 4090 with <1 GB VRAM](../papers/2607.27205.md)**
+15. **[TurboVLA: Real-Time Vision-Language-Action Model at 32 Hz on an RTX 4090 with <1 GB VRAM](../papers/2607.27205.md)**
     2026-07-29 · 重点阅读 · **80/100** · 实质代码
 
     去掉 LLM 主干、以 BERT 文本编码与双向视觉-语言交叉注意力直接映射到动作块的紧凑 VLA；作者报告 0.2B 参数在 LIBERO 平均 97.6%、RTX 4090 上 31.2 ms 与 0.9 GiB 显存，0.4B 版 RoboTwin 2.0 达 88.06%。
 
-13. **[Xiaomi-Robotics-1: Scaling Vision-Language-Action Models with over 100K Hours of Real-World Trajectories](../papers/2607.15330.md)**
-    2026-07-16 · 重点阅读 · **80/100** · 实质代码
-
-    小米以 10 万+小时 UMI 真实轨迹（VLM 自动标注状态转移）预训练 2.6B–10.5B VLA，再用约 1 万小时跨本体数据后训练；作者报告 RoboCasa365 成功率 57.4%（此前最佳 46.6%）。
-
-14. **[Being-H0.5: Scaling Human-Centric Robot Learning for Cross-Embodiment Generalization](../papers/2601.12993.md)**
-    2026-01-19 · 重点阅读 · **80/100** · 实质代码
-
-    以人类交互轨迹为「母语」的跨本体 VLA：3.5 万小时 UniHand-2.0 语料、30 种本体统一动作空间；作者报告 LIBERO 98.9%、RoboCasa 53.9%，单一检查点控制 5 种真机。
-
-15. **[ActionCodec2: A Streaming Action Tokenizer](../papers/2611.15490.md)**
-    2026-11-11 · 值得关注 · **77/100** · 实质代码
-
-    ActionCodec2以误差反馈量化和Set-BPE逐步释放动作，减少整块解码等待并检验连续时钟控制。
-
 ---
 
-**第 1 页** · [第 2 页](vla-2.md) · [第 3 页](vla-3.md) · [第 4 页](vla-4.md) · [第 5 页](vla-5.md) · [第 6 页](vla-6.md) · [第 7 页](vla-7.md)
+**第 1 页** · [第 2 页](vla-2.md) · [第 3 页](vla-3.md) · [第 4 页](vla-4.md) · [第 5 页](vla-5.md) · [第 6 页](vla-6.md) · [第 7 页](vla-7.md) · [第 8 页](vla-8.md)
 [返回论文目录](../index.md)

@@ -9,11 +9,11 @@
 
 具身智能、机器人基础模型与物理 AI 的论文和资源导航。以中文评审说明贡献、证据与复现条件。
 
-**353 篇论文** · 40 个数据集 · 11 个仿真器 · 51 个基准 · 13 个工具
+**363 篇论文** · 46 个数据集 · 12 个仿真器 · 54 个基准 · 13 个工具
 
 [论文目录](docs/index.md) · [阅读优先级 Top 20](docs/rankings.md) · [日报 / 周报 / 月报](digests/README.md) · [专题](topics/README.md) · [如何看评分](#scoring)
 
-> 最近完成扫描：**2026-11-19** · [查看本次报告](digests/daily/2026-11-19.md)。
+> 最近完成扫描：**2026-11-21** · [查看本次报告](digests/daily/2026-11-21.md)。
 
 ## <a id="contents"></a>从哪里开始
 
@@ -23,11 +23,14 @@
 | 做操作与策略学习 | [操作](docs/catalog/manipulation.md) → [RL / 模仿学习](docs/catalog/rl-il.md) → [示教数据](docs/resources/datasets.md) |
 | 做人形与移动机器人 | [运动控制](docs/catalog/locomotion.md) → [导航](docs/catalog/navigation.md) → [评测基准](docs/resources/benchmarks.md) |
 | 把方法部署到真机 | [仿真器](docs/resources/simulators.md) → [Sim-to-Real](docs/catalog/sim2real.md) → [工具](docs/resources/tools.md) |
-| 快速跟进近期工作 | [最近扫描报告](digests/daily/2026-11-19.md) · [近期精选](#weekly-picks) |
+| 快速跟进近期工作 | [最近扫描报告](digests/daily/2026-11-21.md) · [近期精选](#weekly-picks) |
 
 ## <a id="weekly-picks"></a>近期精选
 
 最近一次扫描日前 7 天新收录的重点论文，首页最多展示 5 篇。[阅读优先级 Top 20 →](docs/rankings.md)
+
+- **[Towards Pose-Robust Few-Shot Vision-Language-Action Models](docs/papers/2611.24360.md)** · 2026-11-18 · 88/100
+  WACO 用机械臂与静态场景分别估计相机和基座偏移，作者报告四项 UR5e 任务在三种位姿偏移下的平均成功率从 43.3% 提高至 80.0%。
 
 - **[TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation](docs/papers/2611.23143.md)** · 2026-11-17 · 88/100
   TCP4D 从单目视频恢复末端位姿并生成动作，作者报告在 RoboTwin 2.0 的 48 项任务上，同分布成功率为 69.19%，环境随机化后为 10.94%。
@@ -35,14 +38,11 @@
 - **[ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models](docs/papers/2611.21099.md)** · 2026-11-16 · 85/100
   ForceHarness 把接触力转成可调用的技能和物理量，作者报告冻结模型在 FR3 六项实机任务中由 2/60 次成功升至 54/60 次。
 
-- **[VSpark: Speculative Decoding for Autoregressive Vision-Language-Action Models](docs/papers/2611.22666.md)** · 2026-11-17 · 80/100
-  VSpark 复用被拒绝分支上的动作预测并重新逐词元核验，作者报告四种 VLA 在 LIBERO 上的平均解码加速为 1.28–2.10 倍。
+- **[WAM-Policy: World Action Models with On-Policy Distillation for Quadrupedal Loco-Manipulation](docs/papers/2611.24011.md)** · 2026-11-18 · 83/100
+  WAM-Policy 把机械臂模型迁移到四足前腿操作；作者报告少步采样提速 14 倍，合并专用教师后 QLM-Bench 成功率为 85.0%。
 
-- **[DreamFAR: Real-Time and Long-Horizon Interaction with Diverse Objects](docs/papers/2611.22001.md)** · 2026-11-16 · 79/100
-  DreamFAR 以接触关键帧维持双臂操作的长时预测，作者报告在三项任务、两个策略检查点上，仿真与实机平均进度的相关系数为 0.71。
-
-- **[Lift, See, Act: Hierarchical Robot Policy Pretraining with 3D Foundation Models](docs/papers/2611.20481.md)** · 2026-11-16 · 77/100
-  LSA 用人类视频中的三维监督预训练视觉编码器，在 Franka 四项任务及两种换色设置上平均成功率为 68.3%，HRP 为 41.7%。
+- **[Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](docs/papers/2611.26444.md)** · 2026-11-19 · 80/100
+  Mind2Act World 将操作任务分为推理、执行与闭环组合三组，作者报告最强智能体在组合组仅完成 36/300 回合。
 
 ## 研究方向
 
@@ -50,14 +50,14 @@
 
 | 方向 | 内容 | 篇数 |
 |---|---|---:|
-| <a id="foundation-models"></a>Foundation Models for Robotics | [Vision-Language-Action (VLA)](docs/catalog/vla.md) / [World Models](docs/catalog/world-model.md) / [Other Generalist Models](docs/catalog/foundation-general.md) | 192 |
-| <a id="manipulation"></a>Manipulation | [Manipulation](docs/catalog/manipulation.md) | 61 |
-| <a id="locomotion"></a>Locomotion | [Locomotion](docs/catalog/locomotion.md) | 32 |
+| <a id="foundation-models"></a>Foundation Models for Robotics | [Vision-Language-Action (VLA)](docs/catalog/vla.md) / [World Models](docs/catalog/world-model.md) / [Other Generalist Models](docs/catalog/foundation-general.md) | 199 |
+| <a id="manipulation"></a>Manipulation | [Manipulation](docs/catalog/manipulation.md) | 62 |
+| <a id="locomotion"></a>Locomotion | [Locomotion](docs/catalog/locomotion.md) | 33 |
 | <a id="teleoperation"></a>Teleoperation | [Teleoperation](docs/catalog/teleoperation.md) | 12 |
 | <a id="sim2real"></a>Sim-to-Real | [Sim-to-Real](docs/catalog/sim2real.md) | 14 |
 | <a id="scene"></a>3D Scene Understanding | [3D Scene Understanding](docs/catalog/scene.md) | 5 |
 | <a id="navigation"></a>Navigation & Mobility | [Navigation & Mobility](docs/catalog/navigation.md) | 17 |
-| <a id="rl-il"></a>RL & Imitation Learning | [RL & Imitation Learning](docs/catalog/rl-il.md) | 14 |
+| <a id="rl-il"></a>RL & Imitation Learning | [RL & Imitation Learning](docs/catalog/rl-il.md) | 15 |
 | <a id="tutorials"></a>Tutorials & Surveys | [Tutorials & Surveys](docs/catalog/tutorials.md) | 6 |
 
 [全部论文目录 →](docs/index.md) · [一页式标题索引（便于全文搜索）→](docs/all-papers.md)
@@ -66,9 +66,9 @@
 
 | 资源 | 用途 | 数量 |
 |---|---|---:|
-| <a id="datasets"></a>[Datasets](docs/resources/datasets.md) | Robot trajectories, demonstrations, scene datasets | 40 |
-| <a id="simulators"></a>[Simulators](docs/resources/simulators.md) | Isaac Sim, MuJoCo, Genesis, and friends | 11 |
-| <a id="benchmarks"></a>[Benchmarks](docs/resources/benchmarks.md) | Standardized evaluations for embodied AI | 51 |
+| <a id="datasets"></a>[Datasets](docs/resources/datasets.md) | Robot trajectories, demonstrations, scene datasets | 46 |
+| <a id="simulators"></a>[Simulators](docs/resources/simulators.md) | Isaac Sim, MuJoCo, Genesis, and friends | 12 |
+| <a id="benchmarks"></a>[Benchmarks](docs/resources/benchmarks.md) | Standardized evaluations for embodied AI | 54 |
 | <a id="tools"></a>[Tools & Libraries](docs/resources/tools.md) | Open-source frameworks for building embodied AI | 13 |
 | <a id="companies"></a>[Companies & Industry](docs/resources/companies.md) | Humanoid and embodied AI startups with valuation tracker | 19 |
 

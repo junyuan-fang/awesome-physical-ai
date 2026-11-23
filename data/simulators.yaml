@@ -109,3 +109,12 @@ simulators:
     code: https://github.com/google-deepmind/mujoco_warp
   added: '2026-11-16'
   last_check: '2026-11-16'
+- id: legs-sim
+  name: LEGS
+  desc: 用实景高斯重建和可交互物体合成 G1 人形移动操作示范与闭环评测场景。
+  links:
+    project: https://hojjunekim.github.io/legs/
+    paper: https://arxiv.org/abs/2606.01458
+  subcategory: locomotion
+  added: '2026-11-23'
+  last_check: '2026-11-23'

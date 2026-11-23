@@ -4,7 +4,7 @@
 
 [首页](../../README.md) / [目录](../index.md) / Simulators
 
-**11 项** · Isaac Sim, MuJoCo, Genesis, and friends
+**12 项** · Isaac Sim, MuJoCo, Genesis, and friends
 
 - [Isaac Lab](#resource-isaac-lab)
 - [Isaac Sim](#resource-isaac-sim)
@@ -17,6 +17,7 @@
 - [PrimeSim](#resource-primesim)
 - [Cosmos 3 Interactive Simulation](#resource-cosmos3-interactive-sim)
 - [MuJoCo Warp](#resource-mujoco-warp)
+- [LEGS](#resource-legs-sim)
 
 ## <a id="resource-isaac-lab"></a>Isaac Lab
 
@@ -60,7 +61,7 @@ NVIDIA's full robot simulator with photorealistic rendering.
 [项目](https://developer.nvidia.com/isaac/sim) 
 标签：photorealistic / gpu / nvidia
 <details>
-<summary>关联论文 1–7 / 7（提出 / 训练 / 评测）</summary>
+<summary>关联论文 1–10 / 10（提出 / 训练 / 评测）</summary>
 
 - eval · [LeVERB: Humanoid Whole-Body Control with Latent Vision-Language Instruction](../papers/2506.13751.md)
 - eval · [NavVerse: Benchmarking Indoor-to-Outdoor Embodied Navigation in Continuous Robot Simulation](../papers/2607.19695.md)
@@ -69,6 +70,9 @@ NVIDIA's full robot simulator with photorealistic rendering.
 - eval · [PolicyIK: High-Precision Inverse Kinematics for Robot Arms with Reinforcement Learning](../papers/2611.05372.md)
 - pretrain · [TwinBridge: Digital Twin-Driven Policy and Reward Transfer for Real-World Reinforcement Learning in Laboratory Robotics](../papers/2611.06442.md)
 - eval · [What World Model Does Active Object Search Need? A Study under Imperfect Detection](../papers/2611.15689.md)
+- eval · [Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](../papers/2611.26444.md)
+- pretrain · [MoRE: Mixture-of-Experts for Multi-Physics Robotic World Models](../papers/2611.25336.md)
+- eval · [TacInno: Teaching Vision-Language-Action Models the Contact Dynamics Beyond Vision and Action](../papers/2611.26405.md)
 
 </details>
 
@@ -172,6 +176,19 @@ MuJoCo的Warp GPU并行后端，BlinkMimic用于G1动作跟踪训练和模拟评
 <summary>关联论文 1–1 / 1（提出 / 训练 / 评测）</summary>
 
 - eval · [BlinkMimic: Training a Humanoid Motion Tracker in Minutes on a Single GPU](../papers/2611.16422.md)
+
+</details>
+
+## <a id="resource-legs-sim"></a>LEGS
+
+用实景高斯重建和可交互物体合成 G1 人形移动操作示范与闭环评测场景。
+
+[项目](https://hojjunekim.github.io/legs/) [论文](https://arxiv.org/abs/2606.01458)
+<details>
+<summary>关联论文 1–2 / 2（提出 / 训练 / 评测）</summary>
+
+- finetune · [WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation](../papers/2611.25251.md)
+- eval · [WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation](../papers/2611.25251.md)
 
 </details>
 

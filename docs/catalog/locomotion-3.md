@@ -4,7 +4,7 @@
 
 [首页](../../README.md) / [论文目录](../index.md) / Locomotion
 
-**32 篇** · 第 **3 / 3** 页 · 每页最多 15 篇
+**33 篇** · 第 **3 / 3** 页 · 每页最多 15 篇
 
 [1](locomotion.md) · [2](locomotion-2.md) · **3**
 按阅读优先级 → 总分 → 首次公开日期排序。
@@ -21,12 +21,17 @@
 🔥 **重点阅读**：≥80 且 E≥3 · 👀 **值得关注**：≥65 且未满足重点阅读条件。<br>
 **观察中**：<65 · **暂不评级**：证据不足，未完成评分。[完整评分细则 →](../METHODOLOGY.md)
 
-31. **[DynaWM: Dynamics-Aware Distillation with World Model and Momentum Targets for Smooth Locomotion over Continuous Stairs](../papers/2606.24089.md)**
+31. **[Imagine2Real: Towards Zero-shot Humanoid-Object Interaction via Video Generative Priors](../papers/2605.22272.md)**
+    2026-05-21 · 观察中 · **51/100** · 未找到仓库
+
+    Imagine2Real 用视频生成模型合成人形-物体交互视频，提取机器人基座、双手与物体的稀疏 4D 关键点，在行为基础模型潜空间内跟踪；作者报告 MuJoCo 中搬箱成功率 82.65%，并在动捕环境下零样本实机演示。
+
+32. **[DynaWM: Dynamics-Aware Distillation with World Model and Momentum Targets for Smooth Locomotion over Continuous Stairs](../papers/2606.24089.md)**
     2026-06-23 · 观察中 · **48/100** · 未找到仓库
 
     在并发师生框架中以世界模型状态预测正则教师编码器、以动量目标编码器稳定学生蒸馏，用于双足轮式机器人连续楼梯；作者报告 20 cm 宽台阶成功率 89.3%，CTS 等基线失败。
 
-32. **[T-GMP: Terrain-conditioned Generative Motion Priors for Versatile and Natural Humanoid Locomotion](../papers/2606.06944.md)**
+33. **[T-GMP: Terrain-conditioned Generative Motion Priors for Versatile and Natural Humanoid Locomotion](../papers/2606.06944.md)**
     2026-06-05 · 观察中 · **48/100** · 未找到仓库
 
     用 CVAE 从少量地形配对的动捕-状态数据学习地形条件运动先验，并以地形条件判别器做对抗式 RL；作者报告七类地形通过率均高于 AMP 与纯 RL 基线，并在 Kuavo 人形真机上部署。

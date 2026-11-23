@@ -4,9 +4,9 @@
 
 [首页](../../README.md) / [论文目录](../index.md) / Vision-Language-Action (VLA)
 
-**101 篇** · 第 **3 / 7** 页 · 每页最多 15 篇
+**106 篇** · 第 **3 / 8** 页 · 每页最多 15 篇
 
-[1](vla.md) · [2](vla-2.md) · **3** · [4](vla-4.md) · [5](vla-5.md) · [6](vla-6.md) · [7](vla-7.md)
+[1](vla.md) · [2](vla-2.md) · **3** · [4](vla-4.md) · [5](vla-5.md) · [6](vla-6.md) · [7](vla-7.md) · [8](vla-8.md)
 按阅读优先级 → 总分 → 首次公开日期排序。
 
 **评分速查** · 每项 1–5 分，按权重合计为 100 分制，用于安排阅读顺序。
@@ -21,82 +21,82 @@
 🔥 **重点阅读**：≥80 且 E≥3 · 👀 **值得关注**：≥65 且未满足重点阅读条件。<br>
 **观察中**：<65 · **暂不评级**：证据不足，未完成评分。[完整评分细则 →](../METHODOLOGY.md)
 
-31. **[HEX: Humanoid-Aligned Experts for Cross-Embodiment Whole-Body Manipulation](../papers/2604.07993.md)**
+31. **[RL$^2$-VLA: Adaptive RL Latent Compositional Steering with Test-Time Scaling for Vision-Language-Action Models](../papers/2607.26991.md)**
+    2026-07-29 · 值得关注 · **74/100** · 实质代码
+
+    在冻结 VLA 推理时，用基于动作专家潜变量训练的离线 RL 流策略组合引导动作采样，且仅在失败检测器报警时启用；作者报告 SIMPLER/PolaRiS 分布外任务最高提升 17.3%。
+
+32. **[LARA: Latent Action Representation Alignment for Vision-Language-Action Models](../papers/2606.07100.md)**
+    2026-06-05 · 值得关注 · **74/100** · 实质代码
+
+    以 REPA 式表征对齐联合训练潜动作模型与扩散 VLA，可用于预训练、后训练增强与潜动作精炼；作者报告 OXE 约束下 LIBERO 88.6%，G1 真机少样本适配平均提升约 32%。
+
+33. **[AffordanceVLA: A Vision-Language-Action Model Empowering Action Generation through Affordance-Aware Understanding](../papers/2606.06155.md)**
+    2026-06-04 · 值得关注 · **74/100** · 实质代码
+
+    在 MoT 架构中加入 Which2Act/Where2Act/How2Act 结构化可供性预测作为中间监督，用 8.8M 定位/指点样本三阶段训练；作者报告 LIBERO 平均 95.8%，真机复杂任务 82.9% 对 π0 44.8%。
+
+34. **[HEX: Humanoid-Aligned Experts for Cross-Embodiment Whole-Body Manipulation](../papers/2604.07993.md)**
     2026-04-09 · 值得关注 · **74/100** · 实质代码
 
     面向全尺寸双足人形的全身操作 VLA：人形对齐的统一状态表示 + MoE 本体感知预测器 + 历史 token；作者报告在天工 2.0/3.0 真机 7 项任务上优于 π0、GR00T N1.5 等基线。
 
-32. **[Concertina: Embodying Manipulation and Cognition in One Diffusion Vision-Language Model](../papers/2611.07513.md)**
+35. **[Concertina: Embodying Manipulation and Cognition in One Diffusion Vision-Language Model](../papers/2611.07513.md)**
     2026-11-05 · 值得关注 · **72/100** · 实质代码
 
     Concertina在共享扩散VLM内生成连续动作；作者报告LIBERO成功率98.15%、LIBERO-Plus为85.9%、CALVIN ABC-D链长4.142。
 
-33. **[AgenticRoboRL: Bringing Coding-Agent Post-Training to Agentic Robotics](../papers/2610.28589.md)**
+36. **[AgenticRoboRL: Bringing Coding-Agent Post-Training to Agentic Robotics](../papers/2610.28589.md)**
     2026-10-20 · 值得关注 · **72/100** · 实质代码
 
     把编码智能体的 SFT+多轮 RL 后训练搬给机器人 planner；9B 规划器在 LIBERO-PRO 成功率 18.1%→71.0%（无外部记忆），逼近带记忆 Codex(GPT-5.5) 的 72.1%，并开源框架与 checkpoint。
 
-34. **[Zetta $\zeta$: An Efficient Closed-Loop Embodied Harness for Self-Evolving Physical Intelligence](../papers/2608.16590.md)**
+37. **[Zetta $\zeta$: An Efficient Closed-Loop Embodied Harness for Self-Evolving Physical Intelligence](../papers/2608.16590.md)**
     2026-08-17 · 值得关注 · **72/100** · 实质代码
 
     Zetta 为冻结的 VLA 演化代码化运行时 critic 与恢复技能，形成闭环具身 harness；作者报告在 LIBERO-Pro 与 RoboCasa 留出种子上分别达 90.8% 与 93.6%，并配套 Z-Infra 提升 rollout 吞吐。
 
-35. **[Stochastic Self-Distillation for Flow-Based Vision-Language-Action Models](../papers/2611.20460.md)**
+38. **[Stochastic Self-Distillation for Flow-Based Vision-Language-Action Models](../papers/2611.20460.md)**
     2026-11-16 · 值得关注 · **71/100** · 实质代码
 
     VLA-SSD 将迭代动作流蒸馏为单步随机生成器，作者报告 GRPO 后 LIBERO 四套任务平均成功率为 93.0%。
 
-36. **[VLA-MOPD: On-Policy Distillation for Multi-Task VLA Policy Consolidation](../papers/2611.12286.md)**
+39. **[VLA-MOPD: On-Policy Distillation for Multi-Task VLA Policy Consolidation](../papers/2611.12286.md)**
     2026-11-09 · 值得关注 · **71/100** · 实质代码
 
     VLA-MOPD在学生访问状态匹配多教师流转移；LIBERO作者报告98.9% success-once。
 
-37. **[AutoVLA-D: Learn a Trajectory-Geometric Condition from Reasoning for Autonomous Driving VLA](../papers/2611.12382.md)**
+40. **[AutoVLA-D: Learn a Trajectory-Geometric Condition from Reasoning for Autonomous Driving VLA](../papers/2611.12382.md)**
     2026-11-09 · 值得关注 · **71/100** · 实质代码
 
     AutoVLA-D先生成离散轨迹几何条件再预测连续轨迹，在NAVSIM、nuScenes与NeuroNCAP评测。
 
-38. **[SLA: Scaling Spatial-Language-Action Model via Continual Pre-training](../papers/2611.08373.md)**
+41. **[SLA: Scaling Spatial-Language-Action Model via Continual Pre-training](../papers/2611.08373.md)**
     2026-11-05 · 值得关注 · **71/100** · 实质代码
 
     SLA以三维教师对齐持续预训练VLA；作者报告在LIBERO-Plus上成功率87.4%，推理架构保持不变。
 
-39. **[ForceLDM: A Force-aware Latent Dynamics Model for Contact-Rich Manipulation](../papers/2611.03294.md)**
+42. **[ForceLDM: A Force-aware Latent Dynamics Model for Contact-Rich Manipulation](../papers/2611.03294.md)**
     2026-11-02 · 值得关注 · **71/100** · 实质代码
 
     ForceLDM把未来力与光流蒸馏进VLA；作者报告五项xArm真机接触任务平均成功率87.1%，较最强基线Seer提高14.9个百分点。
 
-40. **[HeLM: Hierarchical Explicit Language Memory for Non-Markovian Manipulation](../papers/2611.02660.md)**
+43. **[HeLM: Hierarchical Explicit Language Memory for Non-Markovian Manipulation](../papers/2611.02660.md)**
     2026-11-02 · 值得关注 · **71/100** · 实质代码
 
     HeLM用显式语言记忆追踪跨回合任务状态；作者报告五项回合内真机任务子任务成功率85.7%，较关键帧基线提高12.8个百分点。
 
-41. **[VLA-$Δ$: Learning Physical State Transition for Vision-Language-Action Models](../papers/2610.21306.md)**
+44. **[VLA-$Δ$: Learning Physical State Transition for Vision-Language-Action Models](../papers/2610.21306.md)**
     2026-10-15 · 值得关注 · **71/100** · 实质代码
 
     VLA-Δ 在预训练中用未来状态差文本、结构化转移槽与光流显式监督物理状态变化；作者报告 LIBERO 98.4%、RoboTwin 2.0 平均 90.06%，真机 68.0%。
 
-42. **[What Matters for Latent Actions in Robot Learning](../papers/2608.19613.md)**
+45. **[What Matters for Latent Actions in Robot Learning](../papers/2608.19613.md)**
     2026-08-20 · 值得关注 · **71/100** · 实质代码
 
     在统一框架下系统比较41种潜动作模型设计（建模范式、正则、集成方式），结论包括LAPO仍是强基线、正则强度比类型更关键，潜动作微调VLM可改善下游策略。
 
-43. **[World Tokens: Enhancing Embodied Policies with Training-Time World Modeling](../papers/2608.09730.md)**
-    2026-08-10 · 值得关注 · **71/100** · 实质代码
-
-    world tokens 同时条件化训练期视频去噪器并作为动作专家唯一上下文，部署时移除视频分支；作者报告 LIBERO 98.2%、SIMPLER WidowX 71.5%，延迟约 62 ms。
-
-44. **[World-to-Wrist: Task-Conditioned Future Wrist Modeling for Fine-Grained Robot Manipulation](../papers/2608.05369.md)**
-    2026-08-05 · 值得关注 · **71/100** · 实质代码
-
-    以 VLM 中的潜在建模 token 为接口、结合腕部历史预测未来腕部 V-JEPA 潜变量并注入动作头，辅以 W2-CoT 结构化标注；作者报告 LIBERO 98.5%、LIBERO-Plus 84.0%，推理超 80 Hz。
-
-45. **[T-Rex: Tactile-Reactive Dexterous Manipulation](../papers/2606.17055.md)**
-    2026-06-15 · 值得关注 · **71/100** · 未找到仓库
-
-    100 小时触觉同步双臂灵巧数据中训练+低频动作专家/高频触觉专家级联流匹配的 VLA；作者报告 12 项真机触觉任务平均成功率 65%，比最强基线高 30 个百分点。
-
 ---
 
-[第 1 页](vla.md) · [第 2 页](vla-2.md) · **第 3 页** · [第 4 页](vla-4.md) · [第 5 页](vla-5.md) · [第 6 页](vla-6.md) · [第 7 页](vla-7.md)
+[第 1 页](vla.md) · [第 2 页](vla-2.md) · **第 3 页** · [第 4 页](vla-4.md) · [第 5 页](vla-5.md) · [第 6 页](vla-6.md) · [第 7 页](vla-7.md) · [第 8 页](vla-8.md)
 [返回论文目录](../index.md)

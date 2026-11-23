@@ -2623,3 +2623,184 @@ entries:
   reason: 名额限制：InertialWorld 将场景网格与可随动作移动的局部记忆结合；开关抽屉评测比较四种 RT-1 策略与真实参照的成功率差距。官方仓库当前只有标题，尚缺实现与检查点供复核。
   date: '2026-11-19'
   run: '2026-11-19'
+- arxiv_id: '2611.23676'
+  title: 'Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need'
+  decision: exclude
+  reason: 增量有限：在 π0.5 配 LEAP 手的两项仿真任务中比较五种微调配方，可指导该设置下的检查点选择，尚难推广到其他灵巧手或真机。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.23961'
+  title: '3DTouch: A Tactile-aware VLA Model with 3D Geometric Relations for Dexterous Manipulation'
+  decision: defer
+  reason: 本轮暂缓：五项真机任务显示共享坐标系的视觉与触觉有互补作用，但测试集中在同一 UR7e/XHand 组合；本轮触觉方向优先收录同时验证仿真、真机与传感器依赖的 TacInno。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.26596'
+  title: 'PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation'
+  decision: defer
+  reason: 本轮暂缓：长程执行器的真机咖啡任务使用动作捕捉与从仿真手工转移的阶段谓词。各阶段以抵达该阶段的回合为分母，需区别于整条任务成功率。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.24494'
+  title: 'RECLAIM: Robot-Vision-Informed Adversarial Patch Defense via Embodied Attention Feedback'
+  decision: defer
+  reason: 本轮暂缓：四套 LIBERO 仿真中的防御结果有参考价值，但至少一次成功的任务占比与逐回合成功率含义不同，真机上的控制延迟仍是部署问题。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.26565'
+  title: 'PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity'
+  decision: defer
+  reason: 本轮暂缓：九类投掷任务补足动力学评测，但多种策略在出手前已失败，极低的端到端成功率难以单独衡量抛物物理推断；基准可另行跟进。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.26293'
+  title: 'LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for Whole-Body Control'
+  decision: defer
+  reason: 本轮上限内暂缓：统一全身模仿学习接口及跨机型动作追踪实验有独立资源价值，留待基准专题收录；官方代码、数据和部署仓库均已在论文列明。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.25656'
+  title: 'A$^2$-VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery'
+  decision: defer
+  reason: 本轮暂缓：在重建场景中筛选工具可供性，再检验三项真机工具任务，证据集中于这三类功能；留待跨工具策略复查。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.24585'
+  title: 'SHAPE: Discrete Supervision and Parallel Continuous Streams for Learning Dexterous Manipulation from Egocentric
+    Human Data'
+  decision: defer
+  reason: 本轮暂缓：双动作读出有针对性，末端位姿与关节读出的结论分别对应人到机迁移和有机器人示范的精细控制；本轮优先收录提供多档人类预训练规模对照的工作。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.25474'
+  title: 'TuringPAI: A Foundation for On-Device Physical AI'
+  decision: defer
+  reason: 本轮暂缓：共享小型视觉语言底座兼顾驾驶与操作，但单片 Orin-X 的车载 12 Hz 属于驾驶分支，操作分支的主要任务成绩来自 LIBERO，两个条件需分开解读。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.24925'
+  title: 'Render the Robot, Generate the World: One Video World Model Across Embodiments'
+  decision: defer
+  reason: 本轮暂缓：八种形态共享渲染条件的设计有价值，主要比较留出轨迹上的图像与物体运动预测；本轮优先收录直接检验模型对闭环策略改进作用的研究。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.24310'
+  title: Proprioceptive Simultaneous Base and Terrain Elevation Estimation for Legged Robot Locomotion
+  decision: exclude
+  reason: 超出范围：用不变扩展卡尔曼滤波与足端高程图互相校正机体估计，研究对象是经典状态估计，未训练或评估学习策略。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.25980'
+  title: 'Learning What Actions Change: Action Effect Matching for Dynamics-Faithful World Models'
+  decision: defer
+  reason: 本轮上限内暂缓：动作扰动匹配在 DROID 上提高了策略排序的相关性，也检验了规划收益；作者项目页链接的 al-folio 是网页模板，后续应跟进正式训练实现。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.23926'
+  title: 'GTI: Grounding Task Intent Throughout Long-Horizon VLA Manipulation'
+  decision: defer
+  reason: 本轮暂缓：阶段性视觉目标和失败回滚在 PiPER 等任务上有收益，但两类里程碑不足以描述反复接触与重新抓取；适用范围集中在可作这种分解的长程任务。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.23843'
+  title: 'RePlan-VLA: Progress-Aware Replanning for Long-Horizon Vision-Language-Action Models'
+  decision: defer
+  reason: 本轮暂缓：以进度监测和重规划复用现有短程策略，在 CALVIN、RoboCasa365 有正向结果；无法逆转的执行失败仍限制这一恢复机制。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.23714'
+  title: 'ExecGap: Exploiting Command-Execution Gap for Patch Attacks on Vision-Language-Action Models'
+  decision: defer
+  reason: 本轮暂缓：论文以仿真和真机研究动作指令与实际执行偏差带来的鲁棒性问题；适合与针对同类误差的防护评测一起复查。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.26161'
+  title: 'One View, One Action: Spatially Generalizable VLAs through Observation-Aligned Experts and Cross Graph Consistency'
+  decision: defer
+  reason: 本轮暂缓：多视角坐标系监督和基座单专家推理在视角偏移下有效；同方向本轮优先收录明确区分相机位移和基座位移且公开扰动配置的 WACO。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.26239'
+  title: Teaching Vision-Language-Action Models to Stop Safely
+  decision: defer
+  reason: 本轮暂缓：中途接管时同时考察停止与持物安全有价值，但实验限于可安全保持姿态的任务、单一策略与固定训练种子；跨平台停机行为值得专题复查。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.26242'
+  title: 'FastRoverVLA: Fast Vision-Language-Action Execution for Off-Road Autonomous Driving'
+  decision: defer
+  reason: 本轮暂缓：在两套越野数据上以更少视觉请求降低位移误差，执行成本来自串行回放，现有对照不足以判断实际驾驶闭环的纠偏收益。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.25587'
+  title: 'Cognitive-Horizon Action Chunking: Memory-Guided Adaptive Reasoning for Embodied Navigation'
+  decision: defer
+  reason: 本轮暂缓：依据访问历史调度导航推理能减少调用，但 R2R-CE 的成功率同时下降 10.82 个百分点，四项室内实测的每种方法共 40 次；适合在固定成功率或固定算力条件下复查。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.25243'
+  title: 'Verify2Act: Critic-Guided Latent World Models for Verifying Language-Conditioned Manipulation Plans'
+  decision: defer
+  reason: 本轮暂缓：潜空间审查器在 CALVIN 和六项真机任务中比较了多种规划方案；真机每项仅十次，统计受底层抓放失败影响，留作规划验证方向候选。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.24940'
+  title: '$Z$-sight: Unifying Vision-Language-Action and Latent World Modeling'
+  decision: defer
+  reason: 待补复现材料：联合预测视觉潜变量与动作，在 SIMPLE 和 G1 上已有闭环结果；项目页所列官方代码地址当前返回 404，留待可核对预训练与评测配置时复查。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.23963'
+  title: 'CoRA-VTLA: Contact-Guided Attention and Queryable Response Memory for Tactile Post-Training'
+  decision: defer
+  reason: 本轮暂缓：最近接触响应记忆与视线监督在三项真机任务和仿真中有收益；同方向优先收录在相同感知输入下显式移除触觉并测量闭环变化的 TacInno。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.25461'
+  title: 'ActMem: From Latent Memory Reasoning to Grounded Robotic Action'
+  decision: defer
+  reason: 待补复现材料：长时记忆推理在 RoboMemArena 与真机任务上有定量结果，但官方权重库目前仅含说明文件，暂缓核定可复现性。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.25958'
+  title: Learning optimal gaits and styles for terrain-adaptive quadruped locomotion
+  decision: defer
+  reason: 本轮暂缓：分层策略在十一种候选步态中按地形、速度与指定指标选择步态；所谓最优依赖候选步态库和评价指标，适合在运动控制专题单独比较。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.25778'
+  title: 'ECHO: In-Context Behavior foundation model for Humanoid Whole-Body Control'
+  decision: defer
+  reason: 本轮暂缓：G1 试验展示了基于交互历史做残差适配的能力；整理复用条件时需区分基础运动追踪器与 ECHO 专用的先验、适配器和训练配置。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.24138'
+  title: 'Ego2X: Contact-aware Transfer from Egocentric Human Data to Any Robot'
+  decision: defer
+  reason: 本轮暂缓：接触约束重定向改善了人手深度、目标接触实现率及 RoboTwin 2.0 中的策略成功率；从人类单目视频生成的示范在物理机器人上的闭环表现仍值得跟进。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.24074'
+  title: 'SemPhys: Semantic-Physical Co-Learning for Humanoid Motion Generation via Differentiable World Models'
+  decision: defer
+  reason: 本轮暂缓：以跟踪控制器执行后的整段动作做语义监督，BONES-SEED 中检索与人评支持动作对齐；指标主要针对指令和运动片段的对应，操作任务迁移仍需单独评估。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.25788'
+  title: 'Collision-Free Is Not Enough: Passage-Conditioned Navigation for Wheeled-Legged Robots'
+  decision: exclude
+  reason: 范围边界：贡献是对已示教路线记录台阶入口并在重规划后校正；学习步态作为固定执行器，论文验证的是无需训练的导航规则。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.25667'
+  title: 'CauSyncVLA: Causal Latent World Modeling for Asynchronous Robot Control'
+  decision: defer
+  reason: 本轮暂缓：异步感知记忆更新在 LIBERO-10 和 Franka 实机有效，但每秒分发动作数、首动作响应时间和推理吞吐是不同指标；留待与同硬件控制器按一致时序复查。
+  date: '2026-11-23'
+  run: '2026-11-21'
+- arxiv_id: '2611.25580'
+  title: 'FlashX: Scaling Robotic Experience Reuse for Embodied Agents with CBA-Based NAND Flash'
+  decision: defer
+  reason: 本轮暂缓：基于 NAND 的经验检索同时评估策略表现和存储代价，但系统级提速与能耗来自 RTL 综合和建模，仍缺装有该存储系统的机器人端到端实测。
+  date: '2026-11-23'
+  run: '2026-11-21'

@@ -4,7 +4,7 @@
 
 [首页](../../README.md) / [目录](../index.md) / Datasets
 
-**40 项** · Robot trajectories, demonstrations, scene datasets
+**46 项** · Robot trajectories, demonstrations, scene datasets
 
 - [Open X-Embodiment (RT-X)](#resource-open-x-embodiment)
 - [DROID](#resource-droid)
@@ -46,6 +46,12 @@
 - [SharpaDex v1.0](#resource-sharpadex-v1)
 - [HiddenPhys Expert Demonstrations](#resource-hiddenphys-demos)
 - [ABC-130K](#resource-abc-130k)
+- [Mind2Act World Training Demonstrations](#resource-mind2act-train)
+- [Awaken-Human](#resource-awaken-human)
+- [DiWALI CALVIN Human Play](#resource-diwali-calvin-human-play)
+- [BiCAT Real-Robot Demonstrations](#resource-bicat-real-demos)
+- [MoRE-WM Data](#resource-more-wm-data)
+- [TacInno UniVTAC Demonstrations](#resource-tacinno-univtac-demos)
 
 ## <a id="resource-open-x-embodiment"></a>Open X-Embodiment (RT-X)
 
@@ -87,7 +93,7 @@ Diverse real-world manipulation dataset from 564 scenes, 13 institutions.
 规模：76k demonstrations
 标签：real-world / multi-institution
 <details>
-<summary>关联论文 1–10 / 28（提出 / 训练 / 评测）</summary>
+<summary>关联论文 1–10 / 29（提出 / 训练 / 评测）</summary>
 
 - pretrain · [Qwen-VLA: Alibaba's Embodied Foundation Model](../papers/2605.30280.md)
 - pretrain · [GR00T N1: An Open Foundation Model for Generalist Humanoid Robots](../papers/2503.14734.md)
@@ -103,7 +109,7 @@ Diverse real-world manipulation dataset from 564 scenes, 13 institutions.
 </details>
 
 <details>
-<summary>关联论文 11–20 / 28（提出 / 训练 / 评测）</summary>
+<summary>关联论文 11–20 / 29（提出 / 训练 / 评测）</summary>
 
 - finetune · [RL$^2$-VLA: Adaptive RL Latent Compositional Steering with Test-Time Scaling for Vision-Language-Action Models](../papers/2607.26991.md)
 - pretrain · [Ego2Robot: Scalable Robot Data Synthesis from Egocentric Human Data](../papers/2608.02580.md)
@@ -119,7 +125,7 @@ Diverse real-world manipulation dataset from 564 scenes, 13 institutions.
 </details>
 
 <details>
-<summary>关联论文 21–28 / 28（提出 / 训练 / 评测）</summary>
+<summary>关联论文 21–29 / 29（提出 / 训练 / 评测）</summary>
 
 - pretrain · [Asynchronous Robot Policies](../papers/2611.05155.md)
 - pretrain · [SLA: Scaling Spatial-Language-Action Model via Continual Pre-training](../papers/2611.08373.md)
@@ -129,6 +135,7 @@ Diverse real-world manipulation dataset from 564 scenes, 13 institutions.
 - eval · [OnlyAct: Extracting Action Representations from Foundation Models for World Models](../papers/2611.14420.md)
 - pretrain · [TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation](../papers/2611.23143.md)
 - eval · [TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation](../papers/2611.23143.md)
+- finetune · [MoRE: Mixture-of-Experts for Multi-Physics Robotic World Models](../papers/2611.25336.md)
 
 </details>
 
@@ -603,6 +610,85 @@ NEO-VLA处理后的约223万回合动作语料，提供Arrow动作行、相机�
 
 - pretrain · [DreamFAR: Real-Time and Long-Horizon Interaction with Diverse Objects](../papers/2611.22001.md)
 - eval · [DreamFAR: Real-Time and Long-Horizon Interaction with Diverse Objects](../papers/2611.22001.md)
+
+</details>
+
+## <a id="resource-mind2act-train"></a>Mind2Act World Training Demonstrations
+
+为 30 项操作任务的三个难度各提供 50 条经仿真状态验证的专家示范。
+
+
+<details>
+<summary>关联论文 1–2 / 2（提出 / 训练 / 评测）</summary>
+
+- proposes · [Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](../papers/2611.26444.md)
+- finetune · [Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](../papers/2611.26444.md)
+
+</details>
+
+## <a id="resource-awaken-human"></a>Awaken-Human
+
+论文报告约五万小时的第一视角视频与同步全身运动；公开预览为一段带动作标注、相机标定和身体追踪的录像。
+
+[项目](https://engineai-robotics.github.io/Awaken-HI/) 
+<details>
+<summary>关联论文 1–2 / 2（提出 / 训练 / 评测）</summary>
+
+- proposes · [Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience](../papers/2611.26420.md)
+- pretrain · [Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience](../papers/2611.26420.md)
+
+</details>
+
+## <a id="resource-diwali-calvin-human-play"></a>DiWALI CALVIN Human Play
+
+CALVIN 环境 D 中以模拟人臂采集的自由交互轨迹，用于从无机器人动作标签的图像转移学习潜动作世界模型。
+
+[项目](https://diwali.cs.uni-freiburg.de/) 
+<details>
+<summary>关联论文 1–2 / 2（提出 / 训练 / 评测）</summary>
+
+- proposes · [DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play](../papers/2611.24836.md)
+- pretrain · [DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play](../papers/2611.24836.md)
+
+</details>
+
+## <a id="resource-bicat-real-demos"></a>BiCAT Real-Robot Demonstrations
+
+BiCAT 作者发布的 SO-101、Unitree G1 与双臂 YAM 遥操作轨迹，按机型提供机器人状态、动作和相机观测。
+
+
+<details>
+<summary>关联论文 1–2 / 2（提出 / 训练 / 评测）</summary>
+
+- proposes · [BiCAT: Bimanual Coordination Action Tokenization](../papers/2611.23499.md)
+- finetune · [BiCAT: Bimanual Coordination Action Tokenization](../papers/2611.23499.md)
+
+</details>
+
+## <a id="resource-more-wm-data"></a>MoRE-WM Data
+
+将刚体、软体仿真交互与真实玩具及 DROID 操作整理为物体和末端点云时序，含材料字段和分片校验和。
+
+[代码](https://github.com/MoRE-Robo/MoRE-WM) 
+<details>
+<summary>关联论文 1–3 / 3（提出 / 训练 / 评测）</summary>
+
+- proposes · [MoRE: Mixture-of-Experts for Multi-Physics Robotic World Models](../papers/2611.25336.md)
+- pretrain · [MoRE: Mixture-of-Experts for Multi-Physics Robotic World Models](../papers/2611.25336.md)
+- finetune · [MoRE: Mixture-of-Experts for Multi-Physics Robotic World Models](../papers/2611.25336.md)
+
+</details>
+
+## <a id="resource-tacinno-univtac-demos"></a>TacInno UniVTAC Demonstrations
+
+用 UniVTAC 专家脚本生成的八项任务示范，每项一百条，含相机、关节和双指触觉数据；论文使用其中六项。
+
+[代码](https://github.com/LisavilaLee/TacInno) 
+<details>
+<summary>关联论文 1–2 / 2（提出 / 训练 / 评测）</summary>
+
+- proposes · [TacInno: Teaching Vision-Language-Action Models the Contact Dynamics Beyond Vision and Action](../papers/2611.26405.md)
+- finetune · [TacInno: Teaching Vision-Language-Action Models the Contact Dynamics Beyond Vision and Action](../papers/2611.26405.md)
 
 </details>
 
