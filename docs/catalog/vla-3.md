@@ -56,45 +56,45 @@
 
     Zetta 为冻结的 VLA 演化代码化运行时 critic 与恢复技能，形成闭环具身 harness；作者报告在 LIBERO-Pro 与 RoboCasa 留出种子上分别达 90.8% 与 93.6%，并配套 Z-Infra 提升 rollout 吞吐。
 
-38. **[Stochastic Self-Distillation for Flow-Based Vision-Language-Action Models](../papers/2611.20460.md)**
+38. **[Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience](../papers/2611.26420.md)**
+    2026-11-19 · 值得关注 · **71/100** · 部分开放
+
+    Awaken-HI 让人类全身运动与机器人动作共用动作专家，作者报告经 T800 微调后八项真机任务平均成功率为 93.75%。
+
+39. **[Stochastic Self-Distillation for Flow-Based Vision-Language-Action Models](../papers/2611.20460.md)**
     2026-11-16 · 值得关注 · **71/100** · 实质代码
 
     VLA-SSD 将迭代动作流蒸馏为单步随机生成器，作者报告 GRPO 后 LIBERO 四套任务平均成功率为 93.0%。
 
-39. **[VLA-MOPD: On-Policy Distillation for Multi-Task VLA Policy Consolidation](../papers/2611.12286.md)**
+40. **[VLA-MOPD: On-Policy Distillation for Multi-Task VLA Policy Consolidation](../papers/2611.12286.md)**
     2026-11-09 · 值得关注 · **71/100** · 实质代码
 
     VLA-MOPD在学生访问状态匹配多教师流转移；LIBERO作者报告98.9% success-once。
 
-40. **[AutoVLA-D: Learn a Trajectory-Geometric Condition from Reasoning for Autonomous Driving VLA](../papers/2611.12382.md)**
+41. **[AutoVLA-D: Learn a Trajectory-Geometric Condition from Reasoning for Autonomous Driving VLA](../papers/2611.12382.md)**
     2026-11-09 · 值得关注 · **71/100** · 实质代码
 
     AutoVLA-D先生成离散轨迹几何条件再预测连续轨迹，在NAVSIM、nuScenes与NeuroNCAP评测。
 
-41. **[SLA: Scaling Spatial-Language-Action Model via Continual Pre-training](../papers/2611.08373.md)**
+42. **[SLA: Scaling Spatial-Language-Action Model via Continual Pre-training](../papers/2611.08373.md)**
     2026-11-05 · 值得关注 · **71/100** · 实质代码
 
     SLA以三维教师对齐持续预训练VLA；作者报告在LIBERO-Plus上成功率87.4%，推理架构保持不变。
 
-42. **[ForceLDM: A Force-aware Latent Dynamics Model for Contact-Rich Manipulation](../papers/2611.03294.md)**
+43. **[ForceLDM: A Force-aware Latent Dynamics Model for Contact-Rich Manipulation](../papers/2611.03294.md)**
     2026-11-02 · 值得关注 · **71/100** · 实质代码
 
     ForceLDM把未来力与光流蒸馏进VLA；作者报告五项xArm真机接触任务平均成功率87.1%，较最强基线Seer提高14.9个百分点。
 
-43. **[HeLM: Hierarchical Explicit Language Memory for Non-Markovian Manipulation](../papers/2611.02660.md)**
+44. **[HeLM: Hierarchical Explicit Language Memory for Non-Markovian Manipulation](../papers/2611.02660.md)**
     2026-11-02 · 值得关注 · **71/100** · 实质代码
 
     HeLM用显式语言记忆追踪跨回合任务状态；作者报告五项回合内真机任务子任务成功率85.7%，较关键帧基线提高12.8个百分点。
 
-44. **[VLA-$Δ$: Learning Physical State Transition for Vision-Language-Action Models](../papers/2610.21306.md)**
+45. **[VLA-$Δ$: Learning Physical State Transition for Vision-Language-Action Models](../papers/2610.21306.md)**
     2026-10-15 · 值得关注 · **71/100** · 实质代码
 
     VLA-Δ 在预训练中用未来状态差文本、结构化转移槽与光流显式监督物理状态变化；作者报告 LIBERO 98.4%、RoboTwin 2.0 平均 90.06%，真机 68.0%。
-
-45. **[What Matters for Latent Actions in Robot Learning](../papers/2608.19613.md)**
-    2026-08-20 · 值得关注 · **71/100** · 实质代码
-
-    在统一框架下系统比较41种潜动作模型设计（建模范式、正则、集成方式），结论包括LAPO仍是强基线、正则强度比类型更关键，潜动作微调VLM可改善下游策略。
 
 ---
 

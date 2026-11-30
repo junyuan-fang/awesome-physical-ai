@@ -32,7 +32,7 @@
     PhysX-Omni 用 VLM 统一生成刚体、可形变与铰接的仿真就绪 3D 资产，并发布 PhysXVerse（8.7K 资产）与 PhysX-Bench；作者报告几何与物理属性指标多数优于 PhysX-Anything 等。
 
 3. **[HomeWorld: A Unified Floorplan-to-Furnished Framework for Generating Controllable, Densely Interactive Whole-Home Scenes](../papers/2606.06390.md)**
-    2026-06-04 · 观察中 · **57/100** · 占位仓库
+    2026-06-04 · 值得关注 · **69/100** · 实质代码
 
     以 30 万真实户型训练 LLM 生成可控户型，再经俯视/第一视角“漫游”式图像生成、VLM 纠错与小物体摆放得到可仿真的整屋场景；作者报告布局碰撞与越界率低于 Holodeck、LayoutVLM 等。
 

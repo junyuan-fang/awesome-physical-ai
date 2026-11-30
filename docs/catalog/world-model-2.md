@@ -86,15 +86,15 @@
 
     将 drifting 生成模型用于动作条件世界模型，单次前向生成未来帧（40+ FPS）；作者报告在 Bridge-V2、RT-1 等 5 个数据集上比扩散基线快 12 倍以上且画质相当或更好，并可用于动作筛选与离线策略评估。
 
-29. **[RynnWorld-Latent: A Cross-Embodiment World Model Conditioned on Universal Latent Actions](../papers/2610.36791.md)**
+29. **[MotionWAM: Towards Foundation World Action Models for Real-Time Humanoid Loco-Manipulation](../papers/2606.09215.md)**
+    2026-06-08 · 值得关注 · **74/100** · 实质代码
+
+    以 Cosmos 视频 DiT 单次前向的中间去噪特征条件化动作 DiT，预测统一全身运动潜变量驱动人形移动操作；作者报告 G1 九项真机任务总体成功率比最强 VLA 基线高 30 个点以上。
+
+30. **[RynnWorld-Latent: A Cross-Embodiment World Model Conditioned on Universal Latent Actions](../papers/2610.36791.md)**
     2026-10-27 · 值得关注 · **72/100** · 实质代码
 
     RynnWorld-Latent用通用潜动作联合学习多形态视频动力学，并研究合成数据对操作策略的作用。
-
-30. **[ALPS: Visual State Encoders for World Models](../papers/2610.30120.md)**
-    2026-10-21 · 值得关注 · **72/100** · 实质代码
-
-    ALPS 统一状态、语言和重建表征，作者报告冻结编码器的 LIBERO 策略平均成功率为 85.5%。
 
 ---
 

@@ -21,55 +21,55 @@
 🔥 **重点阅读**：≥80 且 E≥3 · 👀 **值得关注**：≥65 且未满足重点阅读条件。<br>
 **观察中**：<65 · **暂不评级**：证据不足，未完成评分。[完整评分细则 →](../METHODOLOGY.md)
 
-16. **[World In-Context Learning for Agentic Robot Manipulation](../papers/2611.12885.md)**
+16. **[EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming](../papers/2611.16728.md)**
+    2026-11-12 · 值得关注 · **71/100** · 实质代码
+
+    EgoX共享模态接口并预测未来本体潜变量，13个任务与本体组合的平均进度由0.63至0.80。
+
+17. **[World In-Context Learning for Agentic Robot Manipulation](../papers/2611.12885.md)**
     2026-11-09 · 值得关注 · **71/100** · 实质代码
 
     RoboScript以单示范和仿真排练更新任务记忆；作者报告RoboTwin 2.0两种设置平均成功率83.4%。
 
-17. **[RoboTryOn: Synthesizing Dexterous Robot Demonstrations from Human Videos via Virtual Try-On](../papers/2611.05163.md)**
+18. **[RoboTryOn: Synthesizing Dexterous Robot Demonstrations from Human Videos via Virtual Try-On](../papers/2611.05163.md)**
     2026-11-03 · 值得关注 · **71/100** · 实质代码
 
     把人类视频转换为灵巧机器人示范；作者报告两机器人七项无目标任务遥操作示范的平均成功率由约2%升至60%。
 
-18. **[LOGIV: Graph-Verified Execution with Causal Local Repair for Long-Horizon Robot Tasks](../papers/2610.40016.md)**
+19. **[LOGIV: Graph-Verified Execution with Causal Local Repair for Long-Horizon Robot Tasks](../papers/2610.40016.md)**
     2026-10-29 · 值得关注 · **71/100** · 实质代码
 
     LOGIV持续检查任务依赖并局部修复，三项真实任务成功试验由12/30增至17/30。
 
-19. **[DONIC: Generalist Dexterous Bimanual Tracking Control from Human Demonstrations](../papers/2610.29997.md)**
+20. **[DONIC: Generalist Dexterous Bimanual Tracking Control from Human Demonstrations](../papers/2610.29997.md)**
     2026-10-21 · 值得关注 · **71/100** · 实质代码
 
     首个通用双手灵巧跟踪器 DONIC 与多视角双手交互数据集 BiHOI；单 checkpoint 无需微调在未见轨迹/未见物体成功率 86.79%/57.32%，比最强双手基线分别高 77.36/45.73 个百分点（仿真）。
 
-20. **[MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot Manipulation](../papers/2609.38078.md)**
+21. **[MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot Manipulation](../papers/2609.38078.md)**
     2026-09-29 · 值得关注 · **71/100** · 实质代码
 
     MotorMind 让冻结通用 VLM 经中层级动作与异步监控直接控制机器人；作者报告 LIBERO-PRO 基础 66.7%、扰动 53.8%，真机 xArm6 平均 95%。
 
-21. **[TacPAC: Tactile Prediction and Real-Time Action Correction in World-Action Models for Contact-Rich Manipulation](../papers/2609.05266.md)**
+22. **[TacPAC: Tactile Prediction and Real-Time Action Correction in World-Action Models for Contact-Rich Manipulation](../papers/2609.05266.md)**
     2026-09-04 · 值得关注 · **71/100** · 实质代码
 
     TacPAC 在预测视觉与触觉的世界-动作模型上加入触觉专家，执行中将实时触觉与缓存的预期接触对照来修正剩余动作，作者报告五个真机接触密集任务平均成功率由 22% 升至 64%。
 
-22. **[Robots Acquire Manipulation Skills in Seconds from a Single Human Video](../papers/2607.20033.md)**
+23. **[Robots Acquire Manipulation Skills in Seconds from a Single Human Video](../papers/2607.20033.md)**
     2026-07-22 · 值得关注 · **71/100** · 实质代码
 
     HOST 推理时从单条人类视频获得新操作技能、无需参数更新；作者报告 50 个新任务平均约 29 秒习得、成功率 62%，高于用 50 条示教微调的 Wall-OSS（56%）且不遗忘旧技能。
 
-23. **[PhysCaP: Grounding Code-as-Policy Agent with Physics-Informed Exploration](../papers/2608.21031.md)**
+24. **[PhysCaP: Grounding Code-as-Policy Agent with Physics-Informed Exploration](../papers/2608.21031.md)**
     2026-08-21 · 值得关注 · **69/100** · 实质代码
 
     PhysCaP 为代码即策略智能体加入由关节力矩与夹爪形变估计质量、刚度的模块及规划/排序双智能体，作者报告在三个真机任务和 LIBERO 中以更少交互与更短时间达到相当或更高成功率。
 
-24. **[TaF-Foundation: Wrench-Grounded Cross-Sensor Tactile Representations](../papers/2611.20718.md)**
+25. **[TaF-Foundation: Wrench-Grounded Cross-Sensor Tactile Representations](../papers/2611.20718.md)**
     2026-11-16 · 值得关注 · **68/100** · 未找到仓库
 
     TaF-Foundation 用同步六维力和力矩对齐 24 个触觉传感器，TaF-Policy 在四项真机任务上平均成功率为 46.25%，最佳对照为 23.75%。
-
-25. **[DexFormer 2.0: Towards a Cross-Embodiment Foundation Policy for Dexterous Grasping](../papers/2611.20273.md)**
-    2026-11-15 · 值得关注 · **68/100** · 占位仓库
-
-    DexFormer 2.0 在 Isaac Lab 的六种保留臂手组合上取得 51.18% 稳定抓取成功率，同协议下 GRU 为 31.28%。
 
 26. **[GoalDex: Learning Image-Goal-Conditioned Policies for Dexterous In-Hand Manipulation](../papers/2611.02171.md)**
     2026-11-01 · 值得关注 · **68/100** · 未找到仓库

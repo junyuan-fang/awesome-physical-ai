@@ -21,30 +21,30 @@
 🔥 **重点阅读**：≥80 且 E≥3 · 👀 **值得关注**：≥65 且未满足重点阅读条件。<br>
 **观察中**：<65 · **暂不评级**：证据不足，未完成评分。[完整评分细则 →](../METHODOLOGY.md)
 
-76. **[Mem-World: Memory-Augmented Action-Conditioned World Models for Persistent Robot Manipulation](../papers/2606.18960.md)**
-    2026-06-17 · 观察中 · **53/100** · 未找到仓库
-
-    以腕部视角 4D surfel 记忆按未来动作检索历史帧，增强多视角动作条件世界模型；作者报告策略评估与真机相关性比 Ctrl-World 高 14.5%，合成数据使长时程任务成功率 58%→72%。
-
-77. **[Discrete-WAM: Unified Discrete Vision-Action Token Editing for World-Policy Learning](../papers/2606.05645.md)**
+76. **[Discrete-WAM: Unified Discrete Vision-Action Token Editing for World-Policy Learning](../papers/2606.05645.md)**
     2026-06-04 · 观察中 · **53/100** · 未找到仓库
 
     自动驾驶世界-策略统一模型 Discrete-WAM：视觉、决策与加速度动作共享离散 token 空间，层级决策+并行 token 编辑规划；作者报告 NAVSIM v2 EPDMS 90.4、v1 PDMS 92.2，生成 FVD 80.0。
 
-78. **[GeoSem-WAM: Geometry- and Semantic-Aware World Action Models](../papers/2606.03188.md)**
+77. **[GeoSem-WAM: Geometry- and Semantic-Aware World Action Models](../papers/2606.03188.md)**
     2026-06-02 · 观察中 · **53/100** · 未找到仓库
 
     GeoSem-WAM 在 Fast-WAM 训练中加入未来几何与语义预测辅助头、推理时丢弃；作者报告 LIBERO 98.55%、RoboTwin 2.0 92.52%，Franka 真机平均 88.9%→95.4%。
 
-79. **[ContactGuard: Pre-Contact Execution Monitoring with Action-Conditioned Latent World Models](../papers/2608.13438.md)**
+78. **[ContactGuard: Pre-Contact Execution Monitoring with Action-Conditioned Latent World Models](../papers/2608.13438.md)**
     2026-08-13 · 观察中 · **51/100** · 未找到仓库
 
     ContactGuard 用多视角动作条件潜在世界模型在夹爪闭合前推演策略动作块的后果，以线性探针判断是否中止；作者报告在四个真机抓取场景中优于单视角、当前状态和 FAIL-Detect 等失败检测基线。
 
-80. **[Toward the Cognitive--Physical Limits of Embodied Intelligence through a World-Model-Centric Autonomous Racing Agent](../papers/2608.10618.md)**
+79. **[Toward the Cognitive--Physical Limits of Embodied Intelligence through a World-Model-Centric Autonomous Racing Agent](../papers/2608.10618.md)**
     2026-08-11 · 观察中 · **51/100** · 未找到仓库
 
     以世界模型为中心的自动驾驶赛车智能体，从接近极限的成功与失败数据中学习交互演化和动力学边界；作者报告真车定位感知在 256.3 km/h 下稳定，仿真对抗场景交互成功率为 88.3%。
+
+80. **[WorldOlympiad: Can Your World Model Survive a Triathlon?](../papers/2606.11129.md)**
+    2026-06-09 · 观察中 · **51/100** · 占位仓库
+
+    提出覆盖机器人、游戏、真实视频的视频世界模型基准，从物理、几何、交互三条赛道评测 8 个模型，作者报告几何一致性普遍不足（最高 0.424）。
 
 81. **[CLAW: Learning Continuous Latent Action World Models via Adversarial Latent Regularization](../papers/2606.04130.md)**
     2026-06-02 · 观察中 · **51/100** · 未找到仓库

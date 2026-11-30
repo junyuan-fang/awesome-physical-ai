@@ -46,55 +46,55 @@
 
     Mind2Act World 将操作任务分为推理、执行与闭环组合三组，作者报告最强智能体在组合组仅完成 36/300 回合。
 
-6. **[RoboTok: A Scalable Data Engine for Internet Demonstration Video Retrieval and Dexterous Manipulation Learning](../papers/2609.03199.md)**
+6. **[DexFormer 2.0: Towards a Cross-Embodiment Foundation Policy for Dexterous Grasping](../papers/2611.20273.md)**
+    2026-11-15 · 重点阅读 · **80/100** · 实质代码
+
+    DexFormer 2.0 在 Isaac Lab 的六种保留臂手组合上取得 51.18% 稳定抓取成功率，同协议下 GRU 为 31.28%。
+
+7. **[RoboTok: A Scalable Data Engine for Internet Demonstration Video Retrieval and Dexterous Manipulation Learning](../papers/2609.03199.md)**
     2026-09-02 · 重点阅读 · **80/100** · 实质代码
 
     RoboTok 以躯干中心 3D 手轨迹学习运动嵌入，从网络视频检索演示；作者报告真机灵巧操作平均成功率比最强基线高 42.2 个百分点。
 
-7. **[Pre-training Visual Dexterity in Simulation](../papers/2608.15917.md)**
+8. **[Pre-training Visual Dexterity in Simulation](../papers/2608.15917.md)**
     2026-08-16 · 值得关注 · **78/100** · 实质代码
 
     SPD 用 VR 在 MuJoCo 中遥操作采集 75 小时双手灵巧操作数据预训练扩散 Transformer，再用 1–2 小时真机数据微调；作者报告在 5 项 56 自由度真机任务上均优于从零训练的 BC。
 
-8. **[Lift, See, Act: Hierarchical Robot Policy Pretraining with 3D Foundation Models](../papers/2611.20481.md)**
+9. **[Lift, See, Act: Hierarchical Robot Policy Pretraining with 3D Foundation Models](../papers/2611.20481.md)**
     2026-11-16 · 值得关注 · **77/100** · 部分开放
 
     LSA 用人类视频中的三维监督预训练视觉编码器，在 Franka 四项任务及两种换色设置上平均成功率为 68.3%，HRP 为 41.7%。
 
-9. **[FORGE: Force-Aware Multi-Granularity Control for Efficient Humanoid Loco-Manipulation](../papers/2611.17142.md)**
+10. **[FORGE: Force-Aware Multi-Granularity Control for Efficient Humanoid Loco-Manipulation](../papers/2611.17142.md)**
     2026-11-12 · 值得关注 · **77/100** · 实质代码
 
     FORGE统一导航、落脚、腕姿与力条件，在G1全身操作中验证无腕力传感器接触适应。
 
-10. **[CausGround: Causal Interaction Grounding for Adaptive Embodied Planning](../papers/2610.29702.md)**
+11. **[CausGround: Causal Interaction Grounding for Adaptive Embodied Planning](../papers/2610.29702.md)**
     2026-10-21 · 值得关注 · **77/100** · 实质代码
 
     CausGround 提取动作前置条件与效果，作者报告 VirtualHome 平均成功率从 24.9% 提高至 53.3%。
 
-11. **[Learning Heterogeneous Tactile Representation for General Dexterous Manipulation](../papers/2611.12806.md)**
+12. **[Learning Heterogeneous Tactile Representation for General Dexterous Manipulation](../papers/2611.12806.md)**
     2026-11-09 · 值得关注 · **76/100** · 实质代码
 
     LingBot-Touch统一异构触觉表示；作者报告在26项真机任务中将π0.5平均成功率从48.1%提高至69.9%。
 
-12. **[Learning from Fleet Experience: Collective Experience Learning Across 96 Robots](../papers/2610.25736.md)**
+13. **[Learning from Fleet Experience: Collective Experience Learning Across 96 Robots](../papers/2610.25736.md)**
     2026-10-19 · 值得关注 · **74/100** · 实质代码
 
     用机队部署经验替代专家纠正：FERT 从成功轨迹检索与失败相关的片段，96 台真机 5 个任务达 93.3–99.2% 成功率。
 
-13. **[VISTA: Active Exploration for Self-Improvement in Embodied Agents](../papers/2610.35051.md)**
+14. **[VISTA: Active Exploration for Self-Improvement in Embodied Agents](../papers/2610.35051.md)**
     2026-10-26 · 值得关注 · **72/100** · 实质代码
 
     VISTA让元智能体主动试验并修改机器人编排，在三套仿真基准上报告优于静态反思的成功率与交互效率。
 
-14. **[SoftVTBench: A Deformation-Aware Visuo-Tactile Dataset and Benchmark for Deformable-Object Manipulation](../papers/2608.18701.md)**
+15. **[SoftVTBench: A Deformation-Aware Visuo-Tactile Dataset and Benchmark for Deformable-Object Manipulation](../papers/2608.18701.md)**
     2026-08-19 · 值得关注 · **72/100** · 实质代码
 
     可变形物体视触觉仿真数据集与基准（4000条示范、50+资产），提出形变感知成功率DSR；作者报告12个分布内配置中均存在完成任务但超形变容限的成功回合。
-
-15. **[EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming](../papers/2611.16728.md)**
-    2026-11-12 · 值得关注 · **71/100** · 实质代码
-
-    EgoX共享模态接口并预测未来本体潜变量，13个任务与本体组合的平均进度由0.63至0.80。
 
 ---
 
