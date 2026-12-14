@@ -54,7 +54,7 @@ papers:
     license: unknown
     note: 论文与 arXiv 页面均未给出代码链接。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-03'
   source: seed
   digest: digests/migration-2026-10-22.md
@@ -123,7 +123,7 @@ papers:
       last_commit: '2026-09-24'
       readme_says_coming_soon: true
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -197,7 +197,7 @@ papers:
       last_commit: '2026-05-29'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: agibot-world
     role: pretrain
@@ -270,7 +270,7 @@ papers:
     license: unknown
     note: 仅有匿名项目页 https://anonymous.4open.science/w/SPRINT-138A/。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-03'
   source: seed
   digest: digests/migration-2026-10-22.md
@@ -336,7 +336,7 @@ papers:
     license: unknown
     note: 论文未给出代码或数据链接。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-03'
   source: seed
   digest: digests/migration-2026-10-22.md
@@ -406,7 +406,7 @@ papers:
       last_commit: '2026-05-22'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-03'
   source: seed
   digest: digests/migration-2026-10-22.md
@@ -474,7 +474,7 @@ papers:
       last_commit: '2026-09-13'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: amass
     role: pretrain
@@ -524,7 +524,7 @@ papers:
     license: unknown
     note: 未找到代码仓库；论文已撤稿。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-03'
   source: seed
   digest: digests/migration-2026-10-22.md
@@ -594,7 +594,7 @@ papers:
       last_commit: '2026-10-02'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-03'
   source: seed
   digest: digests/migration-2026-10-22.md
@@ -666,7 +666,7 @@ papers:
       last_commit: '2026-06-11'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: physxverse
     role: proposes
@@ -735,7 +735,7 @@ papers:
     license: unknown
     note: 仅项目页 https://leungchaos.github.io/Humanoid-Whole-Body-Manipulation-via-Active-Spatial-Brain-and-Generalizable-Action-Cerebellum/。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-03'
   source: seed
   digest: digests/migration-2026-10-22.md
@@ -800,7 +800,7 @@ papers:
     license: unknown
     note: 仅项目页 https://simpson-li.github.io/Hand-in-the-Loop/。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-03'
   source: seed
   digest: digests/migration-2026-10-22.md
@@ -881,7 +881,7 @@ papers:
       last_commit: '2026-11-06'
       readme_says_coming_soon: true
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: aliasbench
     role: proposes
@@ -949,7 +949,7 @@ papers:
     license: unknown
     note: 综述，无代码。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-03'
   source: seed
   digest: digests/migration-2026-10-22.md
@@ -1018,7 +1018,7 @@ papers:
     license: unknown
     note: 论文未给出代码链接。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: pretrain
@@ -1080,7 +1080,7 @@ papers:
       last_commit: '2026-09-06'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-03'
   source: seed
   digest: digests/migration-2026-10-22.md
@@ -1146,13 +1146,13 @@ papers:
     license: none-found
     note: 探测到 HF 权重 X-Humanoid/HEX-Model 与数据集 X-Humanoid/HEX-Datasets；仓库未见 LICENSE 文件。
     stats:
-      files: 126
-      code_files: 89
+      files: 134
+      code_files: 92
       config_files: 10
-      last_commit: '2026-12-04'
+      last_commit: '2026-12-14'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: agibot-world
     role: pretrain
@@ -1222,10 +1222,10 @@ papers:
       files: 151
       code_files: 111
       config_files: 4
-      last_commit: '2026-11-30'
-      readme_says_coming_soon: true
+      last_commit: '2026-12-14'
+      readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: open-x-embodiment
     role: pretrain
@@ -1301,7 +1301,7 @@ papers:
       last_commit: '2026-06-07'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: bridgedata-v2
     role: eval
@@ -1368,13 +1368,13 @@ papers:
     license: Apache-2.0
     note: 权重在 HF nvidia 组织下（后续版本已到 N1.7）；论文给出仿真数据集 nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim，真机自采数据未公开。
     stats:
-      files: 456
-      code_files: 205
+      files: 458
+      code_files: 207
       config_files: 44
-      last_commit: '2026-11-17'
+      last_commit: '2026-12-08'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: open-x-embodiment
     role: pretrain
@@ -1464,7 +1464,7 @@ papers:
       last_commit: '2025-03-23'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: openvla
     role: proposes
@@ -1541,7 +1541,7 @@ papers:
       last_commit: '2026-01-21'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-03'
   source: seed
   digest: digests/migration-2026-10-22.md
@@ -1610,7 +1610,7 @@ papers:
       last_commit: '2026-10-19'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-03'
   source: seed
   digest: digests/migration-2026-10-22.md
@@ -1680,7 +1680,7 @@ papers:
       last_commit: '2024-09-26'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-03'
   source: seed
   digest: digests/migration-2026-10-22.md
@@ -1747,7 +1747,7 @@ papers:
       last_commit: '2024-01-03'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-03'
   source: seed
   digest: digests/migration-2026-10-22.md
@@ -1814,7 +1814,7 @@ papers:
       last_commit: '2024-10-30'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-03'
   source: seed
   digest: digests/migration-2026-10-22.md
@@ -1883,7 +1883,7 @@ papers:
       last_commit: '2024-12-24'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: diffusion-policy
     role: proposes
@@ -1955,7 +1955,7 @@ papers:
       last_commit: '2025-05-19'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: isaac-sim
     role: eval
@@ -2017,7 +2017,7 @@ papers:
     license: unknown
     note: 论文未给出项目页或仓库链接。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: isaac-lab
     role: eval
@@ -2082,7 +2082,7 @@ papers:
     license: unknown
     note: 仅有项目主页 https://sites.google.com/view/mode-vla。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-03'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -2153,7 +2153,7 @@ papers:
       last_commit: '2021-06-19'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-03'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -2216,7 +2216,7 @@ papers:
     license: unknown
     note: 摘要写 "Project page and code"，但探测未发现代码仓库，暂按无仓库处理。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-03'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -2281,7 +2281,7 @@ papers:
     license: unknown
     note: 摘要称 "Code will be released soon"。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: simplerenv
     role: eval
@@ -2345,7 +2345,7 @@ papers:
     license: unknown
     note: 仅有项目页 https://bimanual-monoduo.github.io。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-03'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -2406,7 +2406,7 @@ papers:
     data: n/a
     license: unknown
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: simplerenv
     role: eval
@@ -2472,7 +2472,7 @@ papers:
     data: none
     license: unknown
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-03'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -2534,7 +2534,7 @@ papers:
     license: unknown
     note: 仅有项目页。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-03'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -2603,7 +2603,7 @@ papers:
       last_commit: '2026-06-18'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-03'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -2669,7 +2669,7 @@ papers:
     data: none
     license: unknown
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: simplerenv
     role: eval
@@ -2737,7 +2737,7 @@ papers:
     data: none
     license: unknown
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -2814,7 +2814,7 @@ papers:
     license: unknown
     note: 仅有项目网站。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -2881,7 +2881,7 @@ papers:
     data: none
     license: unknown
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: genesis
     role: eval
@@ -2959,7 +2959,7 @@ papers:
       last_commit: '2026-08-20'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: amass
     role: pretrain
@@ -3037,7 +3037,7 @@ papers:
       last_commit: '2021-05-13'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-05'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -3104,7 +3104,7 @@ papers:
     license: unknown
     note: 仅见项目页 https://arc-l.github.io/a2a/，未找到代码仓库
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -3176,7 +3176,7 @@ papers:
     license: unknown
     note: 论文称 code will be made public，未找到仓库
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -3256,7 +3256,7 @@ papers:
       last_commit: '2026-06-16'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: droid
     role: finetune
@@ -3331,7 +3331,7 @@ papers:
     license: unknown
     note: 未找到官方仓库或项目页
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-05'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -3410,7 +3410,7 @@ papers:
       last_commit: '2026-06-26'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -3477,7 +3477,7 @@ papers:
     license: unknown
     note: 正文提及项目主页但缓存未给出链接，未找到代码
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: amass
     role: pretrain
@@ -3547,7 +3547,7 @@ papers:
     license: none-found
     note: 项目页 haptile-dataset.github.io 提供 HF 数据集 HapTile2026/HapTile；仅有数据下载/可视化 quickstart，主代码 Coming Soon
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 4
       code_files: 1
@@ -3625,7 +3625,7 @@ papers:
       last_commit: '2026-06-16'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-05'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -3698,7 +3698,7 @@ papers:
       last_commit: '2026-12-02'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-05'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -3762,7 +3762,7 @@ papers:
     license: unknown
     note: 未找到官方仓库
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-08'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -3827,7 +3827,7 @@ papers:
     license: unknown
     note: 仅见项目页 pil-world.github.io
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-08'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -3901,7 +3901,7 @@ papers:
       last_commit: '2026-10-21'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-08'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -3967,7 +3967,7 @@ papers:
     license: unknown
     note: 仅见项目页 https://marmotlab.github.io/taga-humanoid/
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: amass
     role: pretrain
@@ -4044,7 +4044,7 @@ papers:
       last_commit: '2026-09-07'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -4113,7 +4113,7 @@ papers:
     license: unknown
     note: 仅有 YouTube 补充视频
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-08'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -4189,7 +4189,7 @@ papers:
       last_commit: '2026-10-20'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -4260,7 +4260,7 @@ papers:
     license: unknown
     note: 论文与 arXiv 元数据均未给出代码或项目页链接。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -4334,7 +4334,7 @@ papers:
       last_commit: '2026-06-11'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-08'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -4396,7 +4396,7 @@ papers:
     license: unknown
     note: 仅有项目网站 https://blarklee.github.io/DexFuture_official_website/ 。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-09'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -4468,7 +4468,7 @@ papers:
       last_commit: '2026-10-19'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-09'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -4532,7 +4532,7 @@ papers:
     license: none-found
     note: 该仓库此前被误挂在 MotionWAM 条目下；项目页 https://kairos-homeworld.github.io/ 指向本文，仓库目前仅 README 且注明 coming soon。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 4010
       code_files: 1651
@@ -4604,7 +4604,7 @@ papers:
     license: unknown
     note: 仅有项目网站 https://elpislab.org/projects/strips-wm/ 。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-10'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -4668,7 +4668,7 @@ papers:
     license: unknown
     note: 仅有项目页 https://showlab.github.io/ActionMap/ 。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -4734,7 +4734,7 @@ papers:
     license: unknown
     note: 论文未给出代码或项目页链接。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-10'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -4798,7 +4798,7 @@ papers:
     license: unknown
     note: 项目页 https://adawam.github.io/ 为匿名评审页，仅有论文与补充材料 PDF，未见代码链接（2026-10-22 核查）。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -4875,7 +4875,7 @@ papers:
       last_commit: '2026-08-03'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -4954,7 +4954,7 @@ papers:
       last_commit: '2026-09-29'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-11'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -5027,7 +5027,7 @@ papers:
       last_commit: '2026-12-07'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-11'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -5096,7 +5096,7 @@ papers:
     license: unknown
     note: 论文称去匿名后将上传 LIBERO 微调的 Cosmos 模型，目前未见链接。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: finetune
@@ -5174,7 +5174,7 @@ papers:
       last_commit: '2026-06-21'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-11'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -5247,7 +5247,7 @@ papers:
       last_commit: '2026-08-27'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-11'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -5322,7 +5322,7 @@ papers:
       last_commit: '2026-12-03'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-17'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -5387,7 +5387,7 @@ papers:
     license: unknown
     note: 论文与 arXiv 页面未给出仓库链接。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-17'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -5458,7 +5458,7 @@ papers:
       last_commit: '2025-10-06'
       readme_says_coming_soon: true
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-17'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -5533,7 +5533,7 @@ papers:
       last_commit: '2026-06-26'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: droid
     role: pretrain
@@ -5602,7 +5602,7 @@ papers:
     license: unknown
     note: 仅项目页 https://zhaohengyin.github.io/mana
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: isaac-lab
     role: pretrain
@@ -5676,7 +5676,7 @@ papers:
       last_commit: '2026-10-27'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: robocasa-bench
     role: eval
@@ -5748,7 +5748,7 @@ papers:
       last_commit: '2026-10-11'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-17'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -5815,7 +5815,7 @@ papers:
     license: MIT
     note: 探测未发现仓库；核对 GitHub 组织 orcahand，含 orca_core（MIT）、orca_sim、orca_teleop、orca_retargeter、硬件 CAD 等仓库。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 259
       code_files: 203
@@ -5890,7 +5890,7 @@ papers:
       last_commit: '2026-07-23'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-19'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -5956,7 +5956,7 @@ papers:
     license: unknown
     note: 仅项目页 https://xpeng-robotics.github.io/rove
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-19'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -6026,7 +6026,7 @@ papers:
       last_commit: '2026-01-06'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: droid
     role: pretrain
@@ -6110,7 +6110,7 @@ papers:
       last_commit: '2026-08-23'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: open-x-embodiment
     role: pretrain
@@ -6197,7 +6197,7 @@ papers:
       last_commit: '2026-10-15'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-19'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -6258,7 +6258,7 @@ papers:
     license: unknown
     note: 原链接末尾多一个句点导致探测失败，已去掉句点但仍未核实可访问；数据集 https://huggingface.co/datasets/huggingdas/erqa-plus
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-19'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -6331,7 +6331,7 @@ papers:
       last_commit: '2026-08-23'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -6410,7 +6410,7 @@ papers:
       last_commit: '2026-06-30'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-19'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -6471,7 +6471,7 @@ papers:
     license: unknown
     note: 论文仅给出项目页 wenxichen2746.github.io/DREAM-Chunk。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-23'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -6538,7 +6538,7 @@ papers:
     license: unknown
     note: 项目页为 Microsoft Research 文章页，无代码链接。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-23'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -6600,7 +6600,7 @@ papers:
     data: none
     license: unknown
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: droid
     role: finetune
@@ -6667,7 +6667,7 @@ papers:
     license: unknown
     note: 论文仅给出项目页 swap-parkour.github.io。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-24'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -6737,7 +6737,7 @@ papers:
       last_commit: '2026-11-12'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-24'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -6811,7 +6811,7 @@ papers:
       last_commit: '2026-11-12'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: agibot-world
     role: finetune
@@ -6881,7 +6881,7 @@ papers:
     license: unknown
     note: 论文仅给出项目页 yangsizhe.github.io/MemoryWAM。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-24'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -6946,7 +6946,7 @@ papers:
       last_commit: '2026-10-27'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-26'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -7020,7 +7020,7 @@ papers:
       last_commit: '2025-09-04'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -7090,7 +7090,7 @@ papers:
     data: none
     license: unknown
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-26'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -7149,7 +7149,7 @@ papers:
     data: n/a
     license: unknown
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-26'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -7209,7 +7209,7 @@ papers:
     data: n/a
     license: unknown
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-26'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -7276,7 +7276,7 @@ papers:
     license: Apache-2.0
     note: 项目页链接的仓库标注 Coming Soon；权重与 Suboptimal-Value-Bench 暂无发布链接。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 2
       code_files: 0
@@ -7360,7 +7360,7 @@ papers:
       last_commit: '2026-06-26'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-29'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -7424,7 +7424,7 @@ papers:
     license: unknown
     note: 仅有项目页 https://sivan666666.github.io/StairMaster/ 。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-06-29'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -7506,7 +7506,7 @@ papers:
       last_commit: '2026-07-01'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: simplerenv
     role: eval
@@ -7579,7 +7579,7 @@ papers:
       last_commit: '2026-08-21'
       readme_says_coming_soon: true
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-07-02'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -7647,7 +7647,7 @@ papers:
     license: unknown
     note: 仅有项目页 https://yujiwen.github.io/memlearner/ ；主实验基于内部 1B 模型。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-07-02'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -7718,7 +7718,7 @@ papers:
       last_commit: '2026-09-23'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-07-09'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -7794,7 +7794,7 @@ papers:
       last_commit: '2026-08-03'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-07-09'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -7868,7 +7868,7 @@ papers:
       last_commit: '2026-07-16'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: agibot-world
     role: pretrain
@@ -7938,7 +7938,7 @@ papers:
     license: none-found
     note: 探测为 no-repo，项目页链接仓库 Susie-Lu/driftworld；README 提供 HF 检查点，RT-1/Bridge 需另下 DINOv3 与 SD3 VAE；未见 LICENSE 文件。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 248
       code_files: 200
@@ -8015,7 +8015,7 @@ papers:
     license: Apache-2.0
     note: 探测为 no-repo，项目页链接 XiaomiRobotics/Xiaomi-Robotics-1；已发布 5B 权重与 RoboCasa/RoboCasa365/VLABench 微调权重，2B/10B 与预训练检查点未列出。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 112
       code_files: 40
@@ -8095,7 +8095,7 @@ papers:
       last_commit: '2026-10-28'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-07-23'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -8165,7 +8165,7 @@ papers:
       last_commit: '2026-12-04'
       readme_says_coming_soon: true
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-07-23'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -8233,7 +8233,7 @@ papers:
     license: Apache-2.0
     note: 仅有项目页 masked-visual-actions.github.io；附录称将发布代码、数据与权重，当前未见仓库。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 6
       code_files: 2
@@ -8321,7 +8321,7 @@ papers:
       last_commit: '2026-10-14'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: isaac-sim
     role: eval
@@ -8397,7 +8397,7 @@ papers:
       last_commit: '2026-07-29'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: maniskill-3
     role: eval
@@ -8473,7 +8473,7 @@ papers:
       last_commit: '2026-09-24'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-07-24'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -8540,7 +8540,7 @@ papers:
       last_commit: '2026-09-15'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: agibot-world
     role: pretrain
@@ -8619,7 +8619,7 @@ papers:
       last_commit: '2026-10-17'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-07-29'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -8687,7 +8687,7 @@ papers:
       last_commit: '2026-11-16'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-07-29'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -8751,7 +8751,7 @@ papers:
     license: unknown
     note: 论文未给出代码或项目链接。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: finetune
@@ -8822,12 +8822,12 @@ papers:
     license: MIT
     note: 探测时仓库链接不可达（可能已删除或私有）。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
-      files: 129
-      code_files: 14
-      config_files: 64
-      last_commit: '2026-07-29'
+      files: 285
+      code_files: 40
+      config_files: 183
+      last_commit: '2026-12-14'
       readme_says_coming_soon: false
   added: '2026-07-30'
   source: news_archive
@@ -8894,7 +8894,7 @@ papers:
     license: unknown
     note: 仅有项目页 wonder-world-model.github.io。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-07-30'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -8969,7 +8969,7 @@ papers:
       last_commit: '2026-10-05'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: amass
     role: pretrain
@@ -9043,7 +9043,7 @@ papers:
       last_commit: '2026-11-16'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: finetune
@@ -9120,7 +9120,7 @@ papers:
       last_commit: '2026-11-24'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-04'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -9193,7 +9193,7 @@ papers:
       last_commit: '2026-11-23'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-04'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -9262,7 +9262,7 @@ papers:
     license: Apache-2.0
     note: 探测漏掉了项目页链接的官方仓库；README 显示已发布 SIMPLER 评测与 SAFE/QAM 数据准备脚本，PolaRiS 版本在待办列表中。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 1276
       code_files: 333
@@ -9338,7 +9338,7 @@ papers:
     license: unknown
     note: 论文未给出代码或项目链接。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-04'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -9407,7 +9407,7 @@ papers:
       last_commit: '2026-08-02'
       readme_says_coming_soon: true
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: finetune
@@ -9488,7 +9488,7 @@ papers:
       last_commit: '2026-08-04'
       readme_says_coming_soon: true
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-05'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -9563,7 +9563,7 @@ papers:
       last_commit: '2026-09-29'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: ego2robot-data
     role: proposes
@@ -9637,7 +9637,7 @@ papers:
     license: unknown
     note: 论文仅给出项目页 https://nevsnev.github.io/Worldcycle/，摘要称发布 CycleBench 但未见下载链接。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-07'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -9704,7 +9704,7 @@ papers:
     license: unknown
     note: 仅有项目页 https://bridgevla-plus.github.io/；前作 BridgeVLA 的开源情况不计入本文。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: rlbench
     role: finetune
@@ -9775,7 +9775,7 @@ papers:
     license: unknown
     note: 综述论文，无配套仓库。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-10'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -9849,12 +9849,12 @@ papers:
     license: MIT
     note: 仅有项目页 https://yyyyu120.github.io/W2-VLA/。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 183
       code_files: 105
       config_files: 23
-      last_commit: '2026-10-02'
+      last_commit: '2026-12-13'
       readme_says_coming_soon: false
   uses:
   - resource: libero
@@ -9927,7 +9927,7 @@ papers:
     license: unknown
     note: 仅有项目页 https://livfour.github.io/DyPES-VLA_RELEASE/。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: finetune
@@ -10003,7 +10003,7 @@ papers:
       last_commit: '2026-08-14'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: finetune
@@ -10086,7 +10086,7 @@ papers:
       last_commit: '2026-08-14'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: finetune
@@ -10168,7 +10168,7 @@ papers:
       last_commit: '2026-10-09'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: agibot-world
     role: pretrain
@@ -10238,13 +10238,13 @@ papers:
     license: Apache-2.0
     note: 基础设施项目；策略权重来自各上游仓库，不由本项目发布
     stats:
-      files: 10566
-      code_files: 7071
-      config_files: 913
-      last_commit: '2026-12-06'
+      files: 10330
+      code_files: 7133
+      config_files: 900
+      last_commit: '2026-12-14'
       readme_says_coming_soon: true
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: robotwin
     role: eval
@@ -10313,7 +10313,7 @@ papers:
     license: Apache-2.0
     note: 探测漏掉了论文正文给出的仓库；README 写明包含遥操作、数据集和 DDPM 训练/推理代码。数据只附了样例，完整数据在百度网盘，限非商业研究使用
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 983
       code_files: 42
@@ -10383,7 +10383,7 @@ papers:
     data: n/a
     license: unknown
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -10457,7 +10457,7 @@ papers:
       last_commit: '2025-03-19'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: bridgedata-v2
     role: finetune
@@ -10524,7 +10524,7 @@ papers:
     data: none
     license: unknown
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-13'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -10589,7 +10589,7 @@ papers:
     license: unknown
     note: 项目页 https://zjw4321.github.io/neural-introspection-gating-page/
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -10661,7 +10661,7 @@ papers:
     license: MIT
     note: 探测未发现仓库，项目页链接到 geyan21/flex-pi；HF 已有 flexpi-robotwin、flexpi-libero 权重，README 写明大规模预训练 checkpoint 计划后续发布
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 930
       code_files: 220
@@ -10741,7 +10741,7 @@ papers:
     data: none
     license: unknown
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: openvla
     role: finetune
@@ -10817,7 +10817,7 @@ papers:
       last_commit: '2026-08-24'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-14'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -10880,7 +10880,7 @@ papers:
     license: unknown
     note: 论文未给出代码链接；方法本身不训练权重。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-14'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -10945,12 +10945,12 @@ papers:
     license: MIT
     note: 探针未发现仓库；论文首页给出该 GitHub 地址，README 含训练与 LIBERO/LIBERO-Plus/RoboTwin 评测命令，检查点托管于 HF PoopBear/RIFT（2026-10-22 核对）。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 104
       code_files: 75
       config_files: 17
-      last_commit: '2026-10-28'
+      last_commit: '2026-12-14'
       readme_says_coming_soon: false
   uses:
   - resource: libero
@@ -11016,7 +11016,7 @@ papers:
     license: unknown
     note: 论文仅给出博客链接 stelledge.com/blog/stellavla，未见代码仓库。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -11088,7 +11088,7 @@ papers:
       last_commit: '2026-08-13'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: droid
     role: finetune
@@ -11163,10 +11163,10 @@ papers:
       files: 29
       code_files: 5
       config_files: 13
-      last_commit: '2026-11-26'
+      last_commit: '2026-12-07'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-14'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -11235,7 +11235,7 @@ papers:
       last_commit: '2025-12-12'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: droid
     role: finetune
@@ -11309,7 +11309,7 @@ papers:
       last_commit: '2025-08-19'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: isaac-sim
     role: eval
@@ -11375,7 +11375,7 @@ papers:
     data: n/a
     license: unknown
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -11449,7 +11449,7 @@ papers:
       last_commit: '2026-11-12'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: h2r-bench
     role: proposes
@@ -11515,7 +11515,7 @@ papers:
     license: unknown
     note: 项目网站 https://aus.bot/research/nestdex 仅有视频演示。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-17'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -11575,7 +11575,7 @@ papers:
     data: none
     license: unknown
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-17'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -11609,12 +11609,13 @@ papers:
   links:
     arxiv: https://arxiv.org/abs/2608.13489
     project: https://github.com/AMAP-ML/DreamX-Phi
-  highlight: ''
+    code: https://github.com/AMAP-ML/DreamX-Phi
+  highlight: 👀
   review:
     scores:
       C: 3
       E: 3
-      O: 2
+      O: 4
       T: 3
     rationale:
       C: 将 PRoPE 几何编码、深度与物体一致性监督组合到视频世界模型，属扎实的工程整合，单项新意有限。
@@ -11631,23 +11632,23 @@ papers:
     - 挑战赛结束后权重与推理代码是否发布
     reviewed: '2026-10-22'
     reviewer: claude (agent review, human-auditable)
-    total: 54
-    priority: watching
+    total: 66
+    priority: notable
   open:
-    code: placeholder
+    code: substantive
     repo: https://github.com/AMAP-ML/DreamX-Phi
     weights: none
     data: n/a
     license: MIT
     note: 仓库仅 3 个文件、无代码；论文称模型权重与推理代码在 WorldArena 2.0 IROS 挑战结束后公开。
     stats:
-      files: 3
-      code_files: 0
-      config_files: 0
-      last_commit: '2026-09-07'
+      files: 53
+      code_files: 41
+      config_files: 2
+      last_commit: '2026-12-09'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: ego4d
     role: pretrain
@@ -11663,6 +11664,8 @@ papers:
     change: category foundation-models → world-model
   - date: '2026-10-22'
     change: priority unrated → watching (re-review)
+  - date: '2026-12-14'
+    change: open.code placeholder → substantive; O 2 → 4; priority watching → notable (recheck)
 - arxiv_id: '2608.15766'
   title: 'Tac4Loco: Learning Spatiotemporal Plantar Pressure Representations for Humanoid Locomotion'
   authors: Liu, Ziyun et al.
@@ -11723,7 +11726,7 @@ papers:
       last_commit: '2026-04-13'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-19'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -11793,7 +11796,7 @@ papers:
       last_commit: '2026-09-09'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: agibot-world
     role: pretrain
@@ -11857,7 +11860,7 @@ papers:
     data: none
     license: unknown
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: isaac-lab
     role: eval
@@ -11931,7 +11934,7 @@ papers:
       last_commit: '2026-09-09'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-19'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -11998,7 +12001,7 @@ papers:
     license: unknown
     note: 论文给出项目页 https://icr-lab.github.io/SparkVLA，未见代码仓库
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -12066,7 +12069,7 @@ papers:
     license: unknown
     note: 摘要称代码可在项目页获取，但未给出可核实链接；缓存中的项目页字段（HAF）与本文无关
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-19'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -12133,7 +12136,7 @@ papers:
       last_commit: '2026-10-21'
       readme_says_coming_soon: true
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: lerobot
     role: eval
@@ -12202,7 +12205,7 @@ papers:
     license: Apache-2.0
     note: 官方项目页 https://air-embodied-brain.github.io/zetta ；缓存项目页字段（HAF）有误
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 585
       code_files: 483
@@ -12270,7 +12273,7 @@ papers:
     data: none
     license: unknown
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-19'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -12344,7 +12347,7 @@ papers:
       last_commit: '2026-10-13'
       readme_says_coming_soon: true
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-19'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -12422,7 +12425,7 @@ papers:
       last_commit: '2026-10-13'
       readme_says_coming_soon: true
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-19'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -12488,7 +12491,7 @@ papers:
       last_commit: '2026-09-28'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-20'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -12552,7 +12555,7 @@ papers:
     license: unknown
     note: 缓存中的项目页字段（unireflex）与本文无关
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-20'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -12618,7 +12621,7 @@ papers:
     license: unknown
     note: 项目页 https://unireflex.github.io/
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-20'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -12685,7 +12688,7 @@ papers:
       last_commit: '2026-09-28'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: robocasa-bench
     role: eval
@@ -12760,10 +12763,10 @@ papers:
       files: 635
       code_files: 147
       config_files: 270
-      last_commit: '2026-12-05'
+      last_commit: '2026-12-12'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-20'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -12807,7 +12810,7 @@ papers:
     license: unknown
     note: 论文已撤回，无项目页或仓库
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-20'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -12864,7 +12867,7 @@ papers:
     data: unknown
     license: unknown
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -12938,7 +12941,7 @@ papers:
       last_commit: '2026-09-28'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-20'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -13011,7 +13014,7 @@ papers:
       last_commit: '2026-10-21'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: droid
     role: pretrain
@@ -13078,7 +13081,7 @@ papers:
     license: Apache-2.0
     note: 项目页 https://shepherd1226.github.io/gigabrain-wbc-0.5/ ；未见代码仓库。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 530
       code_files: 269
@@ -13148,7 +13151,7 @@ papers:
     license: Apache-2.0
     note: 综述论文，无代码。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 530
       code_files: 269
@@ -13221,7 +13224,7 @@ papers:
     license: Apache-2.0
     note: 论文给出数据集主页 https://zhipeng-tang.github.io/LabDex/ ，未见代码仓库。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 530
       code_files: 269
@@ -13308,7 +13311,7 @@ papers:
       last_commit: '2026-07-22'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-21'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -13366,7 +13369,7 @@ papers:
     data: none
     license: unknown
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: open-x-embodiment
     role: pretrain
@@ -13441,7 +13444,7 @@ papers:
       last_commit: '2026-10-22'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-21'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -13503,7 +13506,7 @@ papers:
     license: unknown
     note: 论文仅给项目页。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-21'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -13559,7 +13562,7 @@ papers:
     license: unknown
     note: 项目页 https://partialbigrasp.github.io
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-21'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -13631,7 +13634,7 @@ papers:
       last_commit: '2026-08-19'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-24'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -13700,7 +13703,7 @@ papers:
       last_commit: '2026-09-26'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-24'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -13772,7 +13775,7 @@ papers:
       last_commit: '2026-09-26'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -13846,7 +13849,7 @@ papers:
       last_commit: '2026-08-24'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-24'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -13916,7 +13919,7 @@ papers:
       last_commit: '2026-08-24'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-24'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -13984,7 +13987,7 @@ papers:
       last_commit: '2026-09-26'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-24'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -14057,7 +14060,7 @@ papers:
       last_commit: '2026-08-24'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-24'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -14130,7 +14133,7 @@ papers:
       last_commit: '2026-08-21'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-24'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -14201,7 +14204,7 @@ papers:
       last_commit: '2026-08-21'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-24'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -14263,7 +14266,7 @@ papers:
       last_commit: '2026-10-08'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-25'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -14331,7 +14334,7 @@ papers:
       last_commit: '2026-08-20'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-25'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -14400,7 +14403,7 @@ papers:
       last_commit: '2026-11-07'
       readme_says_coming_soon: true
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-25'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -14431,12 +14434,13 @@ papers:
   links:
     arxiv: https://arxiv.org/abs/2608.20546
     project: https://github.com/AMAP-ML/DreamX-Phi
+    code: https://github.com/AMAP-ML/DreamX-Phi
   highlight: ''
   review:
     scores:
       C: 3
       E: 2
-      O: 1
+      O: 3
       T: 3
     rationale:
       C: 数采器与夹爪协同设计对手持数采有实际价值，但学习部分沿用扩散策略
@@ -14452,23 +14456,23 @@ papers:
     - 核实论文署名单位（项目页域名为 rai-inst.com，PDF 首页需确认）
     reviewed: '2026-10-22'
     reviewer: claude (agent review, human-auditable)
-    total: 43
+    total: 55
     priority: watching
   open:
-    code: placeholder
+    code: substantive
     repo: https://github.com/AMAP-ML/DreamX-Phi
     weights: none
     data: none
     license: MIT
     note: 探测到的 AMAP-ML/DreamX-Phi 仓库属于其他项目；官方仅有项目页 koalagripper.rai-inst.com
     stats:
-      files: 3
-      code_files: 0
-      config_files: 0
-      last_commit: '2026-09-07'
+      files: 53
+      code_files: 41
+      config_files: 2
+      last_commit: '2026-12-09'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-25'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -14479,6 +14483,8 @@ papers:
     change: priority unrated → watching (re-review)
   - date: '2026-11-02'
     change: open.code no-repo → placeholder (recheck)
+  - date: '2026-12-14'
+    change: open.code placeholder → substantive; O 1 → 3 (recheck)
 - arxiv_id: '2608.21031'
   title: 'PhysCaP: Grounding Code-as-Policy Agent with Physics-Informed Exploration'
   authors: Lin, Chen-Yu et al.
@@ -14536,7 +14542,7 @@ papers:
     license: MIT
     note: 只有项目页 physcap.github.io
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 103
       code_files: 37
@@ -14616,7 +14622,7 @@ papers:
       last_commit: '2026-08-28'
       readme_says_coming_soon: true
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: agibot-world
     role: pretrain
@@ -14697,7 +14703,7 @@ papers:
       last_commit: '2026-08-28'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-08-31'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -14767,7 +14773,7 @@ papers:
       last_commit: '2026-10-24'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -14839,7 +14845,7 @@ papers:
       last_commit: '2026-08-25'
       readme_says_coming_soon: true
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: open-x-embodiment
     role: pretrain
@@ -14921,7 +14927,7 @@ papers:
       last_commit: '2026-09-11'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-09-08'
   source: news_archive
   digest: digests/migration-2026-10-22.md
@@ -14988,7 +14994,7 @@ papers:
     license: MIT
     note: 探测链接多了句号导致失效；实际仓库含模型、训练、预处理与部署代码，README 称数据与检查点待发布
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 297
       code_files: 174
@@ -15062,13 +15068,13 @@ papers:
     license: none-found
     note: 探测到 16 个代码文件，未找到许可证文件
     stats:
-      files: 77
+      files: 78
       code_files: 16
       config_files: 3
-      last_commit: '2026-10-09'
+      last_commit: '2026-12-13'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: meta-world
     role: eval
@@ -15148,7 +15154,7 @@ papers:
       last_commit: '2026-10-20'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: agibot-world
     role: pretrain
@@ -15228,7 +15234,7 @@ papers:
       last_commit: '2026-10-14'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: robotwin-2
     role: eval
@@ -15307,7 +15313,7 @@ papers:
       last_commit: '2026-12-04'
       readme_says_coming_soon: true
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -15386,7 +15392,7 @@ papers:
       last_commit: '2026-11-27'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -15461,7 +15467,7 @@ papers:
       last_commit: '2026-10-07'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -15535,7 +15541,7 @@ papers:
       last_commit: '2026-11-04'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: robotwin-2
     role: finetune
@@ -15619,7 +15625,7 @@ papers:
       last_commit: '2026-10-31'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: robotwin-2
     role: eval
@@ -15694,7 +15700,7 @@ papers:
       last_commit: '2026-10-20'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: habitat-3-0
     role: eval
@@ -15766,7 +15772,7 @@ papers:
       last_commit: '2026-09-25'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-10-22'
   source: arxiv+hf-daily
   digest: digests/daily/2026-10-22.md
@@ -15830,13 +15836,13 @@ papers:
     note: 三阶段预训练、LIBERO/RoboTwin 微调与 WebSocket 评测代码齐备，base/LIBERO/RoboTwin 三个 checkpoint 已放出；自动标注的物理状态转移数据未发布，需按脚本重跑 Qwen3.8/SAM3/UniDepth
       流水线。
     stats:
-      files: 196
-      code_files: 98
+      files: 197
+      code_files: 99
       config_files: 18
-      last_commit: '2026-11-19'
+      last_commit: '2026-12-08'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: droid
     role: pretrain
@@ -15913,7 +15919,7 @@ papers:
       last_commit: '2026-11-25'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-10-22'
   source: arxiv+hf-daily
   digest: digests/daily/2026-10-22.md
@@ -15975,7 +15981,7 @@ papers:
     license: unknown
     note: 缓存探测无仓库；正文明确“We will release our code, models, and data”，但截至评审无链接或许可，按现状记 none，而非 unknown。
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: hoi4d
     role: pretrain
@@ -16046,7 +16052,7 @@ papers:
       last_commit: '2026-09-29'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -16119,7 +16125,7 @@ papers:
       last_commit: '2026-12-03'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -16191,7 +16197,7 @@ papers:
       last_commit: '2026-11-29'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-10-22'
   source: arxiv+hf-daily
   digest: digests/daily/2026-10-22.md
@@ -16263,7 +16269,7 @@ papers:
       last_commit: '2026-10-15'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-10-22'
   source: arxiv+hf-daily
   digest: digests/daily/2026-10-22.md
@@ -16328,13 +16334,13 @@ papers:
     note: 代码位于 NVlabs/LongLive 仓库的 Long-WAM 子项目；HF 公开 LIBERO、RoboTwin、RoboCasa、YAM 等 checkpoint，19.2 s GR-1 checkpoint 标注待更新；预训练语料为公开数据集与自有数据混合，未随发布，故
       data 记 partial。
     stats:
-      files: 2144
-      code_files: 1625
+      files: 2146
+      code_files: 1627
       config_files: 215
-      last_commit: '2026-12-02'
+      last_commit: '2026-12-09'
       readme_says_coming_soon: true
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -16409,13 +16415,13 @@ papers:
     note: 探针命中的 RLinf 是通用具身/agentic RL 框架（项目页亦如此链接），README 与算法列表支持 RECAP、RLT 等但未提及 CEL/FERT；HF 上的 WideSeek-R1 数据集与本工作无关，属组织匹配误报；未找到权重与机队数据，按现状
       O 记 2。
     stats:
-      files: 2692
-      code_files: 1168
-      config_files: 661
-      last_commit: '2026-12-06'
+      files: 2777
+      code_files: 1212
+      config_files: 688
+      last_commit: '2026-12-14'
       readme_says_coming_soon: true
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-10-22'
   source: arxiv+hf-daily
   digest: digests/daily/2026-10-22.md
@@ -16489,7 +16495,7 @@ papers:
       last_commit: '2026-10-20'
       readme_says_coming_soon: true
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: egox-data-6m
     role: proposes
@@ -16565,7 +16571,7 @@ papers:
       last_commit: '2026-09-15'
       readme_says_coming_soon: false
     first_check: '2026-10-22'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: ego4d
     role: pretrain
@@ -16642,7 +16648,7 @@ papers:
       last_commit: '2026-10-22'
       readme_says_coming_soon: true
     first_check: '2026-10-23'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-10-23'
   source: arxiv+hf-daily
   digest: digests/daily/2026-10-23.md
@@ -16712,7 +16718,7 @@ papers:
       last_commit: '2026-10-24'
       readme_says_coming_soon: false
     first_check: '2026-10-23'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-10-23'
   source: arxiv+hf-daily
   digest: digests/daily/2026-10-23.md
@@ -16782,7 +16788,7 @@ papers:
       last_commit: '2026-11-06'
       readme_says_coming_soon: false
     first_check: '2026-10-23'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-10-23'
   source: arxiv+hf-daily
   digest: digests/daily/2026-10-23.md
@@ -16849,7 +16855,7 @@ papers:
       last_commit: '2026-10-23'
       readme_says_coming_soon: false
     first_check: '2026-10-23'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: robocasa-bench
     role: eval
@@ -16916,13 +16922,13 @@ papers:
     license: Apache-2.0
     note: 论文基于 GR00T-N1.7 等；HF 可见基座权重，AW-0 专有权重与训练数据未见单独公开。
     stats:
-      files: 456
-      code_files: 205
+      files: 458
+      code_files: 207
       config_files: 44
-      last_commit: '2026-11-17'
+      last_commit: '2026-12-08'
       readme_says_coming_soon: false
     first_check: '2026-10-23'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-10-23'
   source: arxiv+hf-daily
   digest: digests/daily/2026-10-23.md
@@ -16985,7 +16991,7 @@ papers:
       last_commit: '2026-10-23'
       readme_says_coming_soon: false
     first_check: '2026-10-26'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: droid
     role: pretrain
@@ -17060,7 +17066,7 @@ papers:
       last_commit: '2026-10-21'
       readme_says_coming_soon: false
     first_check: '2026-10-26'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -17123,7 +17129,7 @@ papers:
     license: none-found
     note: 缓存提供项目入口或开放承诺，未核实本文实质实现，不把展示视为代码开放。
     first_check: '2026-10-26'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 1170
       code_files: 113
@@ -17193,7 +17199,7 @@ papers:
     license: unknown
     note: 缓存提供项目入口或开放承诺，未核实本文实质实现，不把展示视为代码开放。
     first_check: '2026-10-26'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -17254,7 +17260,7 @@ papers:
     license: unknown
     note: 依据本地论文缓存及仓库探测记录；未直接阅读作者代码，资源状态仅按明确证据填写。
     first_check: '2026-10-26'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -17332,7 +17338,7 @@ papers:
       last_commit: '2026-11-18'
       readme_says_coming_soon: false
     first_check: '2026-10-26'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: finetune
@@ -17404,7 +17410,7 @@ papers:
       last_commit: '2026-10-26'
       readme_says_coming_soon: false
     first_check: '2026-10-26'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: isaac-sim
     role: eval
@@ -17461,7 +17467,7 @@ papers:
     license: unknown
     note: 缓存提供项目入口或开放承诺，未核实本文实质实现，不把展示视为代码开放。
     first_check: '2026-10-26'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-10-26'
   source: arxiv
   digest: digests/daily/2026-10-26.md
@@ -17518,7 +17524,7 @@ papers:
     license: unknown
     note: 缓存提供项目入口或开放承诺，未核实本文实质实现，不把展示视为代码开放。
     first_check: '2026-10-26'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-10-26'
   source: arxiv
   digest: digests/daily/2026-10-26.md
@@ -17578,7 +17584,7 @@ papers:
     license: none-found
     note: 缓存提供项目入口或开放承诺，未核实本文实质实现，不把展示视为代码开放。
     first_check: '2026-10-26'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 70
       code_files: 42
@@ -17649,7 +17655,7 @@ papers:
     license: unknown
     note: 缓存未提供作者仓库、权重或数据的公开入口，不根据实验展示推定开放。
     first_check: '2026-10-26'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: isaac-lab
     role: eval
@@ -17716,7 +17722,7 @@ papers:
       last_commit: '2026-10-21'
       readme_says_coming_soon: true
     first_check: '2026-10-26'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-10-26'
   source: arxiv
   digest: digests/daily/2026-10-26.md
@@ -17773,7 +17779,7 @@ papers:
     license: unknown
     note: 缓存提供项目入口或开放承诺，未核实本文实质实现，不把展示视为代码开放。
     first_check: '2026-10-26'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -17841,7 +17847,7 @@ papers:
       last_commit: '2026-10-25'
       readme_says_coming_soon: false
     first_check: '2026-10-26'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: isaac-lab
     role: eval
@@ -17901,7 +17907,7 @@ papers:
     license: unknown
     note: 缓存正文明确称代码和模型将开源；未核实已发布，O=2。
     first_check: '2026-10-26'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-10-26'
   source: arxiv
   digest: digests/daily/2026-10-26.md
@@ -17967,7 +17973,7 @@ papers:
       last_commit: '2026-10-28'
       readme_says_coming_soon: false
     first_check: '2026-10-27'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: droid
     role: pretrain
@@ -18034,7 +18040,7 @@ papers:
     license: unknown
     note: 依据本次正文缓存和仓库探测；未把引用资源或承诺发布视为已开放。
     first_check: '2026-10-27'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: isaac-lab
     role: eval
@@ -18101,7 +18107,7 @@ papers:
     license: none-found
     note: 缓存署名尾部发现官方仓库链接，本次访问cache miss，未验证可用性；不据地址认定实质代码开放。
     first_check: '2026-10-27'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 112
       code_files: 98
@@ -18172,7 +18178,7 @@ papers:
     license: BSD-3-Clause
     note: 官方项目和README确认训练部署代码、2765参考动作、物体资源及预训练跟踪器和调制器，公开下载无需登录，第三方资源沿用原条款。https://github.com/Janebek/AdaDexTrack
     first_check: '2026-10-27'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 816
       code_files: 132
@@ -18233,7 +18239,7 @@ papers:
     license: Apache-2.0
     note: 官方README提供LIBERO-Pro T/S运行时、初始编排和配置；RoboCasa/RoboTwin集成后续发布。https://github.com/AgenticEI/VISTA
     first_check: '2026-10-27'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 191
       code_files: 150
@@ -18300,7 +18306,7 @@ papers:
     license: unknown
     note: 依据本次论文缓存及仓库探测；未明确验证的权重、数据与许可保留 unknown。
     first_check: '2026-11-01'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-01'
   source: arxiv
   digest: digests/daily/2026-11-01.md
@@ -18356,7 +18362,7 @@ papers:
     license: MIT
     note: 已读官方README与LICENSE：推理、评测及模型入口已发布，训练代码仍标为coming soon。LICENSE自称MIT但附加提交保留条款，未按标准MIT登记。来源：https://github.com/gaoxiang12/ga-wm
     first_check: '2026-11-01'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 80
       code_files: 55
@@ -18427,7 +18433,7 @@ papers:
     license: unknown
     note: 依据本次论文缓存及仓库探测；未明确验证的权重、数据与许可保留 unknown。
     first_check: '2026-11-01'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: hoi4d
     role: pretrain
@@ -18493,7 +18499,7 @@ papers:
       last_commit: '2026-10-28'
       readme_says_coming_soon: false
     first_check: '2026-11-01'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-01'
   source: arxiv
   digest: digests/daily/2026-11-01.md
@@ -18549,7 +18555,7 @@ papers:
     license: unknown
     note: 原探测链接指向依赖或基线 HumanoidVerse，不能作为本论文代码开放证据；资源状态仅记录已核实内容。
     first_check: '2026-11-01'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-01'
   source: arxiv
   digest: digests/daily/2026-11-01.md
@@ -18605,7 +18611,7 @@ papers:
     license: unknown
     note: 依据本次论文缓存及仓库探测；未明确验证的权重、数据与许可保留 unknown。
     first_check: '2026-11-01'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: robocasa-bench
     role: eval
@@ -18664,7 +18670,7 @@ papers:
     license: unknown
     note: 原探测链接指向依赖或基线 sim2real，不能作为本论文代码开放证据；资源状态仅记录已核实内容。
     first_check: '2026-11-01'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-01'
   source: arxiv
   digest: digests/daily/2026-11-01.md
@@ -18719,7 +18725,7 @@ papers:
     license: unknown
     note: 依据本次论文缓存及仓库探测；未明确验证的权重、数据与许可保留 unknown。
     first_check: '2026-11-01'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: isaac-lab
     role: eval
@@ -18781,7 +18787,7 @@ papers:
     license: MIT
     note: 缓存仓库探测超时，不能据此判为占位或实质开放；代码与资产待核实。
     first_check: '2026-11-01'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 387
       code_files: 44
@@ -18845,7 +18851,7 @@ papers:
     license: unknown
     note: 依据本次论文缓存及仓库探测；未明确验证的权重、数据与许可保留 unknown。
     first_check: '2026-11-01'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-01'
   source: arxiv
   digest: digests/daily/2026-11-01.md
@@ -18906,7 +18912,7 @@ papers:
       last_commit: '2026-10-30'
       readme_says_coming_soon: true
     first_check: '2026-11-01'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -18968,7 +18974,7 @@ papers:
     license: unknown
     note: 依据本次论文缓存及仓库探测；未明确验证的权重、数据与许可保留 unknown。
     first_check: '2026-11-01'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-01'
   source: arxiv
   digest: digests/daily/2026-11-01.md
@@ -19030,7 +19036,7 @@ papers:
     license: none-found
     note: 依据本次论文缓存及仓库探测；未明确验证的权重、数据与许可保留 unknown。 原探测URL带末尾句号，已清理；该探测失败不足以判断规范URL失效，保留unknown。
     first_check: '2026-11-01'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 7
       code_files: 0
@@ -19104,7 +19110,7 @@ papers:
       last_commit: '2026-08-24'
       readme_says_coming_soon: false
     first_check: '2026-11-01'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -19163,7 +19169,7 @@ papers:
     license: unknown
     note: 依据本次论文缓存及仓库探测；未明确验证的权重、数据与许可保留 unknown。
     first_check: '2026-11-01'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -19233,7 +19239,7 @@ papers:
       last_commit: '2026-10-29'
       readme_says_coming_soon: false
     first_check: '2026-11-01'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: robotwin-2
     role: eval
@@ -19292,7 +19298,7 @@ papers:
     license: unknown
     note: 依据本次论文缓存及仓库探测；未明确验证的权重、数据与许可保留 unknown。
     first_check: '2026-11-01'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-01'
   source: arxiv
   digest: digests/daily/2026-11-01.md
@@ -19353,7 +19359,7 @@ papers:
       last_commit: '2026-10-28'
       readme_says_coming_soon: false
     first_check: '2026-11-01'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-01'
   source: arxiv
   digest: digests/daily/2026-11-01.md
@@ -19414,7 +19420,7 @@ papers:
       last_commit: '2026-11-11'
       readme_says_coming_soon: true
     first_check: '2026-11-01'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: sonic-k1
     role: proposes
@@ -19472,7 +19478,7 @@ papers:
     license: Apache-2.0
     note: 依据本次论文缓存及仓库探测；未明确验证的权重、数据与许可保留 unknown。
     first_check: '2026-11-01'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 103
       code_files: 44
@@ -19547,10 +19553,10 @@ papers:
       files: 832
       code_files: 575
       config_files: 59
-      last_commit: '2026-12-06'
+      last_commit: '2026-12-13'
       readme_says_coming_soon: true
     first_check: '2026-11-05'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: robodojo
     role: eval
@@ -19622,7 +19628,7 @@ papers:
       last_commit: '2026-11-21'
       readme_says_coming_soon: false
     first_check: '2026-11-05'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: finetune
@@ -19682,7 +19688,7 @@ papers:
     license: unknown
     note: 原文项目地址为 https://rffr.leggedrobotics.com/works/goaldex/；本次访问失败，未获得可验证的官方代码仓库。开放状态仅反映本次核验，不能据此断言作者没有发布。
     first_check: '2026-11-05'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-05'
   source: arxiv
   digest: digests/daily/2026-11-03.md
@@ -19746,7 +19752,7 @@ papers:
       last_commit: '2026-12-03'
       readme_says_coming_soon: false
     first_check: '2026-11-05'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: auriga
     role: proposes
@@ -19824,7 +19830,7 @@ papers:
       last_commit: '2026-11-03'
       readme_says_coming_soon: false
     first_check: '2026-11-05'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: navanywhere
     role: proposes
@@ -19895,7 +19901,7 @@ papers:
       last_commit: '2026-11-05'
       readme_says_coming_soon: false
     first_check: '2026-11-05'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-05'
   source: arxiv+hf-daily
   digest: digests/daily/2026-11-05.md
@@ -19950,7 +19956,7 @@ papers:
     note: https://a-0.airoa.io 的Release区明确Post-training code、Dataset、Pre-trained weights均Coming soon；YUBI硬件链接不等于本文模型已开放。机构由arXiv
       v1 PDF首页核实为AIRoA。
     first_check: '2026-11-05'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: airoa-yubi-data
     role: proposes
@@ -20014,7 +20020,7 @@ papers:
     license: Apache-2.0
     note: 原探测URL末尾多出句点；修正后仓库含simulation与hardware代码。官方README的Data and Checkpoints列出source_set、训练池、4120测试任务及policyik_s1/s2/s3.pth，附训练和评估命令。
     first_check: '2026-11-05'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 90
       code_files: 56
@@ -20096,7 +20102,7 @@ papers:
       last_commit: '2026-11-25'
       readme_says_coming_soon: false
     first_check: '2026-11-05'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: primesim
     role: proposes
@@ -20164,7 +20170,7 @@ papers:
     license: none-found
     note: 已读取 https://dex-hot.github.io/ 及官方仓库README；后者仅说明Code is coming soon。项目网站CC BY-SA许可不当作方法代码许可。
     first_check: '2026-11-05'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 1
       code_files: 0
@@ -20236,7 +20242,7 @@ papers:
     note: https://ju6276.github.io/Action-Grounded-Foresight/ 明确训练/推理代码Coming soon；其HF数据 https://huggingface.co/datasets/ju6276/Action-Conditioned-Latent-Foresight
       的README返回401 restricted/authentication required，未取得内容。
     first_check: '2026-11-05'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: action-conditioned-foresight-data
     role: proposes
@@ -20301,7 +20307,7 @@ papers:
       last_commit: '2026-07-15'
       readme_says_coming_soon: false
     first_check: '2026-11-05'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: finetune
@@ -20364,12 +20370,12 @@ papers:
     license: none-found
     note: 去除原链接末尾句点后核实官方README、气流模型及PPO训练代码树。README称硬件设计在论文出版后发布；根LICENSE返回404，未核实权重或辨识数据下载。
     first_check: '2026-11-05'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
-      files: 136
-      code_files: 67
-      config_files: 10
-      last_commit: '2026-11-02'
+      files: 180
+      code_files: 72
+      config_files: 11
+      last_commit: '2026-12-12'
       readme_says_coming_soon: false
   uses:
   - resource: isaac-lab
@@ -20442,7 +20448,7 @@ papers:
     note: 默认分支是forceldm而非main；核实模型和训练代码树。README下载的是pi0与SDXL VAE上游权重，未确认为ForceLDM检查点。数据卡 https://huggingface.co/datasets/PeiYuan001/forceldm-dataset
       描述474回合/362339帧，未声明license；光流字段为RGB可视化而非标定向量。
     first_check: '2026-11-05'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 62
       code_files: 53
@@ -20511,7 +20517,7 @@ papers:
     license: Apache-2.0
     note: 官方项目指向HeLM仓库；已核实152个Python文件、TaskSpec/数据管线及训练目录和Apache-2.0许可。README无可验证的完整数据/模型下载；README对指标的简称以论文明确的子任务成功率为准。
     first_check: '2026-11-05'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 356
       code_files: 152
@@ -20593,7 +20599,7 @@ papers:
       last_commit: '2026-12-02'
       readme_says_coming_soon: false
     first_check: '2026-11-09'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: droid
     role: pretrain
@@ -20680,7 +20686,7 @@ papers:
       last_commit: '2026-11-11'
       readme_says_coming_soon: false
     first_check: '2026-11-09'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: open-x-embodiment
     role: pretrain
@@ -20781,7 +20787,7 @@ papers:
       last_commit: '2026-11-04'
       readme_says_coming_soon: false
     first_check: '2026-11-09'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: molmospaces
     role: eval
@@ -20853,13 +20859,13 @@ papers:
       HF nvidia/Cosmos3-Nano-Sim-Bimanual有模型文件及训练示例，使用模型卡单独条款；不将少量示例视为完整训练语料。
        框架标注OpenMDW-1.1，但当前SPDX目录仅有OpenMDW-1.0，故license规范字段记unknown并保留实际条款名。
     stats:
-      files: 4180
-      code_files: 3052
-      config_files: 355
-      last_commit: '2026-12-06'
+      files: 4764
+      code_files: 3787
+      config_files: 327
+      last_commit: '2026-12-14'
       readme_says_coming_soon: false
     first_check: '2026-11-09'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: agibot-world
     role: finetune
@@ -20941,7 +20947,7 @@ papers:
       last_commit: '2026-11-23'
       readme_says_coming_soon: false
     first_check: '2026-11-09'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: droid
     role: pretrain
@@ -21013,7 +21019,7 @@ papers:
     license: unknown
     note: 依据缓存与 https://arxiv.org/html/2611.06564v1；未找到官方发布入口，不能把所用仿真器或 Soccer-X 视为本工作开放资源。
     first_check: '2026-11-09'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: isaac-lab
     role: eval
@@ -21073,7 +21079,7 @@ papers:
     license: unknown
     note: 已核对 pipeline/cache/papers/2611.08097.md 的元数据与正文，未发现本论文官方资源发布入口；unknown 不表示确认未发布。
     first_check: '2026-11-09'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: isaac-lab
     role: eval
@@ -21137,7 +21143,7 @@ papers:
     license: unknown
     note: https://arxiv.org/html/2611.08407v1 第 6 节为将发布代码和数据；https://von31.github.io/social-humanoid/ 本次访问失败。
     first_check: '2026-11-09'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-09'
   source: arxiv
   digest: digests/daily/2026-11-09.md
@@ -21198,7 +21204,7 @@ papers:
     note: 项目页链接到官方仓库；README 提供评测代码、任务提示和已训练监测器的 Hugging Face 入口。规划器为外部服务，不能视为全栈开放权重。来源：https://github.com/bingaochen/Astra-on-RoboMME
       。
     first_check: '2026-11-09'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 164
       code_files: 105
@@ -21273,7 +21279,7 @@ papers:
       last_commit: '2026-11-06'
       readme_says_coming_soon: false
     first_check: '2026-11-09'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-09'
   source: arxiv
   digest: digests/daily/2026-11-09.md
@@ -21334,7 +21340,7 @@ papers:
       last_commit: '2025-11-11'
       readme_says_coming_soon: false
     first_check: '2026-11-09'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: diffusion-policy
     role: finetune
@@ -21392,7 +21398,7 @@ papers:
     license: unknown
     note: 已核对 pipeline/cache/papers/2611.06442.md 的元数据与正文，未发现本论文官方资源发布入口；unknown 不表示确认未发布。
     first_check: '2026-11-09'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: isaac-sim
     role: pretrain
@@ -21460,7 +21466,7 @@ papers:
       last_commit: '2026-11-07'
       readme_says_coming_soon: false
     first_check: '2026-11-09'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-09'
   source: arxiv
   digest: digests/daily/2026-11-09.md
@@ -21515,7 +21521,7 @@ papers:
     license: unknown
     note: https://apple-aiml-research.github.io/ml-halo/ 可读，提供模型与硬件说明；页面的 Code 文本无可验证实现链接。发布承诺不计为代码开放。
     first_check: '2026-11-09'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-09'
   source: arxiv
   digest: digests/daily/2026-11-09.md
@@ -21572,7 +21578,7 @@ papers:
     license: unknown
     note: https://messynav.github.io/ 明确标注 Video and code coming soon；网站许可不等于代码许可。
     first_check: '2026-11-09'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-09'
   source: arxiv
   digest: digests/daily/2026-11-09.md
@@ -21633,7 +21639,7 @@ papers:
     license: Apache-2.0
     note: 已核对官方模型仓库训练、评测、深度生成与部署目录及预训练/微调检查点链接；RoboTwin-UMI 有 20×50 条示范下载脚本。未确认 605 小时预训练集完整发布，data 记 partial。
     first_check: '2026-11-09'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 80
       code_files: 51
@@ -21708,7 +21714,7 @@ papers:
       last_commit: '2026-11-05'
       readme_says_coming_soon: false
     first_check: '2026-11-09'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-09'
   source: arxiv
   digest: digests/daily/2026-11-09.md
@@ -21769,7 +21775,7 @@ papers:
     license: Apache-2.0
     note: 去除探测 URL 末尾误带句点后官方仓库可访问；有 navsim、scripts、评测与缓存命令，README 仍将训练、权重和 HUGSIM 发布列入路线图，不按完整开放评分。
     first_check: '2026-11-09'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 205
       code_files: 135
@@ -21847,7 +21853,7 @@ papers:
       last_commit: '2026-11-06'
       readme_says_coming_soon: false
     first_check: '2026-11-09'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-09'
   source: arxiv
   digest: digests/daily/2026-11-09.md
@@ -21908,7 +21914,7 @@ papers:
       last_commit: '2026-11-02'
       readme_says_coming_soon: false
     first_check: '2026-11-09'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-09'
   source: arxiv
   digest: digests/daily/2026-11-09.md
@@ -21971,7 +21977,7 @@ papers:
       last_commit: '2026-11-11'
       readme_says_coming_soon: false
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-16'
   source: arxiv+hf-daily
   digest: digests/daily/2026-11-11.md
@@ -22035,7 +22041,7 @@ papers:
       last_commit: '2026-11-10'
       readme_says_coming_soon: false
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: robotwin-2
     role: eval
@@ -22104,7 +22110,7 @@ papers:
     note: 项目页https://dexforesight.github.io/可访问并列方法和结果；未见官方代码入口。原始署名列Sharpa Robotics、SJTU–Sharpa Joint Lab for Embodied AI,
       SJTU、The Chinese University of Hong Kong、Fudan University；预填异常单位值按要求保留。
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-16'
   source: arxiv+hf-daily
   digest: digests/daily/2026-11-11.md
@@ -22173,7 +22179,7 @@ papers:
       last_commit: '2026-11-18'
       readme_says_coming_soon: false
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: dexseed-demonstrations
     role: proposes
@@ -22245,7 +22251,7 @@ papers:
       last_commit: '2026-11-11'
       readme_says_coming_soon: true
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: humanoidarena
     role: finetune
@@ -22311,7 +22317,7 @@ papers:
     license: unknown
     note: 2026-11-16：已打开官方项目页https://research.nvidia.com/labs/sil/projects/birddreams/，未发现可核实的代码或权重下载。
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-16'
   source: arxiv+hf-daily
   digest: digests/daily/2026-11-16.md
@@ -22371,12 +22377,12 @@ papers:
     license: BSD-3-Clause
     note: 2026-11-16：官方项目页引向此仓库；已读训练脚本、源码目录及README，教师和学生训练开放，部署代码明确尚未发布。
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
-      files: 96
+      files: 100
       code_files: 57
-      config_files: 11
-      last_commit: '2026-12-05'
+      config_files: 12
+      last_commit: '2026-12-08'
       readme_says_coming_soon: false
   uses:
   - resource: isaac-lab
@@ -22447,7 +22453,7 @@ papers:
       last_commit: '2026-12-07'
       readme_says_coming_soon: false
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: finetune
@@ -22522,7 +22528,7 @@ papers:
       last_commit: '2026-11-18'
       readme_says_coming_soon: false
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-16'
   source: arxiv+hf-daily
   digest: digests/daily/2026-11-16.md
@@ -22580,7 +22586,7 @@ papers:
     license: none-found
     note: 2026-11-16：项目页确认官方仓库；已读残差训练说明和源码，基础策略训练脚本明确未开源，需预置model_17000.pt；根目录无统一许可证。
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 118
       code_files: 46
@@ -22649,7 +22655,7 @@ papers:
       last_commit: '2026-11-02'
       readme_says_coming_soon: false
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: lafan1
     role: pretrain
@@ -22714,7 +22720,7 @@ papers:
     license: MIT
     note: 2026-11-16：修正原URL句末句点后仓库可访问；README列两环境实现、标定和评测路径，已读结果脚本；LICENSE文件存在但本次未核清其完整条款。
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 133
       code_files: 77
@@ -22788,12 +22794,12 @@ papers:
     license: Apache-2.0
     note: 2026-11-16：去除原URL句末句点后可访问；已读codebook源码、数据引擎和训练说明，标注发布指向Drive，完整训练权重未核实。
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 88
       code_files: 48
       config_files: 24
-      last_commit: '2026-11-24'
+      last_commit: '2026-12-12'
       readme_says_coming_soon: false
   uses:
   - resource: navsim-navtest
@@ -22861,7 +22867,7 @@ papers:
       last_commit: '2026-11-12'
       readme_says_coming_soon: false
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: behavior-1k
     role: finetune
@@ -22921,7 +22927,7 @@ papers:
     license: unknown
     note: 2026-11-16：https://PAIRrobot.github.io当前仅Coming soon，无法核实实现或模型。
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: finetune
@@ -22989,7 +22995,7 @@ papers:
       last_commit: '2026-10-12'
       readme_says_coming_soon: false
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: semmap
     role: proposes
@@ -23055,7 +23061,7 @@ papers:
       last_commit: '2026-11-11'
       readme_says_coming_soon: false
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-16'
   source: arxiv
   digest: digests/daily/2026-11-16.md
@@ -23107,7 +23113,7 @@ papers:
     license: unknown
     note: 2026-11-16：已读https://arxiv.org/abs/2611.14274对应缓存方法和实验；原探测未核实论文自身仓库。weights/data为unknown，不把文中开放承诺当已发布。
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-16'
   source: arxiv
   digest: digests/daily/2026-11-16.md
@@ -23176,7 +23182,7 @@ papers:
       last_commit: '2026-11-22'
       readme_says_coming_soon: false
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: swam-pretrain
     role: proposes
@@ -23240,7 +23246,7 @@ papers:
     license: unknown
     note: 2026-11-16：https://sala-vla.github.io/标记Code soon，无已核实方法源码或权重。
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: robotwin-2
     role: eval
@@ -23299,7 +23305,7 @@ papers:
     license: Apache-2.0
     note: 2026-11-16：去除句末句点后README提供代码、模型和LOCUS-Bench下载；HF XinchengTan/locus-bench含评测配置与CC-BY-4.0许可；代码LICENSE条款及权重许可仍待核实。
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 527
       code_files: 445
@@ -23374,10 +23380,10 @@ papers:
       files: 195
       code_files: 138
       config_files: 44
-      last_commit: '2026-11-13'
+      last_commit: '2026-12-08'
       readme_says_coming_soon: false
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: actioncodec2
     role: proposes
@@ -23448,7 +23454,7 @@ papers:
       last_commit: '2026-11-12'
       readme_says_coming_soon: false
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: pretrain
@@ -23522,7 +23528,7 @@ papers:
       last_commit: '2026-11-11'
       readme_says_coming_soon: false
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-16'
   source: arxiv+hf-daily
   digest: digests/daily/2026-11-16.md
@@ -23581,7 +23587,7 @@ papers:
       last_commit: '2026-11-10'
       readme_says_coming_soon: false
     first_check: '2026-11-16'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-16'
   source: arxiv
   digest: digests/daily/2026-11-16.md
@@ -23635,7 +23641,7 @@ papers:
     license: unknown
     note: 原文与缓存未发现本方法官方仓库；原文提到的 GR00T 和 SONIC 为外部组件。
     first_check: '2026-11-18'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-18'
   source: arxiv
   digest: digests/daily/2026-11-17.md
@@ -23704,7 +23710,7 @@ papers:
       last_commit: '2026-11-17'
       readme_says_coming_soon: false
     first_check: '2026-11-18'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: ogbench
     role: eval
@@ -23770,7 +23776,7 @@ papers:
     license: unknown
     note: 原文列出 https://asymeef.vercel.app/，本次未能访问，未找到可核实的官方仓库。
     first_check: '2026-11-18'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-18'
   source: arxiv
   digest: digests/daily/2026-11-17.md
@@ -23833,7 +23839,7 @@ papers:
       last_commit: '2026-11-27'
       readme_says_coming_soon: false
     first_check: '2026-11-18'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -23903,7 +23909,7 @@ papers:
       last_commit: '2026-11-17'
       readme_says_coming_soon: true
     first_check: '2026-11-18'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: isaac-lab
     role: pretrain
@@ -23970,12 +23976,12 @@ papers:
     license: Apache-2.0
     note: 官方仓库有离线特征提取及 LSA 预训练实现，并链接公开的 DexYCB 预处理数据。下游策略训练和评估未随仓库发布。
     first_check: '2026-11-18'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
-      files: 32
+      files: 34
       code_files: 4
       config_files: 0
-      last_commit: '2026-11-21'
+      last_commit: '2026-12-14'
       readme_says_coming_soon: false
   uses:
   - resource: meta-world
@@ -24055,7 +24061,7 @@ papers:
     license: MIT
     note: 项目页链接的官方仓库发布 MIT 视频渲染代码和选定示范轨迹。README 明示策略、训练实现、评测脚本、权重尚未发布，完整渲染资产也未公开。
     first_check: '2026-11-18'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 276
       code_files: 35
@@ -24130,7 +24136,7 @@ papers:
     license: unknown
     note: SharpaDex v1.0 可公开下载（CC BY-NC-4.0），上游 SharpaWave Deform Encoder 有独立发布入口。官方项目页含论文和视频，未列 WiTac 实现、权重或下游示范下载。
     first_check: '2026-11-18'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: sharpadex-v1
     role: pretrain
@@ -24194,7 +24200,7 @@ papers:
     license: unknown
     note: 官方项目页称新采集数据将在论文录用后发布，现有 TaF-VLA 数据属于较早的独立工作。项目页未列训练仓库或权重。
     first_check: '2026-11-18'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: univtac
     role: eval
@@ -24254,7 +24260,7 @@ papers:
     license: unknown
     note: 官方项目页展示采集、策略流程和视频，代码与数据按钮均标为即将发布；未见权重下载入口。
     first_check: '2026-11-18'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   added: '2026-11-18'
   source: arxiv
   digest: digests/daily/2026-11-18.md
@@ -24317,7 +24323,7 @@ papers:
       last_commit: '2026-11-18'
       readme_says_coming_soon: false
     first_check: '2026-11-19'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: hiddenphys
     role: proposes
@@ -24399,7 +24405,7 @@ papers:
       last_commit: '2026-11-18'
       readme_says_coming_soon: false
     first_check: '2026-11-19'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: droid
     role: pretrain
@@ -24484,7 +24490,7 @@ papers:
       last_commit: '2026-11-17'
       readme_says_coming_soon: false
     first_check: '2026-11-19'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero-plus
     role: eval
@@ -24554,7 +24560,7 @@ papers:
     license: Apache-2.0
     note: 原作者主页已迁至 https://amazon-far.github.io/dreamfar/，项目链接到含训练脚本与滚动评测实现的官方仓库。README 将权重与少量起始场景标为待发；公开 ABC 是对比实验的数据，主模型训练集为内部数据。
     first_check: '2026-11-19'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 68
       code_files: 41
@@ -24634,7 +24640,7 @@ papers:
       last_commit: '2026-11-21'
       readme_says_coming_soon: false
     first_check: '2026-11-19'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: eval
@@ -24716,13 +24722,13 @@ papers:
     license: MIT
     note: 官方仓库提供评测运行器与配置；Hugging Face 的 Mind2Act-World/mind2act-train 含 HDF5 示范，mind2act-dev-assets 仅含开发用 Clean 训练和验证布局。
     stats:
-      files: 587
-      code_files: 472
+      files: 596
+      code_files: 480
       config_files: 91
-      last_commit: '2026-12-02'
+      last_commit: '2026-12-08'
       readme_says_coming_soon: false
     first_check: '2026-11-23'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: mind2act-world
     role: proposes
@@ -24791,7 +24797,7 @@ papers:
     license: unknown
     note: 官方项目页 https://qianzhong-chen.github.io/wevo.github.io/ 展示实验表和视频，页面的 Data 为数据生成说明。未核实 WEVO 自身的权重或轨迹下载。
     first_check: '2026-11-23'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: legs-sim
     role: finetune
@@ -24865,7 +24871,7 @@ papers:
       last_commit: '2026-11-20'
       readme_says_coming_soon: false
     first_check: '2026-11-23'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: qlm-bench
     role: proposes
@@ -24941,7 +24947,7 @@ papers:
       last_commit: '2026-11-19'
       readme_says_coming_soon: false
     first_check: '2026-11-23'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: finetune
@@ -24981,7 +24987,7 @@ papers:
     scores:
       C: 4
       E: 4
-      O: 3
+      O: 4
       T: 3
     rationale:
       C: 共享专家直接学习原始人体和重定向目标，并用大规模同步语料检验两类监督的互补性。
@@ -25000,22 +25006,22 @@ papers:
     - 核实署名团队此前在人形视觉语言动作预训练上的公开成果。
     reviewed: '2026-11-23'
     reviewer: codex (agent review, human-auditable)
-    total: 71
+    total: 77
     priority: notable
   open:
-    code: partial
+    code: substantive
     repo: https://github.com/engineai-robotics/Awaken-HI
     weights: unknown
     data: partial
-    license: none-found
+    license: Apache-2.0
     note: 项目页补出官方仓库；docs 和 preview 用于网页展示、访问统计。EngineAI-Embodied/Awaken-Human 的 sample split 仅有一段录像，数据卡另附自定义许可。
     first_check: '2026-11-23'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
-      files: 67
-      code_files: 2
-      config_files: 1
-      last_commit: '2026-11-20'
+      files: 156
+      code_files: 75
+      config_files: 5
+      last_commit: '2026-12-11'
       readme_says_coming_soon: false
   uses:
   - resource: awaken-human
@@ -25028,6 +25034,8 @@ papers:
   history:
   - date: '2026-11-30'
     change: open.code placeholder → partial; O 2 → 3 (recheck)
+  - date: '2026-12-14'
+    change: open.code partial → substantive; O 3 → 4 (recheck)
 - arxiv_id: '2611.24836'
   title: 'DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play'
   authors: Akshay L Chandra et al.
@@ -25086,7 +25094,7 @@ papers:
     license: CC-BY-NC
     note: 作者站 https://diwali.cs.uni-freiburg.de/ 和仓库提供训练流程；已核实 CALVIN 人类交互、特征及世界模型的 ZIP 文件。许可文件有两套表述，无法归为单一 SPDX 许可。
     first_check: '2026-11-23'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 464
       code_files: 228
@@ -25169,7 +25177,7 @@ papers:
       last_commit: '2026-11-25'
       readme_says_coming_soon: false
     first_check: '2026-11-23'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: libero
     role: finetune
@@ -25244,7 +25252,7 @@ papers:
       last_commit: '2026-11-30'
       readme_says_coming_soon: false
     first_check: '2026-11-23'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
   uses:
   - resource: robotwin-2
     role: pretrain
@@ -25316,7 +25324,7 @@ papers:
     license: none-found
     note: 项目页补出官方仓库，包含点云训练及滚动预测实现。MoRE-WM/MoRE-Model 含 model_mix_droid.pth，MoRE-WM/MoRE-Data 含 303 个 HDF5 分片；未核实发布许可。
     first_check: '2026-11-23'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 31
       code_files: 23
@@ -25395,7 +25403,7 @@ papers:
     license: Apache-2.0
     note: 作者仓库含训练、UniVTAC 评估和真机服务代码；Lisavila/TacInno-VLA 含策略与分词器权重，Lisavila/TacInno-UniVTAC-Demos 含八项仿真任务的 HDF5 示范。未核到四项真机示范下载。
     first_check: '2026-11-23'
-    last_check: '2026-12-07'
+    last_check: '2026-12-14'
     stats:
       files: 180
       code_files: 151

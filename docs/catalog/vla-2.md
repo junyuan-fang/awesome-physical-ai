@@ -31,70 +31,70 @@
 
     以人类交互轨迹为「母语」的跨本体 VLA：3.5 万小时 UniHand-2.0 语料、30 种本体统一动作空间；作者报告 LIBERO 98.9%、RoboCasa 53.9%，单一检查点控制 5 种真机。
 
-18. **[ActionCodec2: A Streaming Action Tokenizer](../papers/2611.15490.md)**
+18. **[Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience](../papers/2611.26420.md)**
+    2026-11-19 · 值得关注 · **77/100** · 实质代码
+
+    Awaken-HI 让人类全身运动与机器人动作共用动作专家，作者报告经 T800 微调后八项真机任务平均成功率为 93.75%。
+
+19. **[ActionCodec2: A Streaming Action Tokenizer](../papers/2611.15490.md)**
     2026-11-11 · 值得关注 · **77/100** · 实质代码
 
     ActionCodec2以误差反馈量化和Set-BPE逐步释放动作，减少整块解码等待并检验连续时钟控制。
 
-19. **[From Pixels to Actions - Towards Native Vision-Language-Action Policies](../papers/2611.06918.md)**
+20. **[From Pixels to Actions - Towards Native Vision-Language-Action Policies](../papers/2611.06918.md)**
     2026-11-04 · 值得关注 · **77/100** · 实质代码
 
     NEO-VLA直接从像素与语言学习连续控制；作者报告LIBERO-Plus成功率89.7%，并给出跨层视觉读取消融。
 
-20. **[RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions](../papers/2610.34356.md)**
+21. **[RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions](../papers/2610.34356.md)**
     2026-10-25 · 值得关注 · **77/100** · 实质代码
 
     RynnVLA以三维潜在动作利用异构视频预训练，作者报告4B模型在LIBERO成功率98.8%，并验证六项真机任务。
 
-21. **[HuGe: Scaling Humanoid Generalist Vision-Language-Action Models with Egocentric Experience](../papers/2610.34186.md)**
+22. **[HuGe: Scaling Humanoid Generalist Vision-Language-Action Models with Egocentric Experience](../papers/2610.34186.md)**
     2026-10-25 · 值得关注 · **77/100** · 实质代码
 
     HuGe结合第一人称预训练、伪本体状态和视觉适配，在G1取放任务中作者报告成功率从43.3%提高至66.7%。
 
-22. **[Echo: Coupled Action and Task Status Signal Denoising for Vision Language Action Models](../papers/2610.31569.md)**
+23. **[Echo: Coupled Action and Task Status Signal Denoising for Vision Language Action Models](../papers/2610.31569.md)**
     2026-10-22 · 值得关注 · **77/100** · 实质代码
 
     Echo 将停止与失败信号同动作共同去噪，作者在五项真机任务及 LIBERO-Recovery 中报告收益。
 
-23. **[GeoMem-VLA: Internalizing 3D Scene Understanding into Temporal Memory for Vision-Language-Action Models](../papers/2610.29866.md)**
+24. **[GeoMem-VLA: Internalizing 3D Scene Understanding into Temporal Memory for Vision-Language-Action Models](../papers/2610.29866.md)**
     2026-10-21 · 值得关注 · **77/100** · 实质代码
 
     GeoMem-VLA 将三维监督融入时序记忆，作者报告 LIBERO 平均成功率 98.9%、五项真机任务 78.0%。
 
-24. **[$N_0$-VTLA: Scaling Vision-Tactile-Language-Action Model with Latent Tactile Tokens](../papers/2607.23782.md)**
+25. **[$N_0$-VTLA: Scaling Vision-Tactile-Language-Action Model with Latent Tactile Tokens](../papers/2607.23782.md)**
     2026-07-26 · 值得关注 · **77/100** · 实质代码
 
     在大规模视触觉数据上预训练的视觉-触觉-语言-动作模型，以预测的潜触觉 token 条件动作专家，并用 ALTER 离线 RL 从部署数据改进；作者报告 9 个真机任务全胜、20 任务仿真平均 63.8%（最强基线 44.0%）。
 
-25. **[InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation](../papers/2611.22584.md)**
+26. **[InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation](../papers/2611.22584.md)**
     2026-11-17 · 值得关注 · **76/100** · 实质代码
 
     InteractVLA 让智能体指定接触位姿并检查动作轨迹，作者报告在 LIBERO-Plus 在线操作中，成功率由纯语言调用的 93.1% 升至 98.3%。
 
-26. **[GigaBrain-0.7: Scaling Embodied Foundation Models to Emergent Capabilities with a Three-System Architecture](../papers/2608.15875.md)**
+27. **[GigaBrain-0.7: Scaling Embodied Foundation Models to Emergent Capabilities with a Three-System Architecture](../papers/2608.15875.md)**
     2026-08-16 · 值得关注 · **75/100** · 实质代码
 
     GigaBrain-0.7 以理解规划、预测评估（世界价值模型）、动作控制三系统架构，在 3.7 万小时异构具身数据上单阶段预训练；作者报告零样本、语言跟随和后训练成功率均优于 GigaBrain-0 与 π0.5，并开放 3.5B 权重。
 
-27. **[XPolicyLab: A Unified Standard and Open Ecosystem for Robot Policy Evaluation and Deployment](../papers/2608.09892.md)**
+28. **[XPolicyLab: A Unified Standard and Open Ecosystem for Robot Policy Evaluation and Deployment](../papers/2608.09892.md)**
     2026-08-10 · 值得关注 · **75/100** · 实质代码
 
     XPolicyLab 用统一观测/动作 schema 和依赖隔离的 client/server 服务接入 42 个机器人策略，同一套 adapter 可以在 RoboTwin、RoboDojo 仿真和真机评测中复用。
 
-28. **[From Foundation to Application: Improving VLA Models in Practice](../papers/2607.06403.md)**
+29. **[From Foundation to Application: Improving VLA Models in Practice](../papers/2607.06403.md)**
     2026-07-07 · 值得关注 · **75/100** · 实质代码
 
     LingBot-VLA 2.0 用约 6 万小时数据（5 万小时 20 种机器人轨迹+1 万小时人类第一视角视频）预训练，加入动作专家 MoE 与深度/视频双教师未来预测蒸馏；作者报告 GM-100 通才设置下优于 1.0 版。
 
-29. **[WiTac: Wrist-Informed Tactile Representations for Contact-Rich Manipulation](../papers/2611.21057.md)**
+30. **[WiTac: Wrist-Informed Tactile Representations for Contact-Rich Manipulation](../papers/2611.21057.md)**
     2026-11-16 · 值得关注 · **74/100** · 未找到仓库
 
     WiTac 先融合腕部视觉与指尖触觉，Sharpa North 四项真机任务中，GR00T N1.7 平均成功率由 37.5% 提升至 66.3%。
-
-30. **[SLIM-0.5B: Learning Action-Grounded Predictive Latents for Robot Manipulation](../papers/2608.09771.md)**
-    2026-08-10 · 值得关注 · **74/100** · 实质代码
-
-    0.5B 紧凑策略 SLIM 用掩码轨迹预测学习动作锚定的观测隐变量，作者报告 LIBERO 97.5%、LIBERO-Plus 零样本 77.45%、CALVIN 平均长度 4.556，并做了真机验证。
 
 ---
 

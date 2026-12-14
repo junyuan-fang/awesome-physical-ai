@@ -71,15 +71,15 @@
 
     HandITL 以介入时刻为锚的相对手部重定向和基于速度的手臂共享控制，消除灵巧手 VLA 人工介入时的“手势跳变”；作者报告介入抖动降低 99.8%，用其纠错数据微调后三项长程任务平均比遥操作数据高 19%。
 
-11. **[NestDex: Nested Policy Learning with Copilot Assisted Teleoperation for Dexterous Manipulation](../papers/2608.13362.md)**
+11. **[Koala Gripper: Co-designing Robotic Grippers and Data-Capture Devices for Scaling Dexterous Manipulation Learning](../papers/2608.20546.md)**
+    2026-08-20 · 观察中 · **55/100** · 实质代码
+
+    Koala 协同设计手持数采器与机器人三自由度夹爪（双拇指、低反射质量连杆），作者展示其可完成多类抓取与工具使用，并以手持与遥操作数据训练扩散策略在 FR3 上执行。
+
+12. **[NestDex: Nested Policy Learning with Copilot Assisted Teleoperation for Dexterous Manipulation](../papers/2608.13362.md)**
     2026-08-13 · 观察中 · **48/100** · 未找到仓库
 
     NestDex 让操作者只控制机械臂、用单自由度离合器调节学习到的手部技能，由视觉语言选择器切换技能来采集灵巧操作示范，再训练外层视觉运动策略；作者报告示范采集成功率与效率高于 AnyTeleop。
-
-12. **[Koala Gripper: Co-designing Robotic Grippers and Data-Capture Devices for Scaling Dexterous Manipulation Learning](../papers/2608.20546.md)**
-    2026-08-20 · 观察中 · **43/100** · 占位仓库
-
-    Koala 协同设计手持数采器与机器人三自由度夹爪（双拇指、低反射质量连杆），作者展示其可完成多类抓取与工具使用，并以手持与遥操作数据训练扩散策略在 FR3 上执行。
 
 ---
 

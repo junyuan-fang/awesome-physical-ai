@@ -21,45 +21,45 @@
 🔥 **重点阅读**：≥80 且 E≥3 · 👀 **值得关注**：≥65 且未满足重点阅读条件。<br>
 **观察中**：<65 · **暂不评级**：证据不足，未完成评分。[完整评分细则 →](../METHODOLOGY.md)
 
-31. **[RL$^2$-VLA: Adaptive RL Latent Compositional Steering with Test-Time Scaling for Vision-Language-Action Models](../papers/2607.26991.md)**
+31. **[SLIM-0.5B: Learning Action-Grounded Predictive Latents for Robot Manipulation](../papers/2608.09771.md)**
+    2026-08-10 · 值得关注 · **74/100** · 实质代码
+
+    0.5B 紧凑策略 SLIM 用掩码轨迹预测学习动作锚定的观测隐变量，作者报告 LIBERO 97.5%、LIBERO-Plus 零样本 77.45%、CALVIN 平均长度 4.556，并做了真机验证。
+
+32. **[RL$^2$-VLA: Adaptive RL Latent Compositional Steering with Test-Time Scaling for Vision-Language-Action Models](../papers/2607.26991.md)**
     2026-07-29 · 值得关注 · **74/100** · 实质代码
 
     在冻结 VLA 推理时，用基于动作专家潜变量训练的离线 RL 流策略组合引导动作采样，且仅在失败检测器报警时启用；作者报告 SIMPLER/PolaRiS 分布外任务最高提升 17.3%。
 
-32. **[LARA: Latent Action Representation Alignment for Vision-Language-Action Models](../papers/2606.07100.md)**
+33. **[LARA: Latent Action Representation Alignment for Vision-Language-Action Models](../papers/2606.07100.md)**
     2026-06-05 · 值得关注 · **74/100** · 实质代码
 
     以 REPA 式表征对齐联合训练潜动作模型与扩散 VLA，可用于预训练、后训练增强与潜动作精炼；作者报告 OXE 约束下 LIBERO 88.6%，G1 真机少样本适配平均提升约 32%。
 
-33. **[AffordanceVLA: A Vision-Language-Action Model Empowering Action Generation through Affordance-Aware Understanding](../papers/2606.06155.md)**
+34. **[AffordanceVLA: A Vision-Language-Action Model Empowering Action Generation through Affordance-Aware Understanding](../papers/2606.06155.md)**
     2026-06-04 · 值得关注 · **74/100** · 实质代码
 
     在 MoT 架构中加入 Which2Act/Where2Act/How2Act 结构化可供性预测作为中间监督，用 8.8M 定位/指点样本三阶段训练；作者报告 LIBERO 平均 95.8%，真机复杂任务 82.9% 对 π0 44.8%。
 
-34. **[HEX: Humanoid-Aligned Experts for Cross-Embodiment Whole-Body Manipulation](../papers/2604.07993.md)**
+35. **[HEX: Humanoid-Aligned Experts for Cross-Embodiment Whole-Body Manipulation](../papers/2604.07993.md)**
     2026-04-09 · 值得关注 · **74/100** · 实质代码
 
     面向全尺寸双足人形的全身操作 VLA：人形对齐的统一状态表示 + MoE 本体感知预测器 + 历史 token；作者报告在天工 2.0/3.0 真机 7 项任务上优于 π0、GR00T N1.5 等基线。
 
-35. **[Concertina: Embodying Manipulation and Cognition in One Diffusion Vision-Language Model](../papers/2611.07513.md)**
+36. **[Concertina: Embodying Manipulation and Cognition in One Diffusion Vision-Language Model](../papers/2611.07513.md)**
     2026-11-05 · 值得关注 · **72/100** · 实质代码
 
     Concertina在共享扩散VLM内生成连续动作；作者报告LIBERO成功率98.15%、LIBERO-Plus为85.9%、CALVIN ABC-D链长4.142。
 
-36. **[AgenticRoboRL: Bringing Coding-Agent Post-Training to Agentic Robotics](../papers/2610.28589.md)**
+37. **[AgenticRoboRL: Bringing Coding-Agent Post-Training to Agentic Robotics](../papers/2610.28589.md)**
     2026-10-20 · 值得关注 · **72/100** · 实质代码
 
     把编码智能体的 SFT+多轮 RL 后训练搬给机器人 planner；9B 规划器在 LIBERO-PRO 成功率 18.1%→71.0%（无外部记忆），逼近带记忆 Codex(GPT-5.5) 的 72.1%，并开源框架与 checkpoint。
 
-37. **[Zetta $\zeta$: An Efficient Closed-Loop Embodied Harness for Self-Evolving Physical Intelligence](../papers/2608.16590.md)**
+38. **[Zetta $\zeta$: An Efficient Closed-Loop Embodied Harness for Self-Evolving Physical Intelligence](../papers/2608.16590.md)**
     2026-08-17 · 值得关注 · **72/100** · 实质代码
 
     Zetta 为冻结的 VLA 演化代码化运行时 critic 与恢复技能，形成闭环具身 harness；作者报告在 LIBERO-Pro 与 RoboCasa 留出种子上分别达 90.8% 与 93.6%，并配套 Z-Infra 提升 rollout 吞吐。
-
-38. **[Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience](../papers/2611.26420.md)**
-    2026-11-19 · 值得关注 · **71/100** · 部分开放
-
-    Awaken-HI 让人类全身运动与机器人动作共用动作专家，作者报告经 T800 微调后八项真机任务平均成功率为 93.75%。
 
 39. **[Stochastic Self-Distillation for Flow-Based Vision-Language-Action Models](../papers/2611.20460.md)**
     2026-11-16 · 值得关注 · **71/100** · 实质代码

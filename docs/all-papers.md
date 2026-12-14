@@ -25,6 +25,7 @@
 - [TurboVLA: Real-Time Vision-Language-Action Model at 32 Hz on an RTX 4090 with <1 GB VRAM](papers/2607.27205.md) · 2026-07-29 · 80/100
 - [Xiaomi-Robotics-1: Scaling Vision-Language-Action Models with over 100K Hours of Real-World Trajectories](papers/2607.15330.md) · 2026-07-16 · 80/100
 - [Being-H0.5: Scaling Human-Centric Robot Learning for Cross-Embodiment Generalization](papers/2601.12993.md) · 2026-01-19 · 80/100
+- [Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience](papers/2611.26420.md) · 2026-11-19 · 77/100
 - [ActionCodec2: A Streaming Action Tokenizer](papers/2611.15490.md) · 2026-11-11 · 77/100
 - [From Pixels to Actions - Towards Native Vision-Language-Action Policies](papers/2611.06918.md) · 2026-11-04 · 77/100
 - [RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions](papers/2610.34356.md) · 2026-10-25 · 77/100
@@ -45,7 +46,6 @@
 - [Concertina: Embodying Manipulation and Cognition in One Diffusion Vision-Language Model](papers/2611.07513.md) · 2026-11-05 · 72/100
 - [AgenticRoboRL: Bringing Coding-Agent Post-Training to Agentic Robotics](papers/2610.28589.md) · 2026-10-20 · 72/100
 - [Zetta $\zeta$: An Efficient Closed-Loop Embodied Harness for Self-Evolving Physical Intelligence](papers/2608.16590.md) · 2026-08-17 · 72/100
-- [Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience](papers/2611.26420.md) · 2026-11-19 · 71/100
 - [Stochastic Self-Distillation for Flow-Based Vision-Language-Action Models](papers/2611.20460.md) · 2026-11-16 · 71/100
 - [VLA-MOPD: On-Policy Distillation for Multi-Task VLA Policy Consolidation](papers/2611.12286.md) · 2026-11-09 · 71/100
 - [AutoVLA-D: Learn a Trajectory-Geometric Condition from Reasoning for Autonomous Driving VLA](papers/2611.12382.md) · 2026-11-09 · 71/100
@@ -160,6 +160,7 @@
 - [Light Interaction: Training-Free Inference Acceleration for Interactive Video World Models](papers/2605.31158.md) · 2026-05-29 · 69/100
 - [WALL-SS: Scaling Long-horizon World Models via Next-Scale Autoregression](papers/2608.26239.md) · 2026-08-26 · 68/100
 - [ForgeWM: Progressive Causal Training for Few-Step Action-Conditioned Video World Models](papers/2608.14022.md) · 2026-08-14 · 66/100
+- [DreamX-Phi 1.0: Action-Conditioned Video World Model for Robotic Manipulation](papers/2608.13489.md) · 2026-08-13 · 66/100
 - [ABot-World-0: Infinite Interactive World Rollout on a Single Desktop GPU](papers/2607.19191.md) · 2026-07-21 · 66/100
 - [AlayaWorld: Interactive Long-Horizon World Modeling -- Full Technical Report](papers/2607.18367.md) · 2026-07-20 · 66/100
 - [DreamX-World 1.0: A General-Purpose Interactive World Model](papers/2606.16993.md) · 2026-06-15 · 66/100
@@ -187,7 +188,6 @@
 - [MemLearner: Learning to Query Context memory for Video World Models](papers/2606.31734.md) · 2026-06-30 · 57/100
 - [Targeting World Models to Compromise Robot Learning Pipelines](papers/2606.09499.md) · 2026-06-08 · 57/100
 - [DRILL: Training World Models to Improve Policies, Not Predict Pixels](papers/2610.30814.md) · 2026-10-22 · 54/100
-- [DreamX-Phi 1.0: Action-Conditioned Video World Model for Robotic Manipulation](papers/2608.13489.md) · 2026-08-13 · 54/100
 - [WorldCycle: Self-Verifiable Reinforcement Learning for Long-Horizon Video World Models](papers/2608.04964.md) · 2026-08-05 · 54/100
 - [STRIPS-WM: Learning Grounded Propositional STRIPS-style World Models from Images](papers/2606.06832.md) · 2026-06-05 · 54/100
 - [PiL-World: A Chunk-Wise World Model for VLA Policy-in-the-Loop Evaluation](papers/2606.05773.md) · 2026-06-04 · 54/100
@@ -327,8 +327,8 @@
 - [HapTile: A Haptic-Informed Vision-Tactile-Language-Action Dataset for Contact-Rich Imitation Learning](papers/2606.04825.md) · 2026-06-03 · 64/100
 - [MonoDuo: Using One Robot Arm to Learn Bimanual Policies](papers/2605.29298.md) · 2026-05-28 · 60/100
 - [Hand-in-the-Loop: Improving VLA Policies for Dexterous Manipulation via Seamless Hand-Arm Intervention](papers/2605.15157.md) · 2026-05-14 · 57/100
+- [Koala Gripper: Co-designing Robotic Grippers and Data-Capture Devices for Scaling Dexterous Manipulation Learning](papers/2608.20546.md) · 2026-08-20 · 55/100
 - [NestDex: Nested Policy Learning with Copilot Assisted Teleoperation for Dexterous Manipulation](papers/2608.13362.md) · 2026-08-13 · 48/100
-- [Koala Gripper: Co-designing Robotic Grippers and Data-Capture Devices for Scaling Dexterous Manipulation Learning](papers/2608.20546.md) · 2026-08-20 · 43/100
 
 ## <a id="cat-sim2real"></a>Sim-to-Real · 14
 

@@ -86,15 +86,15 @@
 
     四阶段渐进因果训练把双向动作条件视频生成器蒸馏为1/2/4步交互世界模型；作者报告在Minecraft配对轨迹上多项画质与控制指标领先，1步版约72 FPS。
 
-44. **[ABot-World-0: Infinite Interactive World Rollout on a Single Desktop GPU](../papers/2607.19191.md)**
+44. **[DreamX-Phi 1.0: Action-Conditioned Video World Model for Robotic Manipulation](../papers/2608.13489.md)**
+    2026-08-13 · 值得关注 · **66/100** · 实质代码
+
+    DreamX-Phi 1.0 在 Wan2.2-5B 上用逐臂 SE(3) 的 PRoPE 注意力编码动作、加深度分支与 SAM3+V-JEPA 物体一致性监督，并做 DMD 少步蒸馏；作者报告在 WorldArena 2.0 快照中 Track 1 第一、Track 2 并列第二。
+
+45. **[ABot-World-0: Infinite Interactive World Rollout on a Single Desktop GPU](../papers/2607.19191.md)**
     2026-07-21 · 值得关注 · **66/100** · 实质代码
 
     动作条件视频世界模型，经因果蒸馏与 LongForcing 抑制长程漂移，作者报告单张 RTX 5090 上 720P 最高 16 FPS、动作到首帧延迟 1.2 秒，并在 WorldRoamBench 上可控性有竞争力。
-
-45. **[AlayaWorld: Interactive Long-Horizon World Modeling -- Full Technical Report](../papers/2607.18367.md)**
-    2026-07-20 · 值得关注 · **66/100** · 实质代码
-
-    基于 LTX-2.3 视频 DiT 的交互式长时视频世界模型，结合时空记忆、防漂移训练与 4 步蒸馏；作者报告在 iWorld-Bench 多数指标上优于 Matrix-Game 2.0、HY-World 1.5 等开源模型。
 
 ---
 
